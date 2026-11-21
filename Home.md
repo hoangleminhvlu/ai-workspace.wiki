@@ -9,6 +9,9 @@ và ứng dụng Android (bản dùng thử).
   tài liệu Hướng dẫn sử dụng (TL1) và hướng dẫn cài đặt.
 - **Trình duyệt web**: mở địa chỉ AI Workspace do Quản trị viên của Tổ chức cung cấp.
 
+Ứng dụng Windows mở sẵn AI Workspace của AI-TECH Center; người dùng Tổ chức khác chọn Tổ chức của mình trên màn hình
+đăng nhập ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
+
 ## Tài liệu
 - [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật

@@ -1,8 +1,13 @@
 # Câu hỏi thường gặp
 
-**Địa chỉ AI Gateway là gì, lấy ở đâu?**
-Là địa chỉ máy chủ AI của Tổ chức bạn. Hỏi Quản trị viên của Tổ chức. Ứng dụng ghi nhớ địa chỉ sau lần đăng nhập thành công
-đầu tiên và không hiển thị lại.
+**Ứng dụng mở ra AI Workspace của AI-TECH Center, Tổ chức của tôi ở đâu?**
+Lần đầu mở, ứng dụng tự vào AI Workspace của AI-TECH Center. Trên màn hình đăng nhập, chọn Tổ chức của bạn trong ô
+"Chọn Tổ chức" rồi bấm "Chuyển". Ứng dụng ghi nhớ Tổ chức sau lần đăng nhập thành công đầu tiên.
+
+**Tổ chức của tôi không có trong danh sách?**
+Thường là Tổ chức có máy chủ AI chỉ chạy trong mạng nội bộ. Chọn mục cuối "Tổ chức khác: nhập địa chỉ do Quản trị viên
+cung cấp…", nhập địa chỉ mà Quản trị viên của Tổ chức cung cấp rồi bấm "Kết nối". Máy tính phải nối vào mạng của Tổ chức.
+Ứng dụng không hiển thị lại địa chỉ này.
 
 **Windows báo "Windows protected your PC" khi cài?**
 Bộ cài bản dùng thử chưa được ký số. Bấm "More info", rồi "Run anyway" nếu tệp tải từ trang
