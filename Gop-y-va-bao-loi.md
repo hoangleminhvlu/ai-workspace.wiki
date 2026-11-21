@@ -11,8 +11,8 @@
 
 ## Mẫu báo lỗi
 ```
-Phiên bản AI Workspace: (vd. 6.11.21, xem tên tệp cài đặt hoặc README)
-Dùng trên: Windows 11 / Android / trình duyệt (tên, phiên bản)
+Phiên bản AI Workspace: (vd. 6.11.21, xem tên tệp cài đặt)
+Dùng trên: Windows 11 / Android (dòng máy, phiên bản Android) / trình duyệt (tên, phiên bản)
 Tổ chức (nếu gửi qua Email):
 Việc đang làm: (vd. quét khuôn mặt sau khi nhập PassCode)
 Kết quả mong đợi:

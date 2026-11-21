@@ -5,10 +5,30 @@ AI Workspace là giao diện người dùng của **iThunder AI OS**, nền tả
 và ứng dụng Android (bản dùng thử).
 
 ## Tải về
-- **Windows 11**: [Bản phát hành mới nhất](https://github.com/hoangleminhvlu/ai-workspace/releases/latest), tệp ZIP gồm bộ cài,
-  tài liệu Hướng dẫn sử dụng (TL1) và hướng dẫn cài đặt.
-- **Android** (7.0 trở lên): cùng trang phát hành, tệp `...-Android.zip` gồm tệp cài đặt APK, TL1 và hướng dẫn cài đặt.
+Bản dùng thử mới nhất: **6.11.21**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
+
+| Thiết bị | Tệp tải về | Gồm |
+|---|---|---|
+| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.11.21-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1), hướng dẫn cài đặt, mã kiểm tra |
+| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.11.21-Android.zip` | Tệp cài đặt `.apk`, TL1, hướng dẫn cài đặt, mã kiểm tra |
+| iPhone, iPad | Chưa có | Dùng AI Workspace qua trình duyệt web |
+
 - **Trình duyệt web**: mở địa chỉ AI Workspace do Quản trị viên của Tổ chức cung cấp.
+
+### Cài đặt nhanh
+**Windows 11**
+1. Tải và giải nén tệp ZIP Windows, mở tệp `.exe`.
+2. Nếu Windows hiện "Windows protected your PC": bấm "More info", rồi "Run anyway" (bộ cài bản dùng thử chưa ký số).
+3. Làm theo trình cài đặt, rồi mở "iThunder AI Workspace" từ menu Start.
+
+**Android**
+1. Tải tệp ZIP Android (trên điện thoại, hoặc tải trên máy tính rồi chép tệp `.apk` sang điện thoại), giải nén, mở tệp `.apk`.
+2. Khi Android hỏi, cho phép cài ứng dụng không rõ nguồn gốc ("Install unknown apps") đối với ứng dụng dùng để mở tệp.
+3. Nếu Google Play Protect cảnh báo, chọn "Thông tin chi tiết" rồi "Vẫn cài đặt" (ứng dụng chưa có trên Google Play).
+4. Mở "iThunder AI Workspace"; khi quét khuôn mặt, cho phép ứng dụng dùng camera.
+
+Đã cài bản trước (6.11.16): cài đè lên, không cần gỡ; Tổ chức đã chọn được giữ nguyên. Hướng dẫn đầy đủ: tệp
+`HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.
 
 Ứng dụng Windows và Android mở sẵn AI Workspace của AI-TECH Center; người dùng Tổ chức khác chọn Tổ chức của mình trên màn hình
 đăng nhập ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
