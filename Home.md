@@ -7,9 +7,10 @@ và ứng dụng Android (bản dùng thử).
 ## Tải về
 - **Windows 11**: [Bản phát hành mới nhất](https://github.com/hoangleminhvlu/ai-workspace/releases/latest), tệp ZIP gồm bộ cài,
   tài liệu Hướng dẫn sử dụng (TL1) và hướng dẫn cài đặt.
+- **Android** (7.0 trở lên): cùng trang phát hành, tệp `...-Android.zip` gồm tệp cài đặt APK, TL1 và hướng dẫn cài đặt.
 - **Trình duyệt web**: mở địa chỉ AI Workspace do Quản trị viên của Tổ chức cung cấp.
 
-Ứng dụng Windows mở sẵn AI Workspace của AI-TECH Center; người dùng Tổ chức khác chọn Tổ chức của mình trên màn hình
+Ứng dụng Windows và Android mở sẵn AI Workspace của AI-TECH Center; người dùng Tổ chức khác chọn Tổ chức của mình trên màn hình
 đăng nhập ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
