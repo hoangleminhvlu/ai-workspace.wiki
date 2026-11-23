@@ -27,6 +27,9 @@ Bản dùng thử mới nhất: **6.11.21**, tại [trang phát hành](https://g
 3. Nếu Google Play Protect cảnh báo, chọn "Thông tin chi tiết" rồi "Vẫn cài đặt" (ứng dụng chưa có trên Google Play).
 4. Mở "iThunder AI Workspace"; khi quét khuôn mặt, cho phép ứng dụng dùng camera.
 
+Từ bản 6.11.23 (sắp phát hành), lần đầu đăng nhập trên mỗi thiết bị cần mã xác nhận gửi qua Email
+([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
+
 Đã cài bản trước (6.11.16): cài đè lên, không cần gỡ; Tổ chức đã chọn được giữ nguyên. Hướng dẫn đầy đủ: tệp
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.
 

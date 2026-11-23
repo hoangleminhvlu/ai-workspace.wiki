@@ -36,6 +36,28 @@ Chưa có. Trên iPhone, iPad, hãy dùng AI Workspace qua trình duyệt web (S
 
 **Quét khuôn mặt yêu cầu quay mặt, nhắm mắt?**
 Đó là bước kiểm tra người thật, để ảnh chụp không dùng để đăng nhập được. Làm theo hướng dẫn trên màn hình, ở nơi đủ sáng.
+Bước này luôn có trên bản Web và trên ứng dụng 6.11.21 trở về trước. Từ bản ứng dụng 6.11.23 (sắp phát hành), khi AI Gateway của Tổ chức
+đã cập nhật, ứng dụng Windows và Android chỉ cần bạn nhìn thẳng vào camera.
+
+**Ứng dụng hỏi mã xác nhận 8 số gửi qua Email?**
+Từ bản ứng dụng 6.11.23 (sắp phát hành), mỗi máy tính, điện thoại phải được xác nhận một lần. Sau khi khuôn mặt khớp trên thiết bị mới, hệ
+thống gửi mã tới Email đăng ký của bạn; nhập mã trên chính thiết bị đó rồi bấm "Đăng ký thiết bị". Mã có hiệu lực 10 phút, nhập sai tối đa
+5 lần. Những lần sau không cần nhập mã. Bản Web không hỏi mã này.
+
+**Không nhận được mã xác nhận thiết bị?**
+Kiểm tra thư mục Spam, chờ 60 giây rồi bấm "Gửi lại mã". Nếu báo đã có quá nhiều yêu cầu gửi Email, hãy chờ khoảng 15 phút. Tài khoản chưa có
+Email đăng ký: nhờ Quản trị viên của Tổ chức thêm Email.
+
+**Nhận được thư mã xác nhận mà tôi không đăng nhập?**
+Không đưa mã cho bất kỳ ai, kể cả người tự xưng là Quản trị viên. Báo ngay Quản trị viên của Tổ chức để cấp lại PassCode, và nên bật xác thực hai
+lớp cho hộp thư.
+
+**Mất điện thoại, máy tính đã đăng ký?**
+Đăng nhập AI Workspace ở thiết bị khác hoặc bản Web, mở Hồ sơ cá nhân, mục "Thiết bị FaceID", bấm "Thu hồi"; đồng thời nhờ Quản trị viên cấp lại
+PassCode. Thu hồi nhầm thì bấm "Khôi phục".
+
+**Vì sao có lúc không phải quét khuôn mặt?**
+Sau khi quét thành công, bạn được miễn quét trong thời hạn PassTime (mặc định 5 giờ, do Quản trị viên đặt), dùng chung cho bản Web và ứng dụng.
 
 **Quên PassCode?**
 Dùng "Tôi quên PassCode (GetCode)" trên màn hình đăng nhập; PassCode mới gửi về Email đã đăng ký.
