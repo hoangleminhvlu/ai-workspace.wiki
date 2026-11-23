@@ -36,13 +36,17 @@ Chưa có. Trên iPhone, iPad, hãy dùng AI Workspace qua trình duyệt web (S
 
 **Quét khuôn mặt yêu cầu quay mặt, nhắm mắt?**
 Đó là bước kiểm tra người thật, để ảnh chụp không dùng để đăng nhập được. Làm theo hướng dẫn trên màn hình, ở nơi đủ sáng.
-Bước này luôn có trên bản Web và trên ứng dụng 6.11.21 trở về trước. Từ bản ứng dụng 6.11.23 (sắp phát hành), khi AI Gateway của Tổ chức
-đã cập nhật, ứng dụng Windows và Android chỉ cần bạn nhìn thẳng vào camera.
+Bước này luôn có trên bản Web và trên ứng dụng 6.11.21 trở về trước. Từ bản ứng dụng 6.11.23, khi AI Gateway của Tổ chức đã cập nhật,
+ứng dụng Windows và Android chỉ cần bạn nhìn thẳng vào camera.
 
 **Ứng dụng hỏi mã xác nhận 8 số gửi qua Email?**
-Từ bản ứng dụng 6.11.23 (sắp phát hành), mỗi máy tính, điện thoại phải được xác nhận một lần. Sau khi khuôn mặt khớp trên thiết bị mới, hệ
+Từ bản ứng dụng 6.11.23, mỗi máy tính, điện thoại phải được xác nhận một lần. Sau khi khuôn mặt khớp trên thiết bị mới, hệ
 thống gửi mã tới Email đăng ký của bạn; nhập mã trên chính thiết bị đó rồi bấm "Đăng ký thiết bị". Mã có hiệu lực 10 phút, nhập sai tối đa
 5 lần. Những lần sau không cần nhập mã. Bản Web không hỏi mã này.
+
+**Đã cài 6.11.23 mà ứng dụng vẫn yêu cầu quay mặt, không hỏi mã?**
+AI Gateway của Tổ chức chưa cập nhật. Làm theo hướng dẫn kiểm tra người thật như trước; khi Tổ chức cập nhật xong, ứng dụng tự chuyển sang cách mới,
+không cần cài lại.
 
 **Không nhận được mã xác nhận thiết bị?**
 Kiểm tra thư mục Spam, chờ 60 giây rồi bấm "Gửi lại mã". Nếu báo đã có quá nhiều yêu cầu gửi Email, hãy chờ khoảng 15 phút. Tài khoản chưa có

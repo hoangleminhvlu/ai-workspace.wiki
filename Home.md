@@ -5,12 +5,12 @@ AI Workspace là giao diện người dùng của **iThunder AI OS**, nền tả
 và ứng dụng Android (bản dùng thử).
 
 ## Tải về
-Bản dùng thử mới nhất: **6.11.21**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
+Bản dùng thử mới nhất: **6.11.23**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
 
 | Thiết bị | Tệp tải về | Gồm |
 |---|---|---|
-| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.11.21-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1), hướng dẫn cài đặt, mã kiểm tra |
-| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.11.21-Android.zip` | Tệp cài đặt `.apk`, TL1, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.11.23-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1), hướng dẫn cài đặt, mã kiểm tra |
+| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.11.23-Android.zip` | Tệp cài đặt `.apk`, TL1, hướng dẫn cài đặt, mã kiểm tra |
 | iPhone, iPad | Chưa có | Dùng AI Workspace qua trình duyệt web |
 
 - **Trình duyệt web**: mở địa chỉ AI Workspace do Quản trị viên của Tổ chức cung cấp.
@@ -27,10 +27,10 @@ Bản dùng thử mới nhất: **6.11.21**, tại [trang phát hành](https://g
 3. Nếu Google Play Protect cảnh báo, chọn "Thông tin chi tiết" rồi "Vẫn cài đặt" (ứng dụng chưa có trên Google Play).
 4. Mở "iThunder AI Workspace"; khi quét khuôn mặt, cho phép ứng dụng dùng camera.
 
-Từ bản 6.11.23 (sắp phát hành), lần đầu đăng nhập trên mỗi thiết bị cần mã xác nhận gửi qua Email
+Từ bản 6.11.23, lần đầu đăng nhập trên mỗi thiết bị cần mã xác nhận gửi qua Email, khi AI Gateway của Tổ chức đã cập nhật
 ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
-Đã cài bản trước (6.11.16): cài đè lên, không cần gỡ; Tổ chức đã chọn được giữ nguyên. Hướng dẫn đầy đủ: tệp
+Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; Tổ chức đã chọn được giữ nguyên. Hướng dẫn đầy đủ: tệp
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.
 
 Ứng dụng Windows và Android mở sẵn AI Workspace của AI-TECH Center; người dùng Tổ chức khác chọn Tổ chức của mình trên màn hình
