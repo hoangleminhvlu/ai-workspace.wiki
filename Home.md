@@ -13,7 +13,13 @@ Bản dùng thử mới nhất: **6.11.23**, tại [trang phát hành](https://g
 | Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.11.23-Android.zip` | Tệp cài đặt `.apk`, TL1, hướng dẫn cài đặt, mã kiểm tra |
 | iPhone, iPad | Chưa có | Dùng AI Workspace qua trình duyệt web |
 
-- **Trình duyệt web**: mở địa chỉ AI Workspace do Quản trị viên của Tổ chức cung cấp.
+- **Trình duyệt web**: mở địa chỉ AI Workspace do Quản trị viên của Tổ chức cung cấp. Khi Tổ chức đã cập nhật bản Web mới, trước
+  trang Đăng nhập có thông báo "Nên dùng ứng dụng AI Workspace" dẫn tới trang phát hành này; bấm "Tiếp tục bằng Web App" để đăng
+  nhập trên trình duyệt như bình thường ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
+
+**Nên dùng ứng dụng khi xác thực FaceID.** Bản Web luôn kiểm tra người thật (quay mặt, nhắm mắt theo hướng dẫn). Ứng dụng Windows,
+Android chỉ cần nhìn thẳng vào camera; mỗi thiết bị có khóa riêng và được xác nhận một lần qua Email (từ bản 6.11.23, khi AI
+Gateway của Tổ chức đã cập nhật).
 
 ### Cài đặt nhanh
 **Windows 11**

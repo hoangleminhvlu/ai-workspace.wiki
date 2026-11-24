@@ -34,6 +34,15 @@ bên trong không đổi, đối chiếu với `SHA256SUMS.txt`.
 **Có bản cho iPhone, iPad không?**
 Chưa có. Trên iPhone, iPad, hãy dùng AI Workspace qua trình duyệt web (Safari) tại địa chỉ do Quản trị viên của Tổ chức cung cấp.
 
+**Bản Web hiện thông báo "Nên dùng ứng dụng AI Workspace"?**
+Bản Web luôn phải kiểm tra người thật khi quét FaceID; ứng dụng Windows, Android an toàn và tiện lợi hơn. Đây là khuyến nghị, không
+bắt buộc: bấm "Windows Desktop" hoặc "Android Mobile" để mở trang phát hành, hoặc "Tiếp tục bằng Web App" để đăng nhập như bình thường.
+Thông báo hiện một lần trong mỗi thẻ (tab) trình duyệt; xem lại bằng "Tải ứng dụng Windows / Android" ở cuối trang Đăng nhập. Bạn chỉ
+thấy thông báo khi Tổ chức đã cập nhật bản Web mới.
+
+**Bấm nút tải ứng dụng nhưng không mở được trang GitHub?**
+Mạng của bạn có thể không vào được Internet hoặc chặn GitHub. Dùng mạng khác để tải, hoặc nhận bộ cài từ Quản trị viên của Tổ chức.
+
 **Quét khuôn mặt yêu cầu quay mặt, nhắm mắt?**
 Đó là bước kiểm tra người thật, để ảnh chụp không dùng để đăng nhập được. Làm theo hướng dẫn trên màn hình, ở nơi đủ sáng.
 Bước này luôn có trên bản Web và trên ứng dụng 6.11.21 trở về trước. Từ bản ứng dụng 6.11.23, khi AI Gateway của Tổ chức đã cập nhật,
