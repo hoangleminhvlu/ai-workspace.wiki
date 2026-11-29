@@ -76,6 +76,13 @@ Sau khi quét thành công, bạn được miễn quét trong thời hạn PassT
 Dùng "Tôi quên PassCode (GetCode)" trên màn hình đăng nhập; PassCode mới gửi về Email đã đăng ký.
 
 **Chữ trên màn hình quá nhỏ (Windows)?**
-Dùng nút "Cỡ hiển thị" ở cuối thanh bên trái, hoặc Ctrl + / Ctrl - / Ctrl 0.
+Từ bản 6.11.29: nút "Cỡ chữ" chỉ phóng to chữ, khung giữ nguyên (Ctrl Shift + / Ctrl Shift - / Ctrl Shift 0); nút "Cỡ hiển thị"
+phóng to cả giao diện (Ctrl + / Ctrl - / Ctrl 0). Hai nút nằm ở cuối thanh bên trái của AI Chat/Work và cuối danh sách hội thoại
+của Trao đổi trực tuyến. Trên Android, chữ to nhỏ theo cỡ chữ trong Cài đặt của điện thoại.
+
+**Đổi mô hình AI cho Trợ lý AI (@ai) trong nhóm?**
+Từ bản 6.11.29, khi AI Gateway của Tổ chức đã cập nhật: dùng ô "Trợ lý AI dùng" dưới ô soạn tin. Mô hình chọn riêng cho từng hội
+thoại, dùng chung cho cả nhóm, thành viên nào cũng đổi được, không ảnh hưởng mô hình ở AI Chat/Work cá nhân. Mô hình On-Clouds chỉ
+có khi trong nhóm có Quản trị, Quản trị Đơn vị, Giảng viên hoặc Nhân viên.
 
 Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (mục 2.8 cài đặt, mục 12 câu hỏi thường gặp), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
