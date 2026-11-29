@@ -9,8 +9,8 @@ Bản dùng thử mới nhất: **6.11.29**, tại [trang phát hành](https://g
 
 | Thiết bị | Tệp tải về | Gồm |
 |---|---|---|
-| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.11.29-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1), hướng dẫn cài đặt, mã kiểm tra |
-| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.11.29-Android.zip` | Tệp cài đặt `.apk`, TL1, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.11.29-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.23, hướng dẫn cài đặt, mã kiểm tra |
+| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.11.29-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.23, hướng dẫn cài đặt, mã kiểm tra |
 | iPhone, iPad | Chưa có | Dùng AI Workspace qua trình duyệt web |
 
 - **Trình duyệt web**: mở địa chỉ AI Workspace do Quản trị viên của Tổ chức cung cấp. Khi Tổ chức đã cập nhật bản Web mới, trước
@@ -35,6 +35,10 @@ Gateway của Tổ chức đã cập nhật).
 
 Từ bản 6.11.23, lần đầu đăng nhập trên mỗi thiết bị cần mã xác nhận gửi qua Email, khi AI Gateway của Tổ chức đã cập nhật
 ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
+
+Điểm mới của 6.11.29: nút **Cỡ chữ** trên Windows (chỉ phóng chữ, khung giữ nguyên); ô **Trợ lý AI dùng** trong Trao đổi trực
+tuyến để chọn mô hình AI cho @ai theo từng hội thoại, độc lập với AI Chat/Work. Từ khi AI Gateway của Tổ chức cập nhật, mô hình
+On-Clouds chỉ dành cho vai trò từ Nhân viên trở lên ([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.23, mục 2.8, 4.3, 8.3).
 
 Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; Tổ chức đã chọn được giữ nguyên. Hướng dẫn đầy đủ: tệp
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.

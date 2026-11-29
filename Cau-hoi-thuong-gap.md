@@ -75,14 +75,28 @@ Sau khi quét thành công, bạn được miễn quét trong thời hạn PassT
 **Quên PassCode?**
 Dùng "Tôi quên PassCode (GetCode)" trên màn hình đăng nhập; PassCode mới gửi về Email đã đăng ký.
 
-**Chữ trên màn hình quá nhỏ (Windows)?**
-Từ bản 6.11.29: nút "Cỡ chữ" chỉ phóng to chữ, khung giữ nguyên (Ctrl Shift + / Ctrl Shift - / Ctrl Shift 0); nút "Cỡ hiển thị"
-phóng to cả giao diện (Ctrl + / Ctrl - / Ctrl 0). Hai nút nằm ở cuối thanh bên trái của AI Chat/Work và cuối danh sách hội thoại
-của Trao đổi trực tuyến. Trên Android, chữ to nhỏ theo cỡ chữ trong Cài đặt của điện thoại.
+**Chữ trên màn hình quá nhỏ hoặc quá lớn (Windows)?**
+Từ bản 6.11.29: nút "Cỡ chữ" chỉ phóng to, thu nhỏ chữ, khung và biểu tượng giữ nguyên (Ctrl Shift + / Ctrl Shift - / Ctrl
+Shift 0); nút "Cỡ hiển thị" phóng to cả giao diện (Ctrl + / Ctrl - / Ctrl 0). Hai nút nằm ở cuối thanh bên trái của AI Chat/Work
+và cuối danh sách hội thoại của Trao đổi trực tuyến; bấm vào số phần trăm để về 100%, mức đã chọn được ghi nhớ trên máy. Trên
+Android, chữ to nhỏ theo cỡ chữ trong Cài đặt của điện thoại; trên trình duyệt, dùng chức năng phóng to của trình duyệt (TL1,
+mục 2.8).
 
 **Đổi mô hình AI cho Trợ lý AI (@ai) trong nhóm?**
 Từ bản 6.11.29, khi AI Gateway của Tổ chức đã cập nhật: dùng ô "Trợ lý AI dùng" dưới ô soạn tin. Mô hình chọn riêng cho từng hội
-thoại, dùng chung cho cả nhóm, thành viên nào cũng đổi được, không ảnh hưởng mô hình ở AI Chat/Work cá nhân. Mô hình On-Clouds chỉ
-có khi trong nhóm có Quản trị, Quản trị Đơn vị, Giảng viên hoặc Nhân viên.
+thoại, dùng chung cho cả nhóm, thành viên nào cũng đổi được và mọi người thấy ngay; để "Mặc định" thì dùng mô hình mặc định của
+Tổ chức. Lựa chọn này không ảnh hưởng mô hình ở AI Chat/Work cá nhân, và ngược lại. Trước khi AI Gateway cập nhật, ô này không
+hiện và @ai dùng mô hình đang chọn ở AI Chat/Work (TL1, mục 8.3).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (mục 2.8 cài đặt, mục 12 câu hỏi thường gặp), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
+**Vì sao tôi không thấy mô hình On-Clouds?**
+Khi AI Gateway của Tổ chức đã cập nhật, mô hình On-Clouds (dịch vụ AI qua Internet, tốn phí của Tổ chức) chỉ dành cho Quản trị
+viên, Quản trị Đơn vị, Giảng viên và Nhân viên; mô hình On-Premises thì mọi vai trò đều dùng được (TL1, mục 4.3). Trong Trao đổi
+trực tuyến, danh sách của ô "Trợ lý AI dùng" theo vai trò cao nhất trong các thành viên của hội thoại: nhóm có một Nhân viên thì
+chọn được mô hình On-Clouds, kể cả khi bạn là Sinh viên hay Đối tác. Bên cạnh ô chọn ghi vai trò đó.
+
+**Trợ lý AI báo "Vai trò … không được dùng mô hình On-Clouds …"?**
+Vai trò của bạn, hoặc với Trợ lý AI là vai trò cao nhất trong hội thoại, không được dùng mô hình đã chọn; thường gặp khi người có
+vai trò cao đã rời nhóm. Chọn mô hình On-Premises (trong Trao đổi trực tuyến: ô "Trợ lý AI dùng"); liên hệ Quản trị viên nếu công
+việc cần mô hình này (TL1, mục 12.2).
+
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1, bản 0.23) có trong gói tải về (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến, mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
