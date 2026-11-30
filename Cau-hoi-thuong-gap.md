@@ -99,4 +99,27 @@ Vai trò của bạn, hoặc với Trợ lý AI là vai trò cao nhất trong h�
 vai trò cao đã rời nhóm. Chọn mô hình On-Premises (trong Trao đổi trực tuyến: ô "Trợ lý AI dùng"); liên hệ Quản trị viên nếu công
 việc cần mô hình này (TL1, mục 12.2).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1, bản 0.23) có trong gói tải về (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến, mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
+**Sao chép một đoạn mã hay bảng CSV trong câu trả lời?**
+Khi AI Gateway và bản Web của Tổ chức đã cập nhật, đoạn mã (Python, SQL, JSON…) và dữ liệu CSV trong câu trả lời hiện trong khung
+riêng, có tô màu cú pháp và số dòng. Dùng nút "Sao chép" trên khung để chép đúng nội dung gốc, "Tải về" để lưu thành tệp (.py,
+.csv…; tệp CSV mở bằng Excel vẫn đúng tiếng Việt). Dữ liệu CSV hiện dạng bảng, bấm "Văn bản" để xem nguyên văn. Nút "Sao chép"
+dưới câu trả lời vẫn chép cả câu trả lời (TL1, mục 4.7).
+
+**Lịch sử Làm việc hiện hết câu hỏi rồi mới tới câu trả lời?**
+Đây là lỗi của AI Platform cũ. Khi Tổ chức đã cập nhật, mọi phiên (kể cả phiên cũ) hiện xen kẽ đúng thứ tự Câu hỏi 1, Câu trả lời
+1, Câu hỏi 2… Giờ của câu hỏi trong các phiên cũ có thể sớm hơn thực tế 7 giờ cho tới khi Quản trị viên chạy công cụ sửa giờ;
+nội dung không bị ảnh hưởng (TL1, mục 7).
+
+**Xuất lịch sử một nhóm Trao đổi trực tuyến ra Word?**
+Bấm biểu tượng thành viên ở đầu hội thoại, chọn "Xuất DOCX". Tệp Word gồm thông tin nhóm, danh sách thành viên và toàn bộ tin
+nhắn theo ngày, đúng như bạn thấy trên màn hình (TL1, mục 8.4).
+
+**Kết thúc nhóm thì lịch sử có bị xóa không?**
+Không. Người quản lý nhóm bấm "Kết thúc nhóm" thì nhóm biến khỏi danh sách của mọi thành viên, không ai gửi, sửa, xóa tin nhắn được
+nữa và không mở lại được. Toàn bộ lịch sử (kể cả tin đã xóa và bản trước khi sửa) được lưu nguyên trạng trong cơ sở dữ liệu của
+Tổ chức; chỉ Quản trị viên Tổ chức xem lại được, ở trang "Lưu trữ nhóm", chỉ đọc. Nếu cần giữ lịch sử, hãy "Xuất DOCX" trước khi
+kết thúc nhóm (TL1, mục 8.4 và Phụ lục C.6).
+
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.24 ở
+[kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
+mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.

@@ -40,6 +40,11 @@ Từ bản 6.11.23, lần đầu đăng nhập trên mỗi thiết bị cần m�
 tuyến để chọn mô hình AI cho @ai theo từng hội thoại, độc lập với AI Chat/Work. Từ khi AI Gateway của Tổ chức cập nhật, mô hình
 On-Clouds chỉ dành cho vai trò từ Nhân viên trở lên ([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.23, mục 2.8, 4.3, 8.3).
 
+Sắp có khi Tổ chức cập nhật AI Platform và bản Web (bản ngày 30/11/2026): **khung mã nguồn** trong câu trả lời (Sao chép, Tải
+về, CSV dạng bảng); **Lịch sử Làm việc** xen kẽ đúng câu hỏi, câu trả lời; **Xuất DOCX** lịch sử nhóm, **Kết thúc nhóm** (lịch sử
+lưu nguyên trạng, chỉ Quản trị viên xem ở **Lưu trữ nhóm**). Ứng dụng Windows, Android có các chức năng này từ bản phát hành tiếp
+theo ([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.24, mục 4.7, 7, 8.4, C.6).
+
 Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; Tổ chức đã chọn được giữ nguyên. Hướng dẫn đầy đủ: tệp
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.
 
@@ -47,7 +52,7 @@ On-Clouds chỉ dành cho vai trò từ Nhân viên trở lên ([Câu hỏi thư
 đăng nhập ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.24
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
