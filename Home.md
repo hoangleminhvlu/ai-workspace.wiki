@@ -43,7 +43,8 @@ On-Clouds chỉ dành cho vai trò từ Nhân viên trở lên ([Câu hỏi thư
 Điểm mới của 6.11.30: **khung mã nguồn** trong câu trả lời (Sao chép, Tải về, CSV dạng bảng). Khi Tổ chức đã cập nhật AI
 Platform và bản Web (bản ngày 30/11/2026): **Lịch sử Làm việc** xen kẽ đúng câu hỏi, câu trả lời; **Xuất DOCX** lịch sử nhóm,
 **Kết thúc nhóm** (lịch sử lưu nguyên trạng, chỉ Quản trị viên xem ở **Lưu trữ nhóm**)
-([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.24, mục 4.7, 7, 8.4, C.6).
+([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.24, mục 4.7, 7, 8.4, C.6). AI Workspace của AI-TECH Center đã cập nhật
+ngày 30/11/2026: các chức năng trên dùng được ngay, cả trên bản Web (TL1 bản 0.25 ghi nhãn **ĐÃ CÓ**).
 
 Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; Tổ chức đã chọn được giữ nguyên. Hướng dẫn đầy đủ: tệp
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.
@@ -52,7 +53,7 @@ Platform và bản Web (bản ngày 30/11/2026): **Lịch sử Làm việc** xen
 đăng nhập ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.24
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.25
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 

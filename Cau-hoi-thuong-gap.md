@@ -108,7 +108,7 @@ dưới câu trả lời vẫn chép cả câu trả lời (TL1, mục 4.7).
 **Lịch sử Làm việc hiện hết câu hỏi rồi mới tới câu trả lời?**
 Đây là lỗi của AI Platform cũ. Khi Tổ chức đã cập nhật, mọi phiên (kể cả phiên cũ) hiện xen kẽ đúng thứ tự Câu hỏi 1, Câu trả lời
 1, Câu hỏi 2… Giờ của câu hỏi trong các phiên cũ có thể sớm hơn thực tế 7 giờ cho tới khi Quản trị viên chạy công cụ sửa giờ;
-nội dung không bị ảnh hưởng (TL1, mục 7).
+nội dung không bị ảnh hưởng (TL1, mục 7). AI Workspace của AI-TECH Center đã cập nhật và sửa giờ ngày 30/11/2026.
 
 **Xuất lịch sử một nhóm Trao đổi trực tuyến ra Word?**
 Bấm biểu tượng thành viên ở đầu hội thoại, chọn "Xuất DOCX". Tệp Word gồm thông tin nhóm, danh sách thành viên và toàn bộ tin
@@ -120,6 +120,6 @@ nữa và không mở lại được. Toàn bộ lịch sử (kể cả tin đã
 Tổ chức; chỉ Quản trị viên Tổ chức xem lại được, ở trang "Lưu trữ nhóm", chỉ đọc. Nếu cần giữ lịch sử, hãy "Xuất DOCX" trước khi
 kết thúc nhóm (TL1, mục 8.4 và Phụ lục C.6).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.24 ở
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.25 ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
