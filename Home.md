@@ -5,12 +5,12 @@ AI Workspace là giao diện người dùng của **iThunder AI OS**, nền tả
 và ứng dụng Android (bản dùng thử).
 
 ## Tải về
-Bản dùng thử mới nhất: **6.11.29**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
+Bản dùng thử mới nhất: **6.11.30**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
 
 | Thiết bị | Tệp tải về | Gồm |
 |---|---|---|
-| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.11.29-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.23, hướng dẫn cài đặt, mã kiểm tra |
-| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.11.29-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.23, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.11.30-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.24, hướng dẫn cài đặt, mã kiểm tra |
+| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.11.30-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.24, hướng dẫn cài đặt, mã kiểm tra |
 | iPhone, iPad | Chưa có | Dùng AI Workspace qua trình duyệt web |
 
 - **Trình duyệt web**: mở địa chỉ AI Workspace do Quản trị viên của Tổ chức cung cấp. Khi Tổ chức đã cập nhật bản Web mới, trước
@@ -40,10 +40,10 @@ Từ bản 6.11.23, lần đầu đăng nhập trên mỗi thiết bị cần m�
 tuyến để chọn mô hình AI cho @ai theo từng hội thoại, độc lập với AI Chat/Work. Từ khi AI Gateway của Tổ chức cập nhật, mô hình
 On-Clouds chỉ dành cho vai trò từ Nhân viên trở lên ([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.23, mục 2.8, 4.3, 8.3).
 
-Sắp có khi Tổ chức cập nhật AI Platform và bản Web (bản ngày 30/11/2026): **khung mã nguồn** trong câu trả lời (Sao chép, Tải
-về, CSV dạng bảng); **Lịch sử Làm việc** xen kẽ đúng câu hỏi, câu trả lời; **Xuất DOCX** lịch sử nhóm, **Kết thúc nhóm** (lịch sử
-lưu nguyên trạng, chỉ Quản trị viên xem ở **Lưu trữ nhóm**). Ứng dụng Windows, Android có các chức năng này từ bản phát hành tiếp
-theo ([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.24, mục 4.7, 7, 8.4, C.6).
+Điểm mới của 6.11.30: **khung mã nguồn** trong câu trả lời (Sao chép, Tải về, CSV dạng bảng). Khi Tổ chức đã cập nhật AI
+Platform và bản Web (bản ngày 30/11/2026): **Lịch sử Làm việc** xen kẽ đúng câu hỏi, câu trả lời; **Xuất DOCX** lịch sử nhóm,
+**Kết thúc nhóm** (lịch sử lưu nguyên trạng, chỉ Quản trị viên xem ở **Lưu trữ nhóm**)
+([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.24, mục 4.7, 7, 8.4, C.6).
 
 Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; Tổ chức đã chọn được giữ nguyên. Hướng dẫn đầy đủ: tệp
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.
