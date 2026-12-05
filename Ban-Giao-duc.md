@@ -1,0 +1,37 @@
+# Bản Giáo dục (đang phát triển)
+
+**Bản Giáo dục & Nghiên cứu** của iThunder AI OS đưa các chức năng của hệ thống AI-LMS vào AI Workspace: Lớp Học phần theo
+Học kỳ, đăng ký học phần, thời khóa biểu, bài tập và chấm AI, thi / kiểm tra, tốt nghiệp, thực tập, DevOps Lab. Bản này dùng
+chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đổi trực tuyến và Máy chủ AI với các bản khác.
+
+> **Trạng thái:** đã có trong mã nguồn, đã kiểm thử, **chưa triển khai cho người dùng**. Trường / Khoa sẽ thông báo khi mở dùng.
+
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.1 (DOCX, PDF) trong kho
+[ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
+liệu mẫu.
+
+## Mở ở đâu?
+Đăng nhập AI Workspace của Trường / Khoa, bấm **Lớp Học phần** ở thanh bên trái, chọn học kỳ ở góc trên bên phải.
+
+| Bạn là | Dùng được |
+|---|---|
+| Sinh viên | Lớp của tôi, Thời khóa biểu, Đăng ký học phần (trong thời hạn), nộp bài tập, dự thi, đề xuất đề tài tốt nghiệp, đăng ký thực tập, DevOps Lab |
+| Giảng viên | Trang lớp: giao bài tập, chấm AI rồi duyệt điểm, tạo ca thi, bảng điểm; hướng dẫn tốt nghiệp, chấm Hội đồng; DevOps Lab của môn; Lưu trữ AI-LMS của môn mình dạy |
+| Người giám sát môn, Trưởng Bộ môn | Quản lý lớp (sĩ số, xếp lớp, phân công GV), quản lý Tốt nghiệp / Thực tập |
+| Quản trị đào tạo | Học kỳ và thời hạn đăng ký, Bộ môn, Máy chủ Lab |
+
+## Câu hỏi nhanh
+**Điểm chấm AI có phải điểm chính thức?** Không. Điểm AI chỉ là gợi ý theo rubric của giảng viên; giảng viên duyệt hoặc sửa,
+và sinh viên chỉ thấy điểm khi giảng viên bấm Công bố điểm.
+
+**Bài nộp có bị người khác hoặc Trợ lý AI của nhóm lớp đọc không?** Không. Bài nộp lưu riêng, chỉ giảng viên / người quản lý
+môn đọc được.
+
+**Mật khẩu Code-Server / JupyterLab của DevOps Lab là gì?** PassCode đăng nhập của bạn (như AI-LMS). Trang web không bao giờ
+hiện PassCode.
+
+**Bài làm cũ trên AI-LMS đi đâu?** Khi chuyển đổi, tài liệu giảng dạy được chép vào Kho Môn (thư mục AI-LMS); bài làm, đồ án
+của sinh viên được chép vào Kho cá nhân của từng sinh viên (thư mục AI-LMS) và vào Lưu trữ AI-LMS chỉ giảng viên / người quản
+lý môn xem. Trong thời gian chuyển tiếp, AI-LMS vẫn chạy song song.
+
+Góp ý: [Góp ý và báo lỗi](Gop-y-va-bao-loi).
