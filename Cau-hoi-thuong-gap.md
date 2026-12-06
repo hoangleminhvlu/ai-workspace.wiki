@@ -99,6 +99,20 @@ Vai trò của bạn, hoặc với Trợ lý AI là vai trò cao nhất trong h�
 vai trò cao đã rời nhóm. Chọn mô hình On-Premises (trong Trao đổi trực tuyến: ô "Trợ lý AI dùng"); liên hệ Quản trị viên nếu công
 việc cần mô hình này (TL1, mục 12.2).
 
+**Chế độ "Tự động" chọn mô hình AI thế nào?**
+Khi Tổ chức đã cập nhật AI Platform và bản Web, ô chọn mô hình (AI Chat/Work và ô "Trợ lý AI dùng" của Trao đổi trực tuyến) có mục
+**Tự động (AI Gateway chọn mô hình)**. AI Gateway nhận ra loại câu hỏi và độ phức tạp rồi chọn mô hình On-Premise phù hợp nhất.
+Mô hình On-Clouds chỉ được dùng khi vai trò được phép (trong nhóm: vai trò cao nhất) **và** có khuyến cáo: câu hỏi cần tin mới trên
+Internet, tác vụ nặng mà mô hình On-Clouds tốt hơn rõ rệt, hoặc Máy chủ AI nội bộ chưa phục vụ được. Câu trả lời dùng tài liệu trong
+Kho, tệp đính kèm luôn chạy On-Premise. Rê chuột lên nhãn "Tự động · <loại câu hỏi>" để xem lý do; muốn dùng một mô hình cố định
+thì chọn mô hình đó như trước (TL2, mục 8.10).
+
+**Dưới câu trả lời có dòng "Khuyến cáo: … mô hình On-Clouds phù hợp hơn"?**
+AI Gateway thấy mô hình On-Clouds phù hợp hơn cho câu hỏi này nhưng vai trò của bạn (hoặc vai trò cao nhất của nhóm) chưa được dùng
+mô hình On-Clouds, nên vẫn trả lời bằng mô hình On-Premise. Liên hệ Quản trị viên nếu công việc cần mô hình đó. Dòng "Giữ mô hình
+On-Premise vì câu trả lời dùng Tri thức nội bộ" nghĩa là câu trả lời có dùng tài liệu trong Kho nên không gửi ra dịch vụ AI qua
+Internet.
+
 **Sao chép một đoạn mã hay bảng CSV trong câu trả lời?**
 Khi AI Gateway và bản Web của Tổ chức đã cập nhật, đoạn mã (Python, SQL, JSON…) và dữ liệu CSV trong câu trả lời hiện trong khung
 riêng, có tô màu cú pháp và số dòng. Dùng nút "Sao chép" trên khung để chép đúng nội dung gốc, "Tải về" để lưu thành tệp (.py,
