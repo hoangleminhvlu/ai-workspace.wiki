@@ -68,7 +68,7 @@ Tự động dùng được ngay trên bản Web và ứng dụng 6.12.6; ứng 
 đăng nhập ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.27 (có sẵn trong gói tải về)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.28 (gói tải về 6.12.6 kèm bản 0.27; bản 0.28 thêm kết quả thử ứng dụng ở mục 2.8)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.28
 - [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.2 (tải về từ kho; xem [Bản Giáo dục](Ban-Giao-duc))
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
