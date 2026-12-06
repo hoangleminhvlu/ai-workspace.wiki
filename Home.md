@@ -70,7 +70,7 @@ Tự động dùng được ngay trên bản Web và ứng dụng 6.12.6; ứng 
 ## Tài liệu
 - [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.28 (có sẵn trong gói tải về)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.29
-- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.2 (tải về từ kho; xem [Bản Giáo dục](Ban-Giao-duc))
+- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.3 (tải về từ kho; xem [Bản Giáo dục](Ban-Giao-duc))
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
 ## Góp ý, báo lỗi, đặt hàng phát triển

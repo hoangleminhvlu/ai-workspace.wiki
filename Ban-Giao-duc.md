@@ -5,9 +5,9 @@ Học kỳ, đăng ký học phần, thời khóa biểu, bài tập và chấm 
 chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đổi trực tuyến và Máy chủ AI với các bản khác.
 
 > **Trạng thái:** đã có trong mã nguồn, đã kiểm thử, **chưa triển khai cho người dùng**. Trường / Khoa sẽ thông báo khi mở dùng.
-> Ứng dụng Windows, Android 6.12.6 chưa có mục Lớp Học phần; khi Bản Giáo dục được mở, dùng bản Web.
+> Ứng dụng Windows, Android 6.12.6 (đã thử ngày 06/12/2026) chưa có mục Lớp Học phần; khi Bản Giáo dục được mở, dùng bản Web.
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.2 (DOCX, PDF), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.3 (DOCX, PDF), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
