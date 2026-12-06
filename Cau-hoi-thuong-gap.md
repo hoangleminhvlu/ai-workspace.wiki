@@ -100,7 +100,7 @@ vai trò cao đã rời nhóm. Chọn mô hình On-Premises (trong Trao đổi t
 việc cần mô hình này (TL1, mục 12.2).
 
 **Chế độ "Tự động" chọn mô hình AI thế nào?**
-Khi Tổ chức đã cập nhật AI Platform và bản Web, ô chọn mô hình (AI Chat/Work và ô "Trợ lý AI dùng" của Trao đổi trực tuyến) có mục
+Khi Tổ chức đã cập nhật AI Platform và bản Web (AI-TECH Center: từ 06/12/2026), trên bản Web và ứng dụng từ 6.12.6, ô chọn mô hình (AI Chat/Work và ô "Trợ lý AI dùng" của Trao đổi trực tuyến) có mục
 **Tự động (AI Gateway chọn mô hình)**. AI Gateway nhận ra loại câu hỏi và độ phức tạp rồi chọn mô hình On-Premise phù hợp nhất.
 Mô hình On-Clouds chỉ được dùng khi vai trò được phép (trong nhóm: vai trò cao nhất) **và** có khuyến cáo: câu hỏi cần tin mới trên
 Internet, tác vụ nặng mà mô hình On-Clouds tốt hơn rõ rệt, hoặc Máy chủ AI nội bộ chưa phục vụ được. Câu trả lời dùng tài liệu trong
@@ -134,6 +134,6 @@ nữa và không mở lại được. Toàn bộ lịch sử (kể cả tin đã
 Tổ chức; chỉ Quản trị viên Tổ chức xem lại được, ở trang "Lưu trữ nhóm", chỉ đọc. Nếu cần giữ lịch sử, hãy "Xuất DOCX" trước khi
 kết thúc nhóm (TL1, mục 8.4 và Phụ lục C.6).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.26 ở
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.27 ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.

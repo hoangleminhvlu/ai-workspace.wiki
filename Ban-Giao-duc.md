@@ -5,8 +5,9 @@ Học kỳ, đăng ký học phần, thời khóa biểu, bài tập và chấm 
 chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đổi trực tuyến và Máy chủ AI với các bản khác.
 
 > **Trạng thái:** đã có trong mã nguồn, đã kiểm thử, **chưa triển khai cho người dùng**. Trường / Khoa sẽ thông báo khi mở dùng.
+> Ứng dụng Windows, Android 6.12.6 chưa có mục Lớp Học phần; khi Bản Giáo dục được mở, dùng bản Web.
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.1 (DOCX, PDF) trong kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.2 (DOCX, PDF), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
@@ -23,6 +24,9 @@ liệu mẫu.
 ## Câu hỏi nhanh
 **Điểm chấm AI có phải điểm chính thức?** Không. Điểm AI chỉ là gợi ý theo rubric của giảng viên; giảng viên duyệt hoặc sửa,
 và sinh viên chỉ thấy điểm khi giảng viên bấm Công bố điểm.
+
+**Chấm AI có dùng chế độ Tự động không?** Không. Chấm AI luôn dùng một mô hình cố định (mô hình chọn cho bài tập, ca
+thi, hoặc mô hình chấm mặc định của Trường), để mọi bài cùng bài tập được chấm bằng cùng một mô hình (TL3, mục 3.3).
 
 **Bài nộp có bị người khác hoặc Trợ lý AI của nhóm lớp đọc không?** Không. Bài nộp lưu riêng, chỉ giảng viên / người quản lý
 môn đọc được.
