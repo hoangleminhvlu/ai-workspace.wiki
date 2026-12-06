@@ -13,6 +13,14 @@ Bản dùng thử mới nhất: **6.12.6**, tại [trang phát hành](https://gi
 | Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.6-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.27, hướng dẫn cài đặt, mã kiểm tra |
 | iPhone, iPad | Chưa có | Dùng AI Workspace qua trình duyệt web |
 
+Đã thử bản 6.12.6 (06/12/2026):
+- **Windows 11**: bộ cài chạy được, cài đè bản cũ, giữ nguyên Tổ chức đã chọn và các tùy chọn, cập nhật lối tắt Start Menu và
+  Desktop; ứng dụng kết nối AI Gateway, chọn chế độ Tự động và nhận câu trả lời (dữ liệu giả lập), nút Cỡ chữ; lựa chọn được giữ
+  sau khi mở lại ứng dụng.
+- **Android**: APK cài đè bản 6.11.30 trên máy ảo Android 16; kết nối AI Gateway, chọn chế độ Tự động và nhận câu trả lời (dữ
+  liệu giả lập), lựa chọn được giữ sau khi mở lại ứng dụng. Đang thử thêm trên điện thoại thật.
+- Chưa thử với tài khoản thật: đăng nhập PassCode + FaceID, gọi thoại và video. Gặp lỗi, xin báo theo [Góp ý và báo lỗi](Gop-y-va-bao-loi).
+
 - **Trình duyệt web**: mở địa chỉ AI Workspace do Quản trị viên của Tổ chức cung cấp. Khi Tổ chức đã cập nhật bản Web mới, trước
   trang Đăng nhập có thông báo "Nên dùng ứng dụng AI Workspace" dẫn tới trang phát hành này; bấm "Tiếp tục bằng Web App" để đăng
   nhập trên trình duyệt như bình thường ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
