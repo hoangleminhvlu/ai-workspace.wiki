@@ -50,7 +50,7 @@ ngày 30/11/2026: các chức năng trên dùng được ngay, cả trên bản 
 Gateway đọc từng câu hỏi (lập trình, phân tích, soạn thảo, dịch, hỏi Kho…) rồi chọn mô hình phù hợp, ưu tiên Tri thức nội bộ và
 mô hình On-Premise; mô hình On-Clouds chỉ được dùng khi vai trò của bạn được phép và có khuyến cáo. Dưới câu trả lời có nhãn
 "Tự động · <loại câu hỏi>" cho biết vì sao chọn mô hình đó. Chức năng đã hoàn thành, dùng được khi Tổ chức cập nhật AI Platform và
-bản Web; ứng dụng Windows, Android có từ bản phát hành sau 6.11.30 ([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL2 bản 0.27, mục 8.10).
+bản Web; ứng dụng Windows, Android có từ bản phát hành sau 6.11.30 ([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.26, mục 4.3; TL2 bản 0.27, mục 8.10).
 
 Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; Tổ chức đã chọn được giữ nguyên. Hướng dẫn đầy đủ: tệp
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.
@@ -59,7 +59,7 @@ bản Web; ứng dụng Windows, Android có từ bản phát hành sau 6.11.30 
 đăng nhập ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.25
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.26
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.27
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
