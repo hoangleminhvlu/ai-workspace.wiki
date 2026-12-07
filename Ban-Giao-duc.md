@@ -11,11 +11,12 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > Nhóm trao đổi riêng); sinh viên, giảng viên được xếp lớp theo AI-LMS. Không thấy lớp của mình: báo qua [Góp ý và báo lỗi](Gop-y-va-bao-loi).
 > **Đăng ký học phần Học kỳ 252 đang mở tới 23:59 Chủ nhật 20/12/2026.** Sĩ số mặc định: lớp lý thuyết 60, nhóm thực hành
 > 30 (lớp đông hơn giữ số sinh viên hiện có, đã đủ chỗ). Người giám sát môn chỉnh sĩ số ở thẻ Quản lý lớp.
-> Đã thử ngày 07/12/2026 với một tài khoản sinh viên: đăng ký, đổi lớp, rút môn chạy đúng; lớp trùng lịch, lớp đủ chỗ bị chặn kèm lý do.
+> Đã thử ngày 07/12/2026 trên bản Web với một tài khoản sinh viên: đăng ký, đổi lớp, rút môn chạy đúng; lớp trùng lịch hiện cảnh báo,
+> lớp đủ chỗ không chọn được.
 > Ứng dụng Windows, Android 6.12.6 chưa có mục Lớp Học phần: **dùng bản Web** để đánh giá.
 > DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.7 (DOCX, PDF), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.8 (DOCX, PDF), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
