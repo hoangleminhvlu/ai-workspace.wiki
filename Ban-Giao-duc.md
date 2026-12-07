@@ -14,7 +14,7 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > Ứng dụng Windows, Android 6.12.6 chưa có mục Lớp Học phần: **dùng bản Web** để đánh giá.
 > DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.5 (DOCX, PDF), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.6 (DOCX, PDF), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
