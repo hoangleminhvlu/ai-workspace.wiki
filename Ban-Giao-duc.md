@@ -1,18 +1,21 @@
-# Bản Giáo dục (đang phát triển)
+# Bản Giáo dục (dùng thử)
 
 **Bản Giáo dục & Nghiên cứu** của iThunder AI OS đưa các chức năng của hệ thống AI-LMS vào AI Workspace: Lớp Học phần theo
 Học kỳ, đăng ký học phần, thời khóa biểu, bài tập và chấm AI, thi / kiểm tra, tốt nghiệp, thực tập, DevOps Lab. Bản này dùng
 chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đổi trực tuyến và Máy chủ AI với các bản khác.
 
-> **Trạng thái:** đã có trong mã nguồn, đã kiểm thử, **chưa triển khai cho người dùng**. Trường / Khoa sẽ thông báo khi mở dùng.
-> Ứng dụng Windows, Android 6.12.6 (đã thử ngày 06/12/2026) chưa có mục Lớp Học phần; khi Bản Giáo dục được mở, dùng bản Web.
+> **Trạng thái:** từ ngày 07/12/2026, Bản Giáo dục **chạy dùng thử tại AI Gateway của Khoa Công nghệ Thông tin (VLU-CNTT)**,
+> https://ai-tech.vlu.edu.vn, để sinh viên, giảng viên và người quản lý đào tạo **đánh giá và góp ý**. Giao diện có thể thay
+> đổi theo góp ý trong thời gian đánh giá. Các Tổ chức khác vẫn chạy Bản Doanh nghiệp.
+> Ứng dụng Windows, Android 6.12.6 chưa có mục Lớp Học phần: **dùng bản Web** để đánh giá.
+> DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.3 (DOCX, PDF), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.4 (DOCX, PDF), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
 ## Mở ở đâu?
-Đăng nhập AI Workspace của Trường / Khoa, bấm **Lớp Học phần** ở thanh bên trái, chọn học kỳ ở góc trên bên phải.
+Đăng nhập AI Workspace của Khoa CNTT (https://ai-tech.vlu.edu.vn) bằng bản Web, bấm **Lớp Học phần** ở thanh bên trái, chọn học kỳ ở góc trên bên phải.
 
 | Bạn là | Dùng được |
 |---|---|
@@ -38,4 +41,4 @@ hiện PassCode.
 của sinh viên được chép vào Kho cá nhân của từng sinh viên (thư mục AI-LMS) và vào Lưu trữ AI-LMS chỉ giảng viên / người quản
 lý môn xem. Trong thời gian chuyển tiếp, AI-LMS vẫn chạy song song.
 
-Góp ý: [Góp ý và báo lỗi](Gop-y-va-bao-loi).
+Góp ý trong thời gian đánh giá: [Góp ý và báo lỗi](Gop-y-va-bao-loi) (ghi rõ vai trò và màn hình đang dùng).
