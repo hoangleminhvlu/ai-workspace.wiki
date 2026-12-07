@@ -9,6 +9,8 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > đổi theo góp ý trong thời gian đánh giá. Các Tổ chức khác vẫn chạy Bản Doanh nghiệp.
 > **Dữ liệu:** đã có danh mục đào tạo từ AI-LMS và các Lớp Học phần của **Học kỳ 252** (206 lớp, mỗi lớp có Kho Dữ liệu và
 > Nhóm trao đổi riêng); sinh viên, giảng viên được xếp lớp theo AI-LMS. Không thấy lớp của mình: báo qua [Góp ý và báo lỗi](Gop-y-va-bao-loi).
+> **Đăng ký học phần Học kỳ 252 đang mở tới 23:59 Chủ nhật 20/12/2026.** Sĩ số mặc định: lớp lý thuyết 60, nhóm thực hành
+> 30 (lớp đông hơn giữ số sinh viên hiện có, đã đủ chỗ). Người giám sát môn chỉnh sĩ số ở thẻ Quản lý lớp.
 > Ứng dụng Windows, Android 6.12.6 chưa có mục Lớp Học phần: **dùng bản Web** để đánh giá.
 > DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
 
@@ -32,6 +34,10 @@ và sinh viên chỉ thấy điểm khi giảng viên bấm Công bố điểm.
 
 **Chấm AI có dùng chế độ Tự động không?** Không. Chấm AI luôn dùng một mô hình cố định (mô hình chọn cho bài tập, ca
 thi, hoặc mô hình chấm mặc định của Trường), để mọi bài cùng bài tập được chấm bằng cùng một mô hình (TL3, mục 3.3).
+
+**Đăng ký học phần thế nào?** Thẻ **Đăng ký học phần**: chọn môn, chọn lớp lý thuyết (và nhóm thực hành nếu có), bấm
+Đăng ký lớp đã chọn. Lớp đủ sĩ số, trùng lịch với lớp bạn đã có hoặc không dành cho khóa của bạn thì không đăng ký được; khi
+đó có thể bấm Đăng ký Môn (chờ xếp lớp). Chi tiết: TL3, mục 2.2.
 
 **Bài nộp có bị người khác hoặc Trợ lý AI của nhóm lớp đọc không?** Không. Bài nộp lưu riêng, chỉ giảng viên / người quản lý
 môn đọc được.
