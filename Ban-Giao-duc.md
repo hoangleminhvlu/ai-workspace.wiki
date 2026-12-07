@@ -7,15 +7,17 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > **Trạng thái:** từ ngày 07/12/2026, Bản Giáo dục **chạy dùng thử tại AI Gateway của Khoa Công nghệ Thông tin (VLU-CNTT)**,
 > https://ai-tech.vlu.edu.vn, để sinh viên, giảng viên và người quản lý đào tạo **đánh giá và góp ý**. Giao diện có thể thay
 > đổi theo góp ý trong thời gian đánh giá. Các Tổ chức khác vẫn chạy Bản Doanh nghiệp.
+> **Dữ liệu:** đã có danh mục đào tạo từ AI-LMS và các Lớp Học phần của **Học kỳ 252** (206 lớp, mỗi lớp có Kho Dữ liệu và
+> Nhóm trao đổi riêng); sinh viên, giảng viên được xếp lớp theo AI-LMS. Không thấy lớp của mình: báo qua [Góp ý và báo lỗi](Gop-y-va-bao-loi).
 > Ứng dụng Windows, Android 6.12.6 chưa có mục Lớp Học phần: **dùng bản Web** để đánh giá.
 > DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.4 (DOCX, PDF), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.5 (DOCX, PDF), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
 ## Mở ở đâu?
-Đăng nhập AI Workspace của Khoa CNTT (https://ai-tech.vlu.edu.vn) bằng bản Web, bấm **Lớp Học phần** ở thanh bên trái, chọn học kỳ ở góc trên bên phải.
+Đăng nhập AI Workspace của Khoa CNTT (https://ai-tech.vlu.edu.vn) bằng bản Web, bấm **Lớp Học phần** ở thanh bên trái, chọn học kỳ ở góc trên bên phải (Học kỳ 252).
 
 | Bạn là | Dùng được |
 |---|---|
