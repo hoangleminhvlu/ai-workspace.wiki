@@ -1,13 +1,17 @@
 # Câu hỏi thường gặp
 
-**Ứng dụng mở ra AI Workspace của AI-TECH Center, Tổ chức của tôi ở đâu?**
-Lần đầu mở, ứng dụng tự vào AI Workspace của AI-TECH Center. Trên màn hình đăng nhập, chọn Tổ chức của bạn trong ô
-"Chọn Tổ chức" rồi bấm "Chuyển". Ứng dụng ghi nhớ Tổ chức sau lần đăng nhập thành công đầu tiên.
+**Mở ứng dụng lần đầu, tôi vào Tổ chức của mình thế nào?**
+Từ bản 6.12.9, ứng dụng không có danh sách Tổ chức sẵn và không tự vào AI Workspace của AI-TECH Center. Hỏi Quản trị viên của
+Tổ chức địa chỉ AI Gateway, dạng `https://<tên miền>` (qua Internet) hoặc `http://<địa chỉ IP>:<cổng>` (trong mạng nội bộ; máy
+tính, điện thoại phải nối vào mạng của Tổ chức qua Wi-Fi nội bộ hoặc VPN). Địa chỉ cũng hiện trên trang web AI Workspace của
+Tổ chức, có nút "Sao chép". Nhập vào màn hình đăng nhập rồi bấm "Kết nối"; kiểm tra khung "AI Workspace của Tổ chức" đúng tên
+Tổ chức của bạn rồi nhập PassCode.
 
-**Tổ chức của tôi không có trong danh sách?**
-Thường là Tổ chức có máy chủ AI chỉ chạy trong mạng nội bộ. Chọn mục cuối "Tổ chức khác: nhập địa chỉ do Quản trị viên
-cung cấp…", nhập địa chỉ mà Quản trị viên của Tổ chức cung cấp rồi bấm "Kết nối". Máy tính, điện thoại phải nối vào mạng của Tổ chức (Wi-Fi nội bộ hoặc VPN).
-Ứng dụng không hiển thị lại địa chỉ này.
+**Khi nào ứng dụng ghi nhớ địa chỉ AI Gateway?**
+Sau lần đăng nhập thành công đầu tiên: quét FaceID xong (lần đầu trên thiết bị mới, Tổ chức chấp nhận thiết bị khi bạn nhập mã
+xác nhận gửi tới Email), hoặc nhập PassCode khi thời hạn PassTime còn hiệu lực (kể cả trên thiết bị mới, không phải quét khuôn
+mặt). Lần sau ứng dụng vào thẳng Tổ chức đó và không hiển thị lại địa chỉ. Muốn vào Tổ chức khác: bấm "Nhập địa chỉ AI Gateway
+khác". Đã đăng nhập bằng bản 6.12.8 trở về trước: cài bản mới đè lên, ứng dụng vẫn nhớ Tổ chức của bạn.
 
 **Windows báo "Windows protected your PC" khi cài?**
 Bộ cài bản dùng thử chưa được ký số. Bấm "More info", rồi "Run anyway" nếu tệp tải từ trang
@@ -45,7 +49,7 @@ báo này chỉ có ở Tổ chức chưa đóng bản Web.
 Tổ chức của bạn đã đóng bản Web: AI Workspace chỉ dùng qua Desktop App (Windows 11, khuyến nghị) hoặc Mobile App (Android, để trải
 nghiệm). Trên trang đó, bấm "Desktop App" hoặc "Mobile App" để tải, cài theo `HUONG_DAN_CAI_DAT.txt`, rồi nhập địa chỉ AI Gateway hiện
 trên trang (nút "Sao chép") vào màn hình đăng nhập của ứng dụng. Chưa có ứng dụng cho iPhone, iPad, máy Mac: liên hệ Quản trị viên.
-Tài liệu TL1 (PDF) tải ngay trên trang này (TL1 bản 0.30, mục 2.4).
+Tài liệu TL1 (PDF) tải ngay trên trang này (TL1 bản 0.31, mục 2.4).
 
 **Bấm nút tải ứng dụng nhưng không mở được trang GitHub?**
 Mạng của bạn có thể không vào được Internet hoặc chặn GitHub. Dùng mạng khác để tải, hoặc nhận bộ cài từ Quản trị viên của Tổ chức.

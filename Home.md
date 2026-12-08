@@ -5,21 +5,20 @@ AI Workspace là giao diện người dùng của **iThunder AI OS**, nền tả
 **Mobile App** (Android, để trải nghiệm), bản dùng thử. Bản Web trên trình duyệt đang đóng lại (xem bên dưới).
 
 ## Tải về
-Bản dùng thử mới nhất: **6.12.8**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
+Bản dùng thử mới nhất: **6.12.9**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
 
 | Thiết bị | Tệp tải về | Gồm |
 |---|---|---|
-| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.8-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.30, hướng dẫn cài đặt, mã kiểm tra |
-| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.8-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.30, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.9-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.31, hướng dẫn cài đặt, mã kiểm tra |
+| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.9-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.31, hướng dẫn cài đặt, mã kiểm tra |
 | iPhone, iPad | Chưa có | Dùng máy Windows 11 hoặc Android; trình duyệt web chỉ dùng được khi Tổ chức chưa đóng bản Web |
 
-Đã thử bản 6.12.8 (08/12/2026), trên bản build cùng mã nguồn với gói phát hành, AI Gateway giả lập và dữ liệu mẫu:
-- **Windows 11**: mục Lớp Học phần hiện khi Tổ chức bật Bản Giáo dục, ẩn khi không bật; tải lại trang Lớp Học phần hiện đúng;
-  bấm liên kết ngoài (Code-Server của DevOps Lab) mở bằng trình duyệt mặc định.
-- **Android** (máy ảo Android 16): mục Lớp Học phần hiện / ẩn theo Tổ chức; tải lại trang Lớp Học phần hiện đúng; chọn tệp nộp
-  bài mở trình chọn tệp; liên kết ngoài mở bằng trình duyệt.
-- Chưa chạy chính bộ cài, tệp `.apk` trong gói 6.12.8 trên máy; các phần khác giữ như bản 6.12.6 (bộ cài cài đè bản cũ, giữ
-  Tổ chức đã chọn và các tùy chọn).
+Đã thử bản 6.12.9 (08/12/2026), trên bản build cùng mã nguồn với gói phát hành (mở như ứng dụng Windows trên trình duyệt
+Chromium), AI Gateway giả lập: lần đầu mở chỉ có ô nhập địa chỉ AI Gateway; địa chỉ chưa được ghi nhớ khi PassCode còn cần quét
+khuôn mặt, được ghi nhớ khi PassCode trong thời hạn PassTime; mở lại ứng dụng hiện đúng Tổ chức đã nhớ.
+- Các phần khác giữ như bản 6.12.8, đã thử trên **Windows 11** và **Android** (máy ảo Android 16): mục Lớp Học phần hiện / ẩn
+  theo Tổ chức, tải lại trang Lớp Học phần, chọn tệp nộp bài, liên kết ngoài mở bằng trình duyệt.
+- Chưa chạy chính bộ cài, tệp `.apk` trong gói 6.12.9 trên máy.
 - Chưa thử với tài khoản thật: đăng nhập PassCode + FaceID, gọi thoại và video. Gặp lỗi, xin báo theo [Góp ý và báo lỗi](Gop-y-va-bao-loi).
 
 **Bản Web đóng lại (đang phát triển, áp dụng khi Tổ chức cập nhật bản Web).** Mỗi Tổ chức tự quản lý AI Gateway của mình
@@ -70,20 +69,26 @@ mô hình On-Premise; mô hình On-Clouds chỉ được dùng khi vai trò củ
 Tự động dùng được ngay trên bản Web và ứng dụng 6.12.6; ứng dụng 6.11.30 trở về trước chưa có mục này, hãy cài bản mới
 ([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.27, mục 4.3, ghi nhãn **ĐÃ CÓ**; TL2 bản 0.28, mục 8.10).
 
+Điểm mới của 6.12.9: **tự nhập địa chỉ AI Gateway của Tổ chức.** Ứng dụng không còn ô "Chọn Tổ chức" và không tự vào AI
+Workspace của AI-TECH Center. Lần đầu mở, nhập địa chỉ do Quản trị viên của Tổ chức cung cấp (`https://<tên miền>` hoặc
+`http://<địa chỉ IP>:<cổng>`, cũng hiện trên trang web AI Workspace của Tổ chức) rồi bấm "Kết nối". Địa chỉ được ghi nhớ sau
+lần đăng nhập thành công đầu tiên: quét FaceID xong (Tổ chức đã chấp nhận thiết bị qua mã xác nhận Email), hoặc nhập PassCode
+khi còn trong thời hạn PassTime (kể cả trên thiết bị mới). Muốn vào Tổ chức khác: bấm "Nhập địa chỉ AI Gateway khác".
+
 Điểm mới của 6.12.8: **một ứng dụng cho cả Doanh nghiệp và Giáo dục.** Không có ứng dụng riêng cho Bản Giáo dục: khi đăng nhập
 vào AI Gateway của Tổ chức đã bật [Bản Giáo dục](Ban-Giao-duc) (hiện là Khoa CNTT), thanh bên trái có thêm mục **Lớp Học phần**;
 Tổ chức khác thấy giao diện như trước. Ngoài ra: sửa lỗi trang trắng khi mở lại trang có đường dẫn nhiều cấp (một Lớp Học phần,
 Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu trả lời AI, DevOps Lab, trang tải ứng dụng) bằng trình duyệt mặc
 định, trước đây bấm không có tác dụng ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
-Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; Tổ chức đã chọn được giữ nguyên. Hướng dẫn đầy đủ: tệp
+Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; nếu đã đăng nhập thành công, ứng dụng vẫn nhớ AI Gateway của Tổ chức. Hướng dẫn đầy đủ: tệp
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.
 
-Ứng dụng Windows và Android mở sẵn AI Workspace của AI-TECH Center; người dùng Tổ chức khác chọn Tổ chức của mình trên màn hình
-đăng nhập ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
+Ứng dụng Windows và Android không có danh sách Tổ chức sẵn: mỗi người dùng nhập địa chỉ AI Gateway do Quản trị viên của Tổ
+chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.30 (có sẵn trong gói tải về)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.31 (có sẵn trong gói tải về)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.29
 - [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.9 (tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)

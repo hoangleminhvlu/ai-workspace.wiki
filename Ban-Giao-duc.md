@@ -14,7 +14,7 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > Đã thử ngày 07/12/2026 trên bản Web với một tài khoản sinh viên: đăng ký, đổi lớp, rút môn chạy đúng; lớp trùng lịch hiện cảnh báo,
 > lớp đủ chỗ không chọn được.
 > Từ **ứng dụng Windows, Android 6.12.8** ([tải về](https://github.com/hoangleminhvlu/ai-workspace/releases/latest)), mục Lớp
-> Học phần có ngay trong ứng dụng khi chọn Tổ chức Khoa CNTT, không cần ứng dụng riêng (đã thử với AI Gateway giả lập, chưa thử
+> Học phần có ngay trong ứng dụng khi đăng nhập AI Gateway của Khoa CNTT, không cần ứng dụng riêng (đã thử với AI Gateway giả lập, chưa thử
 > với AI Gateway của Khoa). Bản 6.12.6 trở về trước chưa có mục này: cài bản mới hoặc dùng bản Web.
 > Bản Web hiện tại: tải lại (F5) trang một Lớp Học phần có thể ra trang trắng; bấm **Lớp Học phần** từ trang chủ để mở lại
 > (đã sửa trong ứng dụng 6.12.8, bản Web sẽ được cập nhật sau).
@@ -25,7 +25,7 @@ Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.9 (
 liệu mẫu.
 
 ## Mở ở đâu?
-Đăng nhập AI Workspace của Khoa CNTT (https://ai-tech.vlu.edu.vn) bằng bản Web, hoặc ứng dụng 6.12.8 (chọn Tổ chức Khoa CNTT), bấm **Lớp Học phần** ở thanh bên trái, chọn học kỳ ở góc trên bên phải (Học kỳ 252).
+Đăng nhập AI Workspace của Khoa CNTT (https://ai-tech.vlu.edu.vn) bằng bản Web, hoặc ứng dụng từ 6.12.9 (nhập địa chỉ AI Gateway của Khoa CNTT), bấm **Lớp Học phần** ở thanh bên trái, chọn học kỳ ở góc trên bên phải (Học kỳ 252).
 
 | Bạn là | Dùng được |
 |---|---|
