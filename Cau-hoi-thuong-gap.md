@@ -32,13 +32,20 @@ Tệp ZIP có thể đã được đóng gói lại cùng phiên bản (ví dụ
 bên trong không đổi, đối chiếu với `SHA256SUMS.txt`.
 
 **Có bản cho iPhone, iPad không?**
-Chưa có. Trên iPhone, iPad, hãy dùng AI Workspace qua trình duyệt web (Safari) tại địa chỉ do Quản trị viên của Tổ chức cung cấp.
+Chưa có. Hãy dùng AI Workspace trên máy Windows 11 hoặc điện thoại Android. Trình duyệt web (Safari) chỉ đăng nhập được khi Tổ chức
+chưa đóng bản Web.
 
 **Bản Web hiện thông báo "Nên dùng ứng dụng AI Workspace"?**
 Bản Web luôn phải kiểm tra người thật khi quét FaceID; ứng dụng Windows, Android an toàn và tiện lợi hơn. Đây là khuyến nghị, không
 bắt buộc: bấm "Windows Desktop" hoặc "Android Mobile" để mở trang phát hành, hoặc "Tiếp tục bằng Web App" để đăng nhập như bình thường.
-Thông báo hiện một lần trong mỗi thẻ (tab) trình duyệt; xem lại bằng "Tải ứng dụng Windows / Android" ở cuối trang Đăng nhập. Bạn chỉ
-thấy thông báo khi Tổ chức đã cập nhật bản Web mới.
+Thông báo hiện một lần trong mỗi thẻ (tab) trình duyệt; xem lại bằng "Tải ứng dụng Windows / Android" ở cuối trang Đăng nhập. Thông
+báo này chỉ có ở Tổ chức chưa đóng bản Web.
+
+**Mở AI Workspace bằng trình duyệt chỉ thấy trang giới thiệu, không có ô PassCode?**
+Tổ chức của bạn đã đóng bản Web: AI Workspace chỉ dùng qua Desktop App (Windows 11, khuyến nghị) hoặc Mobile App (Android, để trải
+nghiệm). Trên trang đó, bấm "Desktop App" hoặc "Mobile App" để tải, cài theo `HUONG_DAN_CAI_DAT.txt`, rồi nhập địa chỉ AI Gateway hiện
+trên trang (nút "Sao chép") vào màn hình đăng nhập của ứng dụng. Chưa có ứng dụng cho iPhone, iPad, máy Mac: liên hệ Quản trị viên.
+Tài liệu TL1 (PDF) tải ngay trên trang này (TL1 bản 0.30, mục 2.4).
 
 **Bấm nút tải ứng dụng nhưng không mở được trang GitHub?**
 Mạng của bạn có thể không vào được Internet hoặc chặn GitHub. Dùng mạng khác để tải, hoặc nhận bộ cài từ Quản trị viên của Tổ chức.

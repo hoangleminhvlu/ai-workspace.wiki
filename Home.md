@@ -1,8 +1,8 @@
 # iThunder AI Workspace
 
 AI Workspace là giao diện người dùng của **iThunder AI OS**, nền tảng AI dùng chung chạy trên hạ tầng của Tổ chức
-(On-Premise), do Trung tâm AI-TECH, Trường Đại học Văn Lang phát triển. Dùng được qua trình duyệt web, ứng dụng Windows 11
-và ứng dụng Android (bản dùng thử).
+(On-Premise), do Trung tâm AI-TECH, Trường Đại học Văn Lang phát triển. Dùng qua **Desktop App** (Windows 11, khuyến nghị) và
+**Mobile App** (Android, để trải nghiệm), bản dùng thử. Bản Web trên trình duyệt đang đóng lại (xem bên dưới).
 
 ## Tải về
 Bản dùng thử mới nhất: **6.12.8**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
@@ -11,7 +11,7 @@ Bản dùng thử mới nhất: **6.12.8**, tại [trang phát hành](https://gi
 |---|---|---|
 | Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.8-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.29, hướng dẫn cài đặt, mã kiểm tra |
 | Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.8-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.29, hướng dẫn cài đặt, mã kiểm tra |
-| iPhone, iPad | Chưa có | Dùng AI Workspace qua trình duyệt web |
+| iPhone, iPad | Chưa có | Dùng máy Windows 11 hoặc Android; trình duyệt web chỉ dùng được khi Tổ chức chưa đóng bản Web |
 
 Đã thử bản 6.12.8 (08/12/2026), trên bản build cùng mã nguồn với gói phát hành, AI Gateway giả lập và dữ liệu mẫu:
 - **Windows 11**: mục Lớp Học phần hiện khi Tổ chức bật Bản Giáo dục, ẩn khi không bật; tải lại trang Lớp Học phần hiện đúng;
@@ -22,9 +22,17 @@ Bản dùng thử mới nhất: **6.12.8**, tại [trang phát hành](https://gi
   Tổ chức đã chọn và các tùy chọn).
 - Chưa thử với tài khoản thật: đăng nhập PassCode + FaceID, gọi thoại và video. Gặp lỗi, xin báo theo [Góp ý và báo lỗi](Gop-y-va-bao-loi).
 
-- **Trình duyệt web**: mở địa chỉ AI Workspace do Quản trị viên của Tổ chức cung cấp. Khi Tổ chức đã cập nhật bản Web mới, trước
-  trang Đăng nhập có thông báo "Nên dùng ứng dụng AI Workspace" dẫn tới trang phát hành này; bấm "Tiếp tục bằng Web App" để đăng
-  nhập trên trình duyệt như bình thường ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
+**Bản Web đóng lại (đang phát triển, áp dụng khi Tổ chức cập nhật bản Web).** Mỗi Tổ chức tự quản lý AI Gateway của mình
+(`https://<tên miền>.vn` qua Internet, hoặc `http://<địa chỉ IP>:<cổng>` trong mạng nội bộ, do Quản trị viên cung cấp). Mở địa
+chỉ AI Workspace bằng trình duyệt chỉ thấy trang giới thiệu iThunder AI OS, không đăng nhập được. Trang này có:
+- nút tải **Desktop App** (Windows 11, khuyến nghị, đầy đủ chức năng) và **Mobile App** (Android, để trải nghiệm; sau này một số
+  chức năng chỉ có trên Desktop App), dẫn tới trang phát hành này;
+- địa chỉ AI Gateway của Tổ chức kèm nút **Sao chép**, để nhập trong ứng dụng;
+- liên kết tải tài liệu TL1 (PDF mới nhất), TL2, TL3 và Wiki này.
+
+Cài ứng dụng, chọn hoặc nhập địa chỉ AI Gateway rồi đăng nhập bằng PassCode như trước. Tổ chức chưa cập nhật bản Web vẫn hiện
+thông báo "Nên dùng ứng dụng AI Workspace" trước trang Đăng nhập, có nút "Tiếp tục bằng Web App". Tổ chức cần dùng bản Web trong
+một thời gian có thể nhờ kỹ sư vận hành mở lại (TL1, Phụ lục C). Xem [Câu hỏi thường gặp](Cau-hoi-thuong-gap).
 
 **Nên dùng ứng dụng khi xác thực FaceID.** Bản Web luôn kiểm tra người thật (quay mặt, nhắm mắt theo hướng dẫn). Ứng dụng Windows,
 Android chỉ cần nhìn thẳng vào camera; mỗi thiết bị có khóa riêng và được xác nhận một lần qua Email (từ bản 6.11.23, khi AI
@@ -75,7 +83,7 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 đăng nhập ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.29 (có sẵn trong gói tải về)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.30 (gói tải về 6.12.8 kèm bản 0.29)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.29
 - [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.9 (tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
