@@ -107,6 +107,20 @@ Internet, tác vụ nặng mà mô hình On-Clouds tốt hơn rõ rệt, hoặc 
 Kho, tệp đính kèm luôn chạy On-Premise. Rê chuột lên nhãn "Tự động · <loại câu hỏi>" để xem lý do; muốn dùng một mô hình cố định
 thì chọn mô hình đó như trước (TL1, mục 4.3, 4.6, 8.3; TL2, mục 8.10).
 
+**Ứng dụng có mục "Lớp Học phần" (Bản Giáo dục) không?**
+Có, từ ứng dụng 6.12.8; không có ứng dụng riêng cho Bản Giáo dục. Mục **Lớp Học phần** ở thanh bên trái chỉ hiện khi bạn đăng
+nhập vào AI Gateway của Tổ chức đã bật Bản Giáo dục (hiện là Khoa CNTT); Tổ chức khác không thấy mục này. Không thấy mục trong
+khi Tổ chức của bạn đã bật: kiểm tra ứng dụng đã là 6.12.8, đăng xuất rồi đăng nhập lại. Xem [Bản Giáo dục](Ban-Giao-duc).
+
+**Bấm liên kết trong ứng dụng Windows không mở được trang?**
+Ứng dụng Windows 6.12.6 trở về trước không mở liên kết ngoài (trong câu trả lời AI, Code-Server / JupyterLab của DevOps Lab, trang
+tải ứng dụng). Từ 6.12.8, liên kết mở bằng trình duyệt mặc định của Windows; hãy cài bản mới. Trên Android, liên kết mở bằng trình
+duyệt như trước.
+
+**Mở lại hoặc tải lại trang thì ra trang trắng?**
+Gặp ở trang có đường dẫn nhiều cấp (một Lớp Học phần, Lưu trữ nhóm). Ứng dụng 6.12.8 đã sửa. Trên bản Web chưa cập nhật, bấm vào
+trang chủ AI Workspace rồi mở lại trang đó từ thanh bên trái.
+
 **Dưới câu trả lời có dòng "Khuyến cáo: … mô hình On-Clouds phù hợp hơn"?**
 AI Gateway thấy mô hình On-Clouds phù hợp hơn cho câu hỏi này nhưng vai trò của bạn (hoặc vai trò cao nhất của nhóm) chưa được dùng
 mô hình On-Clouds, nên vẫn trả lời bằng mô hình On-Premise. Liên hệ Quản trị viên nếu công việc cần mô hình đó. Dòng "Giữ mô hình

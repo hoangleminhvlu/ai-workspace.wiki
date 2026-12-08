@@ -5,20 +5,21 @@ AI Workspace là giao diện người dùng của **iThunder AI OS**, nền tả
 và ứng dụng Android (bản dùng thử).
 
 ## Tải về
-Bản dùng thử mới nhất: **6.12.6**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
+Bản dùng thử mới nhất: **6.12.8**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
 
 | Thiết bị | Tệp tải về | Gồm |
 |---|---|---|
-| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.6-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.28, hướng dẫn cài đặt, mã kiểm tra |
-| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.6-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.28, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.8-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.28, hướng dẫn cài đặt, mã kiểm tra |
+| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.8-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.28, hướng dẫn cài đặt, mã kiểm tra |
 | iPhone, iPad | Chưa có | Dùng AI Workspace qua trình duyệt web |
 
-Đã thử bản 6.12.6 (06/12/2026):
-- **Windows 11**: bộ cài chạy được, cài đè bản cũ, giữ nguyên Tổ chức đã chọn và các tùy chọn, cập nhật lối tắt Start Menu và
-  Desktop; ứng dụng kết nối AI Gateway, chọn chế độ Tự động và nhận câu trả lời (dữ liệu giả lập), nút Cỡ chữ; lựa chọn được giữ
-  sau khi mở lại ứng dụng.
-- **Android**: APK cài đè bản 6.11.30 trên máy ảo Android 16; kết nối AI Gateway, chọn chế độ Tự động và nhận câu trả lời (dữ
-  liệu giả lập), lựa chọn được giữ sau khi mở lại ứng dụng. Đang thử thêm trên điện thoại thật.
+Đã thử bản 6.12.8 (08/12/2026), trên bản build cùng mã nguồn với gói phát hành, AI Gateway giả lập và dữ liệu mẫu:
+- **Windows 11**: mục Lớp Học phần hiện khi Tổ chức bật Bản Giáo dục, ẩn khi không bật; tải lại trang Lớp Học phần hiện đúng;
+  bấm liên kết ngoài (Code-Server của DevOps Lab) mở bằng trình duyệt mặc định.
+- **Android** (máy ảo Android 16): mục Lớp Học phần hiện / ẩn theo Tổ chức; tải lại trang Lớp Học phần hiện đúng; chọn tệp nộp
+  bài mở trình chọn tệp; liên kết ngoài mở bằng trình duyệt.
+- Chưa chạy chính bộ cài, tệp `.apk` trong gói 6.12.8 trên máy; các phần khác giữ như bản 6.12.6 (bộ cài cài đè bản cũ, giữ
+  Tổ chức đã chọn và các tùy chọn).
 - Chưa thử với tài khoản thật: đăng nhập PassCode + FaceID, gọi thoại và video. Gặp lỗi, xin báo theo [Góp ý và báo lỗi](Gop-y-va-bao-loi).
 
 - **Trình duyệt web**: mở địa chỉ AI Workspace do Quản trị viên của Tổ chức cung cấp. Khi Tổ chức đã cập nhật bản Web mới, trước
@@ -60,6 +61,12 @@ mô hình On-Premise; mô hình On-Clouds chỉ được dùng khi vai trò củ
 "Tự động · <loại câu hỏi>" cho biết vì sao chọn mô hình đó. AI Workspace của AI-TECH Center đã cập nhật ngày 06/12/2026: chế độ
 Tự động dùng được ngay trên bản Web và ứng dụng 6.12.6; ứng dụng 6.11.30 trở về trước chưa có mục này, hãy cài bản mới
 ([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.27, mục 4.3, ghi nhãn **ĐÃ CÓ**; TL2 bản 0.28, mục 8.10).
+
+Điểm mới của 6.12.8: **một ứng dụng cho cả Doanh nghiệp và Giáo dục.** Không có ứng dụng riêng cho Bản Giáo dục: khi đăng nhập
+vào AI Gateway của Tổ chức đã bật [Bản Giáo dục](Ban-Giao-duc) (hiện là Khoa CNTT), thanh bên trái có thêm mục **Lớp Học phần**;
+Tổ chức khác thấy giao diện như trước. Ngoài ra: sửa lỗi trang trắng khi mở lại trang có đường dẫn nhiều cấp (một Lớp Học phần,
+Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu trả lời AI, DevOps Lab, trang tải ứng dụng) bằng trình duyệt mặc
+định, trước đây bấm không có tác dụng ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; Tổ chức đã chọn được giữ nguyên. Hướng dẫn đầy đủ: tệp
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.

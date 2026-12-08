@@ -13,7 +13,11 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > 30 (lớp đông hơn giữ số sinh viên hiện có, đã đủ chỗ). Người giám sát môn chỉnh sĩ số ở thẻ Quản lý lớp.
 > Đã thử ngày 07/12/2026 trên bản Web với một tài khoản sinh viên: đăng ký, đổi lớp, rút môn chạy đúng; lớp trùng lịch hiện cảnh báo,
 > lớp đủ chỗ không chọn được.
-> Ứng dụng Windows, Android 6.12.6 chưa có mục Lớp Học phần: **dùng bản Web** để đánh giá.
+> Từ **ứng dụng Windows, Android 6.12.8** ([tải về](https://github.com/hoangleminhvlu/ai-workspace/releases/latest)), mục Lớp
+> Học phần có ngay trong ứng dụng khi chọn Tổ chức Khoa CNTT, không cần ứng dụng riêng (đã thử với AI Gateway giả lập, chưa thử
+> với AI Gateway của Khoa). Bản 6.12.6 trở về trước chưa có mục này: cài bản mới hoặc dùng bản Web.
+> Bản Web hiện tại: tải lại (F5) trang một Lớp Học phần có thể ra trang trắng; bấm **Lớp Học phần** từ trang chủ để mở lại
+> (đã sửa trong ứng dụng 6.12.8, bản Web sẽ được cập nhật sau).
 > DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
 
 Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.8 (DOCX, PDF), ai quan tâm tự tải về từ kho
@@ -21,7 +25,7 @@ Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.8 (
 liệu mẫu.
 
 ## Mở ở đâu?
-Đăng nhập AI Workspace của Khoa CNTT (https://ai-tech.vlu.edu.vn) bằng bản Web, bấm **Lớp Học phần** ở thanh bên trái, chọn học kỳ ở góc trên bên phải (Học kỳ 252).
+Đăng nhập AI Workspace của Khoa CNTT (https://ai-tech.vlu.edu.vn) bằng bản Web, hoặc ứng dụng 6.12.8 (chọn Tổ chức Khoa CNTT), bấm **Lớp Học phần** ở thanh bên trái, chọn học kỳ ở góc trên bên phải (Học kỳ 252).
 
 | Bạn là | Dùng được |
 |---|---|
