@@ -2,10 +2,10 @@
 
 AI Workspace là giao diện người dùng của **iThunder AI OS**, nền tảng AI dùng chung chạy trên hạ tầng của Tổ chức
 (On-Premise), do Trung tâm AI-TECH, Trường Đại học Văn Lang phát triển. Dùng qua **Desktop App** (Windows 11, khuyến nghị) và
-**Mobile App** (Android, để trải nghiệm), bản dùng thử. Bản Web trên trình duyệt đang đóng lại (xem bên dưới).
+**Mobile App** (Android, để trải nghiệm). Từ ngày 09/12/2026 bản Web trên trình duyệt đã đóng (xem bên dưới).
 
 ## Tải về
-Bản dùng thử mới nhất: **6.12.9**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
+Bản mới nhất: **6.12.9**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
 
 | Thiết bị | Tệp tải về | Gồm |
 |---|---|---|
@@ -13,15 +13,11 @@ Bản dùng thử mới nhất: **6.12.9**, tại [trang phát hành](https://gi
 | Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.9-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.31, hướng dẫn cài đặt, mã kiểm tra |
 | iPhone, iPad | Chưa có | Dùng máy Windows 11 hoặc Android; trình duyệt web chỉ dùng được khi Tổ chức chưa đóng bản Web |
 
-Đã thử bản 6.12.9 (08/12/2026), trên bản build cùng mã nguồn với gói phát hành (mở như ứng dụng Windows trên trình duyệt
-Chromium), AI Gateway giả lập: lần đầu mở chỉ có ô nhập địa chỉ AI Gateway; địa chỉ chưa được ghi nhớ khi PassCode còn cần quét
-khuôn mặt, được ghi nhớ khi PassCode trong thời hạn PassTime; mở lại ứng dụng hiện đúng Tổ chức đã nhớ.
-- Các phần khác giữ như bản 6.12.8, đã thử trên **Windows 11** và **Android** (máy ảo Android 16): mục Lớp Học phần hiện / ẩn
-  theo Tổ chức, tải lại trang Lớp Học phần, chọn tệp nộp bài, liên kết ngoài mở bằng trình duyệt.
-- Chưa chạy chính bộ cài, tệp `.apk` trong gói 6.12.9 trên máy.
-- Chưa thử với tài khoản thật: đăng nhập PassCode + FaceID, gọi thoại và video. Gặp lỗi, xin báo theo [Góp ý và báo lỗi](Gop-y-va-bao-loi).
+**Đã triển khai ngày 09/12/2026.** AI-TECH Center và các Tổ chức đã cập nhật AI Platform và bản Web 6.12.9; người dùng đăng
+nhập bằng ứng dụng Windows, Android 6.12.9, không ghi nhận lỗi. TL1 bản 0.32 ghi nhãn **ĐÃ CÓ** cho bản Web đóng, ứng dụng
+Windows, Android 6.12.9 và khóa API On-Clouds. Gặp lỗi, xin báo theo [Góp ý và báo lỗi](Gop-y-va-bao-loi).
 
-**Bản Web đóng lại (đang phát triển, áp dụng khi Tổ chức cập nhật bản Web).** Mỗi Tổ chức tự quản lý AI Gateway của mình
+**Bản Web đã đóng (từ ngày 09/12/2026).** Mỗi Tổ chức tự quản lý AI Gateway của mình
 (`https://<tên miền>.vn` qua Internet, hoặc `http://<địa chỉ IP>:<cổng>` trong mạng nội bộ, do Quản trị viên cung cấp). Mở địa
 chỉ AI Workspace bằng trình duyệt chỉ thấy trang giới thiệu iThunder AI OS, không đăng nhập được. Trang này có:
 - nút tải **Desktop App** (Windows 11, khuyến nghị, đầy đủ chức năng) và **Mobile App** (Android, để trải nghiệm; sau này một số
@@ -29,9 +25,8 @@ chỉ AI Workspace bằng trình duyệt chỉ thấy trang giới thiệu iThun
 - địa chỉ AI Gateway của Tổ chức kèm nút **Sao chép**, để nhập trong ứng dụng;
 - liên kết tải tài liệu TL1 (PDF mới nhất), TL2, TL3 và Wiki này.
 
-Cài ứng dụng, chọn hoặc nhập địa chỉ AI Gateway rồi đăng nhập bằng PassCode như trước. Tổ chức chưa cập nhật bản Web vẫn hiện
-thông báo "Nên dùng ứng dụng AI Workspace" trước trang Đăng nhập, có nút "Tiếp tục bằng Web App". Tổ chức cần dùng bản Web trong
-một thời gian có thể nhờ kỹ sư vận hành mở lại (TL1, Phụ lục C). Xem [Câu hỏi thường gặp](Cau-hoi-thuong-gap).
+Cài ứng dụng, nhập địa chỉ AI Gateway rồi đăng nhập bằng PassCode như trước. Tổ chức cần dùng bản Web trong một thời gian
+(ví dụ đang mở đăng ký học phần) có thể nhờ kỹ sư vận hành mở lại (TL1, mục 2.4). Xem [Câu hỏi thường gặp](Cau-hoi-thuong-gap).
 
 **Nên dùng ứng dụng khi xác thực FaceID.** Bản Web luôn kiểm tra người thật (quay mặt, nhắm mắt theo hướng dẫn). Ứng dụng Windows,
 Android chỉ cần nhìn thẳng vào camera; mỗi thiết bị có khóa riêng và được xác nhận một lần qua Email (từ bản 6.11.23, khi AI
@@ -40,7 +35,7 @@ Gateway của Tổ chức đã cập nhật).
 ### Cài đặt nhanh
 **Windows 11**
 1. Tải và giải nén tệp ZIP Windows, mở tệp `.exe`.
-2. Nếu Windows hiện "Windows protected your PC": bấm "More info", rồi "Run anyway" (bộ cài bản dùng thử chưa ký số).
+2. Nếu Windows hiện "Windows protected your PC": bấm "More info", rồi "Run anyway" (bộ cài chưa ký số).
 3. Làm theo trình cài đặt, rồi mở "iThunder AI Workspace" từ menu Start.
 
 **Android**
@@ -88,7 +83,7 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.31 (có sẵn trong gói tải về)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.32 (gói tải về 6.12.9 kèm bản 0.31)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.29
 - [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.9 (tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)

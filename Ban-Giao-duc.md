@@ -14,10 +14,11 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > Đã thử ngày 07/12/2026 trên bản Web với một tài khoản sinh viên: đăng ký, đổi lớp, rút môn chạy đúng; lớp trùng lịch hiện cảnh báo,
 > lớp đủ chỗ không chọn được.
 > Từ **ứng dụng Windows, Android 6.12.8** ([tải về](https://github.com/hoangleminhvlu/ai-workspace/releases/latest)), mục Lớp
-> Học phần có ngay trong ứng dụng khi đăng nhập AI Gateway của Khoa CNTT, không cần ứng dụng riêng (đã thử với AI Gateway giả lập, chưa thử
-> với AI Gateway của Khoa). Bản 6.12.6 trở về trước chưa có mục này: cài bản mới hoặc dùng bản Web.
-> Bản Web hiện tại: tải lại (F5) trang một Lớp Học phần có thể ra trang trắng; bấm **Lớp Học phần** từ trang chủ để mở lại
-> (đã sửa trong ứng dụng 6.12.8, bản Web sẽ được cập nhật sau).
+> Học phần có ngay trong ứng dụng khi đăng nhập AI Gateway của Khoa CNTT, không cần ứng dụng riêng. Bản 6.12.6 trở về trước
+> chưa có mục này: cài bản mới (6.12.9, nhập địa chỉ AI Gateway của Khoa CNTT).
+> **Bản Web của Khoa CNTT vẫn mở** trong thời gian đăng ký học phần (tới 20/12/2026), dù các Tổ chức khác đã đóng bản Web từ
+> 09/12/2026; sau đó Khoa CNTT dùng Desktop App / Mobile App như các Tổ chức khác. Bản Web cập nhật ngày 09/12/2026 đã sửa lỗi
+> trang trắng khi tải lại (F5) trang một Lớp Học phần.
 > DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
 
 Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.9 (DOCX, PDF), ai quan tâm tự tải về từ kho
