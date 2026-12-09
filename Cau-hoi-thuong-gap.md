@@ -35,8 +35,15 @@ phát hành trên trang Releases (từ 6.11.16) cùng chứng thư nên cài đ�
 Tệp ZIP có thể đã được đóng gói lại cùng phiên bản (ví dụ thay tài liệu TL1 mới). Tải lại từ trang phát hành; tệp cài đặt
 bên trong không đổi, đối chiếu với `SHA256SUMS.txt`.
 
+**Có bản cho máy tính Linux không?**
+Có, bản thử nghiệm từ 6.12.9 (ngày 09/12/2026): tệp `iThunder-AI-Workspace-6.12.9-Linux.zip` trên
+[trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest), gồm gói `.deb` (Ubuntu 22.04, Debian 12 trở lên:
+`sudo apt install ./<tệp .deb>`) và `.AppImage` (bản Linux khác, cần `libfuse2`). Máy Linux cũ hơn Ubuntu 22.04 (glibc dưới 2.35)
+không chạy được. Gỡ: `sudo apt remove i-thunder-ai-workspace`. Camera cho FaceID, gọi thoại, video chưa thử trên máy Linux thật;
+gặp lỗi xin báo kèm bản Linux đang dùng (TL1, mục 2.8).
+
 **Có bản cho iPhone, iPad không?**
-Chưa có. Hãy dùng AI Workspace trên máy Windows 11 hoặc điện thoại Android. Trình duyệt web (Safari) chỉ đăng nhập được khi Tổ chức
+Chưa có. Hãy dùng AI Workspace trên máy Windows 11, máy Linux hoặc điện thoại Android. Trình duyệt web (Safari) chỉ đăng nhập được khi Tổ chức
 chưa đóng bản Web. Bản iOS, iPadOS và macOS đang được build thử (chưa ký, chưa cài được), sẽ phát hành
 qua TestFlight khi có tài khoản Apple Developer (TL2, mục 4.6).
 
@@ -47,10 +54,10 @@ Thông báo hiện một lần trong mỗi thẻ (tab) trình duyệt; xem lại
 báo này chỉ có ở Tổ chức chưa đóng bản Web.
 
 **Mở AI Workspace bằng trình duyệt chỉ thấy trang giới thiệu, không có ô PassCode?**
-Tổ chức của bạn đã đóng bản Web: AI Workspace chỉ dùng qua Desktop App (Windows 11, khuyến nghị) hoặc Mobile App (Android, để trải
+Tổ chức của bạn đã đóng bản Web: AI Workspace chỉ dùng qua Desktop App (Windows 11, khuyến nghị; Linux, bản thử nghiệm) hoặc Mobile App (Android, để trải
 nghiệm). Trên trang đó, bấm "Desktop App" hoặc "Mobile App" để tải, cài theo `HUONG_DAN_CAI_DAT.txt`, rồi nhập địa chỉ AI Gateway hiện
 trên trang (nút "Sao chép") vào màn hình đăng nhập của ứng dụng. Chưa có ứng dụng cho iPhone, iPad, máy Mac: liên hệ Quản trị viên.
-Tài liệu TL1 (PDF) tải ngay trên trang này (TL1 bản 0.33, mục 2.4).
+Tài liệu TL1 (PDF) tải ngay trên trang này (TL1 bản 0.34, mục 2.4).
 
 **Bấm nút tải ứng dụng nhưng không mở được trang GitHub?**
 Mạng của bạn có thể không vào được Internet hoặc chặn GitHub. Dùng mạng khác để tải, hoặc nhận bộ cài từ Quản trị viên của Tổ chức.

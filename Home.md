@@ -1,8 +1,8 @@
 # iThunder AI Workspace
 
 AI Workspace là giao diện người dùng của **iThunder AI OS**, nền tảng AI dùng chung chạy trên hạ tầng của Tổ chức
-(On-Premise), do Trung tâm AI-TECH, Trường Đại học Văn Lang phát triển. Dùng qua **Desktop App** (Windows 11, khuyến nghị) và
-**Mobile App** (Android, để trải nghiệm). Từ ngày 09/12/2026 bản Web trên trình duyệt đã đóng (xem bên dưới).
+(On-Premise), do Trung tâm AI-TECH, Trường Đại học Văn Lang phát triển. Dùng qua **Desktop App** (Windows 11, khuyến nghị; Linux, bản thử nghiệm)
+và **Mobile App** (Android, để trải nghiệm). Từ ngày 09/12/2026 bản Web trên trình duyệt đã đóng (xem bên dưới).
 
 ## Tải về
 Bản mới nhất: **6.12.9**, tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
@@ -10,17 +10,23 @@ Bản mới nhất: **6.12.9**, tại [trang phát hành](https://github.com/hoa
 | Thiết bị | Tệp tải về | Gồm |
 |---|---|---|
 | Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.9-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.33, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Linux 64-bit: Ubuntu 22.04, Debian 12 trở lên (bản thử nghiệm) | `iThunder-AI-Workspace-6.12.9-Linux.zip` | Gói `.deb` và `.AppImage`, TL1 bản 0.34, hướng dẫn cài đặt, mã kiểm tra |
 | Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.9-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.33, hướng dẫn cài đặt, mã kiểm tra |
-| iPhone, iPad, máy Mac | Đang build thử, chưa phát hành | Dùng máy Windows 11 hoặc Android; trình duyệt web chỉ dùng được khi Tổ chức chưa đóng bản Web |
+| iPhone, iPad, máy Mac | Đang build thử, chưa phát hành | Dùng máy Windows 11, máy Linux hoặc Android; trình duyệt web chỉ dùng được khi Tổ chức chưa đóng bản Web |
 
 **Đã triển khai ngày 09/12/2026.** AI-TECH Center và các Tổ chức đã cập nhật AI Platform và bản Web 6.12.9; người dùng đăng
 nhập bằng ứng dụng Windows, Android 6.12.9, không ghi nhận lỗi. TL1 bản 0.32 ghi nhãn **ĐÃ CÓ** cho bản Web đóng, ứng dụng
 Windows, Android 6.12.9 và khóa API On-Clouds. Gặp lỗi, xin báo theo [Góp ý và báo lỗi](Gop-y-va-bao-loi).
 
+**Ứng dụng Linux, bản thử nghiệm (thêm ngày 09/12/2026).** Cùng mã 6.12.9 với bản Windows, chạy độc lập trên máy Linux,
+không cần bản Web hay NGINX trên máy. Chưa ký số; đã thử trên máy ảo, chưa thử camera (FaceID, gọi thoại, video) trên máy Linux
+thật: rất mong được góp ý. Nút tải bản Linux có trên trang web của Tổ chức khi Tổ chức cập nhật bản Web; trước đó tải ở trang phát
+hành.
+
 **Bản Web đã đóng (từ ngày 09/12/2026).** Mỗi Tổ chức tự quản lý AI Gateway của mình
 (`https://<tên miền>.vn` qua Internet, hoặc `http://<địa chỉ IP>:<cổng>` trong mạng nội bộ, do Quản trị viên cung cấp). Mở địa
 chỉ AI Workspace bằng trình duyệt chỉ thấy trang giới thiệu iThunder AI OS, không đăng nhập được. Trang này có:
-- nút tải **Desktop App** (Windows 11, khuyến nghị, đầy đủ chức năng) và **Mobile App** (Android, để trải nghiệm; sau này một số
+- nút tải **Desktop App** (Windows 11, khuyến nghị, đầy đủ chức năng; Linux, bản thử nghiệm, khi Tổ chức đã cập nhật bản Web) và **Mobile App** (Android, để trải nghiệm; sau này một số
   chức năng chỉ có trên Desktop App), dẫn tới trang phát hành này;
 - địa chỉ AI Gateway của Tổ chức kèm nút **Sao chép**, để nhập trong ứng dụng;
 - liên kết tải tài liệu TL1 (PDF mới nhất), TL2, TL3 và Wiki này.
@@ -77,15 +83,20 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 định, trước đây bấm không có tác dụng ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; nếu đã đăng nhập thành công, ứng dụng vẫn nhớ AI Gateway của Tổ chức. Hướng dẫn đầy đủ: tệp
+**Linux** (Ubuntu, Debian)
+1. Tải và giải nén tệp ZIP Linux; kiểm tra bằng `sha256sum -c SHA256SUMS.txt`.
+2. Cài: `sudo apt install ./iThunder-AI-Workspace-6.12.9-Linux-amd64.deb`, rồi mở "iThunder AI Workspace" trong danh sách ứng
+   dụng. Bản Linux khác: cho phép chạy tệp `.AppImage` (`chmod +x`) rồi mở; nếu báo thiếu FUSE, cài `libfuse2`.
+
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.
 
-Ứng dụng Windows và Android không có danh sách Tổ chức sẵn: mỗi người dùng nhập địa chỉ AI Gateway do Quản trị viên của Tổ
+Ứng dụng Windows, Linux và Android không có danh sách Tổ chức sẵn: mỗi người dùng nhập địa chỉ AI Gateway do Quản trị viên của Tổ
 chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.33 (có sẵn trong gói tải về)
-- [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.31 (gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS trên GitHub Actions, mục 4.6)
-- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.11 (tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.34 (có sẵn trong gói Linux; gói Windows, Android kèm bản 0.33)
+- [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.32 (gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
+- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.12 (tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
 ## Góp ý, báo lỗi, đặt hàng phát triển
