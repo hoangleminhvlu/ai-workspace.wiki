@@ -37,7 +37,8 @@ bên trong không đổi, đối chiếu với `SHA256SUMS.txt`.
 
 **Có bản cho iPhone, iPad không?**
 Chưa có. Hãy dùng AI Workspace trên máy Windows 11 hoặc điện thoại Android. Trình duyệt web (Safari) chỉ đăng nhập được khi Tổ chức
-chưa đóng bản Web.
+chưa đóng bản Web. Bản iOS, iPadOS và macOS đang được build thử (chưa ký, chưa cài được), sẽ phát hành
+qua TestFlight khi có tài khoản Apple Developer (TL2, mục 4.6).
 
 **Bản Web hiện thông báo "Nên dùng ứng dụng AI Workspace"?**
 Bản Web luôn phải kiểm tra người thật khi quét FaceID; ứng dụng Windows, Android an toàn và tiện lợi hơn. Đây là khuyến nghị, không
