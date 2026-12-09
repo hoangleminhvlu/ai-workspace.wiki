@@ -85,7 +85,7 @@ chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 ## Tài liệu
 - [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.33 (có sẵn trong gói tải về)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.31 (gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS trên GitHub Actions, mục 4.6)
-- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.10 (tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
+- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.11 (tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
 ## Góp ý, báo lỗi, đặt hàng phát triển

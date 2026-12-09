@@ -18,10 +18,11 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > chưa có mục này: cài bản mới (6.12.9, nhập địa chỉ AI Gateway của Khoa CNTT).
 > **Bản Web của Khoa CNTT vẫn mở** trong thời gian đăng ký học phần (tới 20/12/2026), dù các Tổ chức khác đã đóng bản Web từ
 > 09/12/2026; sau đó Khoa CNTT dùng Desktop App / Mobile App như các Tổ chức khác. Bản Web cập nhật ngày 09/12/2026 đã sửa lỗi
-> trang trắng khi tải lại (F5) trang một Lớp Học phần.
+> trang trắng khi tải lại (F5) trang một Lớp Học phần. Ứng dụng cho iPhone, iPad, máy Mac đang build thử, chưa phát hành: sau khi
+> bản Web đóng, ai chỉ có các thiết bị này hãy dùng máy Windows hoặc điện thoại Android (ví dụ máy phòng thực hành) hoặc liên hệ Khoa.
 > DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.10 (DOCX, PDF), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.11 (DOCX, PDF), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
