@@ -167,6 +167,6 @@ nữa và không mở lại được. Toàn bộ lịch sử (kể cả tin đã
 Tổ chức; chỉ Quản trị viên Tổ chức xem lại được, ở trang "Lưu trữ nhóm", chỉ đọc. Nếu cần giữ lịch sử, hãy "Xuất DOCX" trước khi
 kết thúc nhóm (TL1, mục 8.4 và Phụ lục C.6).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.33 ở
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.34 ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
