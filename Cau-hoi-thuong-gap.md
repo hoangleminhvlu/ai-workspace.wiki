@@ -50,7 +50,7 @@ báo này chỉ có ở Tổ chức chưa đóng bản Web.
 Tổ chức của bạn đã đóng bản Web: AI Workspace chỉ dùng qua Desktop App (Windows 11, khuyến nghị) hoặc Mobile App (Android, để trải
 nghiệm). Trên trang đó, bấm "Desktop App" hoặc "Mobile App" để tải, cài theo `HUONG_DAN_CAI_DAT.txt`, rồi nhập địa chỉ AI Gateway hiện
 trên trang (nút "Sao chép") vào màn hình đăng nhập của ứng dụng. Chưa có ứng dụng cho iPhone, iPad, máy Mac: liên hệ Quản trị viên.
-Tài liệu TL1 (PDF) tải ngay trên trang này (TL1 bản 0.32, mục 2.4).
+Tài liệu TL1 (PDF) tải ngay trên trang này (TL1 bản 0.33, mục 2.4).
 
 **Bấm nút tải ứng dụng nhưng không mở được trang GitHub?**
 Mạng của bạn có thể không vào được Internet hoặc chặn GitHub. Dùng mạng khác để tải, hoặc nhận bộ cài từ Quản trị viên của Tổ chức.
@@ -160,6 +160,6 @@ nữa và không mở lại được. Toàn bộ lịch sử (kể cả tin đã
 Tổ chức; chỉ Quản trị viên Tổ chức xem lại được, ở trang "Lưu trữ nhóm", chỉ đọc. Nếu cần giữ lịch sử, hãy "Xuất DOCX" trước khi
 kết thúc nhóm (TL1, mục 8.4 và Phụ lục C.6).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.28 ở
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.33 ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
