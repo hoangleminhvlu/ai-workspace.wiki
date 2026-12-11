@@ -181,12 +181,13 @@ kho đang xem (TL1, mục 3.3).
 Metadata mô tả từng tệp trong Kho theo mẫu (tiêu đề, tác giả, ngày, số hiệu công văn, chứng từ, ảnh, âm thanh, video...), lưu ngay
 cạnh tệp và tìm được không phân biệt dấu; Kho Dữ liệu cũng lưu được ảnh, âm thanh, video, tệp Office (chỉ PDF, DOCX, TXT, MD được
 dùng để AI trả lời). Ứng dụng 6.12.11 đã có giao diện, nhưng chỉ hiện khi AI Platform của Tổ chức được cập nhật, hiện chưa Tổ chức
-nào cập nhật (TL2 bản 0.34, mục 7.8, ghi nhãn **ĐANG PHÁT TRIỂN**).
+nào cập nhật. Cách xem, thêm, tìm metadata: TL1 bản 0.36, mục 5.8 (kỹ thuật: TL2 bản 0.34, mục 7.8); ghi nhãn
+**ĐANG PHÁT TRIỂN**.
 
 **Không thấy mục Hồ sơ cá nhân?**
 Từ 6.12.11, người có quyền quản trị định danh chỉ thấy mục "Quản trị Định danh"; hồ sơ của bạn nằm ở tab "Hồ sơ của tôi" trong
 trang đó (TL1, mục 9.1).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.35 ở
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.11 kèm bản 0.35), bản mới nhất 0.36 ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
