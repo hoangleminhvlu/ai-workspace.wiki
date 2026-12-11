@@ -36,7 +36,7 @@ Tệp ZIP có thể đã được đóng gói lại cùng phiên bản (ví dụ
 bên trong không đổi, đối chiếu với `SHA256SUMS.txt`.
 
 **Có bản cho máy tính Linux không?**
-Có, bản thử nghiệm từ 6.12.9 (ngày 09/12/2026): tệp `iThunder-AI-Workspace-6.12.9-Linux.zip` trên
+Có, bản thử nghiệm từ 6.12.9 (ngày 09/12/2026), bản mới nhất 6.12.11: tệp `iThunder-AI-Workspace-6.12.11-Linux.zip` trên
 [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest), gồm gói `.deb` (Ubuntu 22.04, Debian 12 trở lên:
 `sudo apt install ./<tệp .deb>`) và `.AppImage` (bản Linux khác, cần `libfuse2`). Máy Linux cũ hơn Ubuntu 22.04 (glibc dưới 2.35)
 không chạy được. Gỡ: `sudo apt remove i-thunder-ai-workspace`. Camera cho FaceID, gọi thoại, video chưa thử trên máy Linux thật;
@@ -57,7 +57,7 @@ báo này chỉ có ở Tổ chức chưa đóng bản Web.
 Tổ chức của bạn đã đóng bản Web: AI Workspace chỉ dùng qua Desktop App (Windows 11, khuyến nghị; Linux, bản thử nghiệm) hoặc Mobile App (Android, để trải
 nghiệm). Trên trang đó, bấm "Desktop App" hoặc "Mobile App" để tải, cài theo `HUONG_DAN_CAI_DAT.txt`, rồi nhập địa chỉ AI Gateway hiện
 trên trang (nút "Sao chép") vào màn hình đăng nhập của ứng dụng. Chưa có ứng dụng cho iPhone, iPad, máy Mac: liên hệ Quản trị viên.
-Tài liệu TL1 (PDF) tải ngay trên trang này (TL1 bản 0.34, mục 2.4).
+Tài liệu TL1 (PDF) tải ngay trên trang này (TL1 bản 0.35, mục 2.4).
 
 **Bấm nút tải ứng dụng nhưng không mở được trang GitHub?**
 Mạng của bạn có thể không vào được Internet hoặc chặn GitHub. Dùng mạng khác để tải, hoặc nhận bộ cài từ Quản trị viên của Tổ chức.
@@ -167,6 +167,20 @@ nữa và không mở lại được. Toàn bộ lịch sử (kể cả tin đã
 Tổ chức; chỉ Quản trị viên Tổ chức xem lại được, ở trang "Lưu trữ nhóm", chỉ đọc. Nếu cần giữ lịch sử, hãy "Xuất DOCX" trước khi
 kết thúc nhóm (TL1, mục 8.4 và Phụ lục C.6).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.34 ở
+**Nút Đăng xuất ở đâu? Trên điện thoại không thấy?**
+Từ 6.12.11, họ tên, vai trò và nút "Đăng xuất" nằm ngay dưới Logo ở đầu thanh bên trái, nên trên điện thoại chỉ cần chạm biểu
+tượng menu là thấy. Ứng dụng 6.12.9 trở về trước và bản Web chưa cập nhật: nút nằm ở cuối thanh bên trái, hãy cuộn xuống hoặc cài
+bản mới (TL1, mục 2.7).
+
+**Thanh bên phải (Kho Dữ liệu) đâu rồi?**
+Từ 6.12.11, thanh bên phải tạm ẩn; thư mục, tệp, tải lên, Đồng bộ Kho Tri thức nằm ở trang **Kho Dữ liệu**: bấm "Kho Dữ liệu" ở
+thanh bên trái, "Mở Kho Dữ liệu" trên thẻ thông tin Kho, hoặc gõ `/data`. Bấm mũi tên ở đầu trang để về khung AI Chat/Work với
+kho đang xem (TL1, mục 3.3).
+
+**Không thấy mục Hồ sơ cá nhân?**
+Từ 6.12.11, người có quyền quản trị định danh chỉ thấy mục "Quản trị Định danh"; hồ sơ của bạn nằm ở tab "Hồ sơ của tôi" trong
+trang đó (TL1, mục 9.1).
+
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về, bản mới nhất 0.35 ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
