@@ -177,6 +177,12 @@ Từ 6.12.11, thanh bên phải tạm ẩn; thư mục, tệp, tải lên, Đồ
 thanh bên trái, "Mở Kho Dữ liệu" trên thẻ thông tin Kho, hoặc gõ `/data`. Bấm mũi tên ở đầu trang để về khung AI Chat/Work với
 kho đang xem (TL1, mục 3.3).
 
+**Metadata của Kho Dữ liệu là gì? Sao tôi chưa thấy?**
+Metadata mô tả từng tệp trong Kho theo mẫu (tiêu đề, tác giả, ngày, số hiệu công văn, chứng từ, ảnh, âm thanh, video...), lưu ngay
+cạnh tệp và tìm được không phân biệt dấu; Kho Dữ liệu cũng lưu được ảnh, âm thanh, video, tệp Office (chỉ PDF, DOCX, TXT, MD được
+dùng để AI trả lời). Ứng dụng 6.12.11 đã có giao diện, nhưng chỉ hiện khi AI Platform của Tổ chức được cập nhật, hiện chưa Tổ chức
+nào cập nhật (TL2 bản 0.34, mục 7.8, ghi nhãn **ĐANG PHÁT TRIỂN**).
+
 **Không thấy mục Hồ sơ cá nhân?**
 Từ 6.12.11, người có quyền quản trị định danh chỉ thấy mục "Quản trị Định danh"; hồ sơ của bạn nằm ở tab "Hồ sơ của tôi" trong
 trang đó (TL1, mục 9.1).

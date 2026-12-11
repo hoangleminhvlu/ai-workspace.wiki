@@ -74,7 +74,8 @@ Tự động dùng được ngay trên bản Web và ứng dụng 6.12.6; ứng 
 bên trái (trên điện thoại luôn thấy được); mục Định danh chỉ còn một mục: **Quản trị Định danh** (người có quyền) hoặc **Hồ sơ cá
 nhân**. Thư mục, tệp, tải lên, đồng bộ của Kho chuyển sang **trang Kho Dữ liệu** đầy đủ: bấm "Kho Dữ liệu" ở thanh bên trái, "Mở Kho
 Dữ liệu" trên thẻ thông tin Kho, hoặc gõ `/data`. Thanh bên phải tạm ẩn. Ứng dụng 6.12.11 cũng có **Metadata của Kho Dữ liệu**
-(từ 6.12.10), chỉ hiện khi AI Platform của Tổ chức đã có chức năng này (các Tổ chức chưa cập nhật). Bản Web của các Tổ chức chưa
+(từ 6.12.10), chỉ hiện khi AI Platform của Tổ chức đã có chức năng này (các Tổ chức chưa cập nhật; mô tả kỹ thuật ở
+TL2 bản 0.34, mục 7.8, ghi nhãn **ĐANG PHÁT TRIỂN**). Bản Web của các Tổ chức chưa
 đổi giao diện. Cài đè lên bản trước, không cần cập nhật AI Platform. Đã thử với AI Gateway giả lập; chưa thử trên máy, điện thoại
 thật: rất mong được góp ý (TL1 bản 0.35, mục 3.3, ghi nhãn **ĐANG PHÁT TRIỂN**).
 
@@ -103,7 +104,7 @@ chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
 - [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.35 (có sẵn trong gói tải về)
-- [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.33 (giao diện AI Workspace 6.12.11 và cách đóng gói, mục 4.6; gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
+- [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.34 (Metadata cho Kho Dữ liệu, mục 7.8, chưa triển khai; giao diện AI Workspace 6.12.11 và cách đóng gói, mục 4.6; gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
 - [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.12 (tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
