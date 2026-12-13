@@ -87,7 +87,7 @@ khi còn trong thời hạn PassTime (kể cả trên thiết bị mới). Muố
 
 Điểm mới của 6.12.8: **một ứng dụng cho cả Doanh nghiệp và Giáo dục.** Không có ứng dụng riêng cho Bản Giáo dục: khi đăng nhập
 vào AI Gateway của Tổ chức đã bật [Bản Giáo dục](Ban-Giao-duc) (hiện là Khoa CNTT), thanh bên trái có thêm mục **Lớp Học phần**;
-Tổ chức khác thấy giao diện như trước (từ 13/12/2026, Bản Giáo dục chuẩn bị ứng dụng riêng iThunder AI Workspace EDU, xem
+Tổ chức khác thấy giao diện như trước (từ 13/12/2026, Bản Giáo dục có ứng dụng riêng iThunder AI Workspace EDU 6.12.13, xem
 [Bản Giáo dục](Ban-Giao-duc)). Ngoài ra: sửa lỗi trang trắng khi mở lại trang có đường dẫn nhiều cấp (một Lớp Học phần,
 Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu trả lời AI, DevOps Lab, trang tải ứng dụng) bằng trình duyệt mặc
 định, trước đây bấm không có tác dụng ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).

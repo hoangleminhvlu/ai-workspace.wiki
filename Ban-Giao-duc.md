@@ -22,9 +22,9 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > bản Web đóng, ai chỉ có các thiết bị này hãy dùng máy Windows, máy Linux (ứng dụng Linux bản thử nghiệm) hoặc điện thoại Android (ví dụ máy phòng thực hành)
 > hoặc liên hệ Khoa.
 > DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
-> **Từ ngày 13/12/2026**, Bản Giáo dục được phát triển riêng (tách từ bản 6.12.11) và sẽ có ứng dụng riêng **iThunder AI Workspace
-> EDU**, phát hành tại [ai-workspace-edu-releases](https://github.com/hoangleminhvlu/ai-workspace-edu-releases) (hiện chưa có bản nào) và cài song song được với ứng dụng hiện tại.
-> Trong lúc chờ, cứ dùng ứng dụng Windows, Android, Linux hiện tại: mục Lớp Học phần vẫn có đủ.
+> **Từ ngày 13/12/2026**, Bản Giáo dục được phát triển riêng (tách từ bản 6.12.11) và có ứng dụng riêng **iThunder AI Workspace
+> EDU**, phát hành tại [ai-workspace-edu-releases](https://github.com/hoangleminhvlu/ai-workspace-edu-releases) (bản đầu tiên **6.12.13**, 13/12/2026, Windows, Android, Linux) và cài song song được với ứng dụng hiện tại.
+> Ứng dụng 6.12.x vẫn dùng được (mục Lớp Học phần có đủ); trang Trợ lý AI lập trình chỉ có trong ứng dụng EDU.
 
 Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.13 (DOCX, PDF; chương 6 mới: Trợ lý AI lập trình), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
