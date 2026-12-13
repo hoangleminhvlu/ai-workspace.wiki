@@ -87,7 +87,8 @@ khi còn trong thời hạn PassTime (kể cả trên thiết bị mới). Muố
 
 Điểm mới của 6.12.8: **một ứng dụng cho cả Doanh nghiệp và Giáo dục.** Không có ứng dụng riêng cho Bản Giáo dục: khi đăng nhập
 vào AI Gateway của Tổ chức đã bật [Bản Giáo dục](Ban-Giao-duc) (hiện là Khoa CNTT), thanh bên trái có thêm mục **Lớp Học phần**;
-Tổ chức khác thấy giao diện như trước. Ngoài ra: sửa lỗi trang trắng khi mở lại trang có đường dẫn nhiều cấp (một Lớp Học phần,
+Tổ chức khác thấy giao diện như trước (từ 13/12/2026, Bản Giáo dục chuẩn bị ứng dụng riêng iThunder AI Workspace EDU, xem
+[Bản Giáo dục](Ban-Giao-duc)). Ngoài ra: sửa lỗi trang trắng khi mở lại trang có đường dẫn nhiều cấp (một Lớp Học phần,
 Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu trả lời AI, DevOps Lab, trang tải ứng dụng) bằng trình duyệt mặc
 định, trước đây bấm không có tác dụng ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
@@ -105,7 +106,7 @@ chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 ## Tài liệu
 - [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.36 (Metadata của tệp, mục 5.8; gói tải về 6.12.11 kèm bản 0.35)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.34 (Metadata cho Kho Dữ liệu, mục 7.8, chưa triển khai; giao diện AI Workspace 6.12.11 và cách đóng gói, mục 4.6; gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
-- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.12 (tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
+- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.13 (Trợ lý AI lập trình, chương 6, đang phát triển; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
 ## Góp ý, báo lỗi, đặt hàng phát triển

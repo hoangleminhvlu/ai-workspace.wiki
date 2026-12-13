@@ -127,7 +127,8 @@ Kho, tệp đính kèm luôn chạy On-Premise. Rê chuột lên nhãn "Tự đ�
 thì chọn mô hình đó như trước (TL1, mục 4.3, 4.6, 8.3; TL2, mục 8.10).
 
 **Ứng dụng có mục "Lớp Học phần" (Bản Giáo dục) không?**
-Có, từ ứng dụng 6.12.8; không có ứng dụng riêng cho Bản Giáo dục. Mục **Lớp Học phần** ở thanh bên trái chỉ hiện khi bạn đăng
+Có, từ ứng dụng 6.12.8. Bản Giáo dục sẽ có thêm ứng dụng riêng iThunder AI Workspace EDU (có trang Trợ lý AI lập trình), phát
+hành tại [ai-workspace-edu-releases](https://github.com/hoangleminhvlu/ai-workspace-edu-releases), hiện chưa có bản nào; trong lúc chờ, ứng dụng hiện tại vẫn dùng được. Mục **Lớp Học phần** ở thanh bên trái chỉ hiện khi bạn đăng
 nhập vào AI Gateway của Tổ chức đã bật Bản Giáo dục (hiện là Khoa CNTT); Tổ chức khác không thấy mục này. Không thấy mục trong
 khi Tổ chức của bạn đã bật: kiểm tra ứng dụng đã là 6.12.8, đăng xuất rồi đăng nhập lại. Xem [Bản Giáo dục](Ban-Giao-duc).
 

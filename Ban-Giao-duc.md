@@ -22,8 +22,11 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > bản Web đóng, ai chỉ có các thiết bị này hãy dùng máy Windows, máy Linux (ứng dụng Linux bản thử nghiệm) hoặc điện thoại Android (ví dụ máy phòng thực hành)
 > hoặc liên hệ Khoa.
 > DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
+> **Từ ngày 13/12/2026**, Bản Giáo dục được phát triển riêng (tách từ bản 6.12.11) và sẽ có ứng dụng riêng **iThunder AI Workspace
+> EDU**, phát hành tại [ai-workspace-edu-releases](https://github.com/hoangleminhvlu/ai-workspace-edu-releases) (hiện chưa có bản nào) và cài song song được với ứng dụng hiện tại.
+> Trong lúc chờ, cứ dùng ứng dụng Windows, Android, Linux hiện tại: mục Lớp Học phần vẫn có đủ.
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.12 (DOCX, PDF), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.13 (DOCX, PDF; chương 6 mới: Trợ lý AI lập trình), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
@@ -36,6 +39,13 @@ liệu mẫu.
 | Giảng viên | Trang lớp: giao bài tập, chấm AI rồi duyệt điểm, tạo ca thi, bảng điểm; hướng dẫn tốt nghiệp, chấm Hội đồng; DevOps Lab của môn; Lưu trữ AI-LMS của môn mình dạy |
 | Người giám sát môn, Trưởng Bộ môn | Quản lý lớp (sĩ số, xếp lớp, phân công GV), quản lý Tốt nghiệp / Thực tập |
 | Quản trị đào tạo | Học kỳ và thời hạn đăng ký, Bộ môn, Máy chủ Lab |
+
+## Trợ lý AI lập trình (đang phát triển)
+Chức năng mới chỉ có ở Bản Giáo dục: **giảng viên** (và sinh viên, nếu Trường / Khoa cho phép) tạo **khóa Trợ lý AI** để các
+phần mềm lập trình như OpenCode, Qwen Code, Claude Code dùng mô hình AI On-Premise của Trường thay vì mua gói dịch vụ AI riêng;
+mã nguồn bài tập, đồ án không gửi ra Internet. Mở bằng lệnh **/agents** trong khung Chat của bản Web Bản Giáo dục hoặc ứng dụng
+iThunder AI Workspace EDU (ứng dụng 6.12.x không có trang này). Mỗi người có hạn mức AI Tokens mỗi ngày; khóa thu hồi được bất cứ
+lúc nào. **Chưa Tổ chức nào bật**, kể cả Khoa CNTT. Chi tiết: TL3, chương 6.
 
 ## Câu hỏi nhanh
 **Điểm chấm AI có phải điểm chính thức?** Không. Điểm AI chỉ là gợi ý theo rubric của giảng viên; giảng viên duyệt hoặc sửa,
@@ -50,6 +60,10 @@ thi, hoặc mô hình chấm mặc định của Trường), để mọi bài c�
 
 **Bài nộp có bị người khác hoặc Trợ lý AI của nhóm lớp đọc không?** Không. Bài nộp lưu riêng, chỉ giảng viên / người quản lý
 môn đọc được.
+
+**Sinh viên có dùng được Trợ lý AI lập trình không?** Theo mặc định thì chưa: chỉ giảng viên, Quản trị Đơn vị, Quản trị và nhân
+viên được tạo khóa. Trường / Khoa bật cho sinh viên khi cần (ví dụ cho môn lập trình, đồ án); khi đó dùng Trợ lý AI cho bài tập,
+bài thi theo quy định của giảng viên. Không đưa khóa vào mã nguồn, kho Git hay gửi cho bạn cùng lớp (TL3, mục 6.1, 6.3).
 
 **Mật khẩu Code-Server / JupyterLab của DevOps Lab là gì?** PassCode đăng nhập của bạn (như AI-LMS). Trang web không bao giờ
 hiện PassCode.
