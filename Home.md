@@ -5,13 +5,13 @@ AI Workspace là giao diện người dùng của **iThunder AI OS**, nền tả
 và **Mobile App** (Android, để trải nghiệm). Từ ngày 09/12/2026 bản Web trên trình duyệt đã đóng (xem bên dưới).
 
 ## Tải về
-Bản mới nhất: **6.12.11** (ngày 11/12/2026), tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
+Bản mới nhất: **6.12.14** (ngày 14/12/2026), tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
 
 | Thiết bị | Tệp tải về | Gồm |
 |---|---|---|
-| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.11-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.35, hướng dẫn cài đặt, mã kiểm tra |
-| Máy tính Linux 64-bit: Ubuntu 22.04, Debian 12 trở lên (bản thử nghiệm) | `iThunder-AI-Workspace-6.12.11-Linux.zip` | Gói `.deb` và `.AppImage`, TL1 bản 0.35, hướng dẫn cài đặt, mã kiểm tra |
-| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.11-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.35, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.14-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.36, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Linux 64-bit: Ubuntu 22.04, Debian 12 trở lên (bản thử nghiệm) | `iThunder-AI-Workspace-6.12.14-Linux.zip` | Gói `.deb` và `.AppImage`, TL1 bản 0.36, hướng dẫn cài đặt, mã kiểm tra |
+| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.14-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.36, hướng dẫn cài đặt, mã kiểm tra |
 | iPhone, iPad, máy Mac | Đang build thử, chưa phát hành | Dùng máy Windows 11, máy Linux hoặc Android; trình duyệt web chỉ dùng được khi Tổ chức chưa đóng bản Web |
 
 **Đã triển khai ngày 09/12/2026.** AI-TECH Center và các Tổ chức đã cập nhật AI Platform và bản Web 6.12.9; người dùng đăng
@@ -70,6 +70,16 @@ mô hình On-Premise; mô hình On-Clouds chỉ được dùng khi vai trò củ
 Tự động dùng được ngay trên bản Web và ứng dụng 6.12.6; ứng dụng 6.11.30 trở về trước chưa có mục này, hãy cài bản mới
 ([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.27, mục 4.3, ghi nhãn **ĐÃ CÓ**; TL2 bản 0.28, mục 8.10).
 
+Điểm mới của 6.12.14 (ngày 14/12/2026): **giao diện gọn cho điện thoại.** Trên điện thoại (màn hình hẹp), AI Workspace dành
+cho tra cứu và làm việc với AI Cá nhân, Nhóm: thanh tab dưới cùng gồm **AI**, **Trao đổi**, **Tra cứu** (Lịch sử làm việc và
+Kho Dữ liệu, chỉ đọc), **Lớp học** (khi Tổ chức bật Bản Giáo dục) và **Tôi** (Hồ sơ cá nhân, Đăng xuất). Các trang quản trị
+(Quản trị Định danh, Quản trị Phân vùng Kho Tri thức, Giám sát Hệ thống, Tích hợp MCP, Lưu trữ nhóm) và tải lên, xóa tệp, đồng
+bộ Kho Tri thức làm trên máy tính hoặc máy tính bảng. Máy tính bảng, máy tính giữ giao diện đầy đủ; ai muốn dùng giao diện gọn
+trên máy tính bảng thì bật **Giao diện gọn** ở tab Hồ sơ của tôi. Chỉ thay cách hiển thị, quyền vẫn do AI Platform kiểm tra;
+không cần cập nhật AI Platform. Cài đè lên bản trước. Bản Web của các Tổ chức chưa cập nhật. Đã thử với AI Gateway giả lập
+(trình duyệt, trình giả lập iPhone, iPad); chưa thử trên điện thoại thật: rất mong được góp ý. TL1 bản 0.36 chưa mô tả giao
+diện gọn ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
+
 Điểm mới của 6.12.11 (ngày 11/12/2026): **giao diện gọn hơn.** Họ tên, vai trò và nút **Đăng xuất** nằm ngay dưới Logo ở đầu thanh
 bên trái (trên điện thoại luôn thấy được); mục Định danh chỉ còn một mục: **Quản trị Định danh** (người có quyền) hoặc **Hồ sơ cá
 nhân**. Thư mục, tệp, tải lên, đồng bộ của Kho chuyển sang **trang Kho Dữ liệu** đầy đủ: bấm "Kho Dữ liệu" ở thanh bên trái, "Mở Kho
@@ -87,7 +97,7 @@ khi còn trong thời hạn PassTime (kể cả trên thiết bị mới). Muố
 
 Điểm mới của 6.12.8: **một ứng dụng cho cả Doanh nghiệp và Giáo dục.** Không có ứng dụng riêng cho Bản Giáo dục: khi đăng nhập
 vào AI Gateway của Tổ chức đã bật [Bản Giáo dục](Ban-Giao-duc) (hiện là Khoa CNTT), thanh bên trái có thêm mục **Lớp Học phần**;
-Tổ chức khác thấy giao diện như trước (từ 13/12/2026, Bản Giáo dục có ứng dụng riêng iThunder AI Workspace EDU 6.12.13, xem
+Tổ chức khác thấy giao diện như trước (từ 13/12/2026, Bản Giáo dục có ứng dụng riêng iThunder AI Workspace EDU, bản mới nhất 6.12.14, xem
 [Bản Giáo dục](Ban-Giao-duc)). Ngoài ra: sửa lỗi trang trắng khi mở lại trang có đường dẫn nhiều cấp (một Lớp Học phần,
 Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu trả lời AI, DevOps Lab, trang tải ứng dụng) bằng trình duyệt mặc
 định, trước đây bấm không có tác dụng ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
@@ -95,7 +105,7 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; nếu đã đăng nhập thành công, ứng dụng vẫn nhớ AI Gateway của Tổ chức. Hướng dẫn đầy đủ: tệp
 **Linux** (Ubuntu, Debian)
 1. Tải và giải nén tệp ZIP Linux; kiểm tra bằng `sha256sum -c SHA256SUMS.txt`.
-2. Cài: `sudo apt install ./iThunder-AI-Workspace-6.12.11-Linux-amd64.deb`, rồi mở "iThunder AI Workspace" trong danh sách ứng
+2. Cài: `sudo apt install ./iThunder-AI-Workspace-6.12.14-Linux-amd64.deb`, rồi mở "iThunder AI Workspace" trong danh sách ứng
    dụng. Bản Linux khác: cho phép chạy tệp `.AppImage` (`chmod +x`) rồi mở; nếu báo thiếu FUSE, cài `libfuse2`.
 
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.
@@ -104,9 +114,9 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.36 (Metadata của tệp, mục 5.8; gói tải về 6.12.11 kèm bản 0.35)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.36 (Metadata của tệp, mục 5.8; gói tải về 6.12.14 kèm bản này; chưa mô tả giao diện gọn cho điện thoại)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.34 (Metadata cho Kho Dữ liệu, mục 7.8, chưa triển khai; giao diện AI Workspace 6.12.11 và cách đóng gói, mục 4.6; gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
-- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.14 (ứng dụng iThunder AI Workspace EDU 6.12.13 đã phát hành; Trợ lý AI lập trình, chương 6, đang phát triển; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
+- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.14 (ứng dụng iThunder AI Workspace EDU đã phát hành, bản mới nhất 6.12.14; Trợ lý AI lập trình, chương 6, đang phát triển; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
 ## Góp ý, báo lỗi, đặt hàng phát triển

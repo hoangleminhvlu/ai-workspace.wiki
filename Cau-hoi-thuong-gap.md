@@ -36,7 +36,7 @@ Tệp ZIP có thể đã được đóng gói lại cùng phiên bản (ví dụ
 bên trong không đổi, đối chiếu với `SHA256SUMS.txt`.
 
 **Có bản cho máy tính Linux không?**
-Có, bản thử nghiệm từ 6.12.9 (ngày 09/12/2026), bản mới nhất 6.12.11: tệp `iThunder-AI-Workspace-6.12.11-Linux.zip` trên
+Có, bản thử nghiệm từ 6.12.9 (ngày 09/12/2026), bản mới nhất 6.12.14: tệp `iThunder-AI-Workspace-6.12.14-Linux.zip` trên
 [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest), gồm gói `.deb` (Ubuntu 22.04, Debian 12 trở lên:
 `sudo apt install ./<tệp .deb>`) và `.AppImage` (bản Linux khác, cần `libfuse2`). Máy Linux cũ hơn Ubuntu 22.04 (glibc dưới 2.35)
 không chạy được. Gỡ: `sudo apt remove i-thunder-ai-workspace`. Camera cho FaceID, gọi thoại, video chưa thử trên máy Linux thật;
@@ -128,7 +128,7 @@ thì chọn mô hình đó như trước (TL1, mục 4.3, 4.6, 8.3; TL2, mục 8
 
 **Ứng dụng có mục "Lớp Học phần" (Bản Giáo dục) không?**
 Có, từ ứng dụng 6.12.8. Bản Giáo dục sẽ có thêm ứng dụng riêng iThunder AI Workspace EDU (có trang Trợ lý AI lập trình), phát
-hành tại [ai-workspace-edu-releases](https://github.com/hoangleminhvlu/ai-workspace-edu-releases): bản đầu tiên 6.12.13 (13/12/2026) cho Windows, Android, Linux; ứng dụng hiện tại vẫn dùng được. Mục **Lớp Học phần** ở thanh bên trái chỉ hiện khi bạn đăng
+hành tại [ai-workspace-edu-releases](https://github.com/hoangleminhvlu/ai-workspace-edu-releases): bản đầu tiên 6.12.13 (13/12/2026), bản mới nhất 6.12.14 (14/12/2026) cho Windows, Android, Linux; ứng dụng hiện tại vẫn dùng được. Mục **Lớp Học phần** ở thanh bên trái chỉ hiện khi bạn đăng
 nhập vào AI Gateway của Tổ chức đã bật Bản Giáo dục (hiện là Khoa CNTT); Tổ chức khác không thấy mục này. Không thấy mục trong
 khi Tổ chức của bạn đã bật: kiểm tra ứng dụng đã là 6.12.8, đăng xuất rồi đăng nhập lại. Xem [Bản Giáo dục](Ban-Giao-duc).
 
@@ -168,8 +168,15 @@ nữa và không mở lại được. Toàn bộ lịch sử (kể cả tin đã
 Tổ chức; chỉ Quản trị viên Tổ chức xem lại được, ở trang "Lưu trữ nhóm", chỉ đọc. Nếu cần giữ lịch sử, hãy "Xuất DOCX" trước khi
 kết thúc nhóm (TL1, mục 8.4 và Phụ lục C.6).
 
+**Trên điện thoại, giao diện khác và không thấy các mục quản trị?**
+Từ 6.12.14, điện thoại dùng **giao diện gọn**: thanh tab dưới cùng **AI**, **Trao đổi**, **Tra cứu** (Lịch sử làm việc, Kho Dữ liệu),
+**Lớp học** (Tổ chức bật Bản Giáo dục), **Tôi**. Kho Dữ liệu chỉ xem, tìm được; tải lên, xóa tệp, đồng bộ Kho Tri thức và các trang
+quản trị (Quản trị Định danh, Quản trị Phân vùng Kho Tri thức, Giám sát Hệ thống, Tích hợp MCP, Lưu trữ nhóm) làm trên máy tính
+hoặc máy tính bảng. Quyền của bạn không đổi. Máy tính bảng giữ giao diện đầy đủ; muốn dùng giao diện gọn thì bật ô **Giao diện
+gọn** ở tab Hồ sơ của tôi (ghi nhớ trên máy đó, tắt lại cùng chỗ).
+
 **Nút Đăng xuất ở đâu? Trên điện thoại không thấy?**
-Từ 6.12.11, họ tên, vai trò và nút "Đăng xuất" nằm ngay dưới Logo ở đầu thanh bên trái, nên trên điện thoại chỉ cần chạm biểu
+Từ 6.12.14, trên điện thoại: chạm tab **Tôi** ở thanh dưới cùng, nút "Đăng xuất" nằm ở đầu trang. Từ 6.12.11, họ tên, vai trò và nút "Đăng xuất" nằm ngay dưới Logo ở đầu thanh bên trái, nên trên điện thoại chỉ cần chạm biểu
 tượng menu là thấy. Ứng dụng 6.12.9 trở về trước và bản Web chưa cập nhật: nút nằm ở cuối thanh bên trái, hãy cuộn xuống hoặc cài
 bản mới (TL1, mục 2.7).
 
@@ -189,6 +196,6 @@ nào cập nhật. Cách xem, thêm, tìm metadata: TL1 bản 0.36, mục 5.8 (k
 Từ 6.12.11, người có quyền quản trị định danh chỉ thấy mục "Quản trị Định danh"; hồ sơ của bạn nằm ở tab "Hồ sơ của tôi" trong
 trang đó (TL1, mục 9.1).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.11 kèm bản 0.35), bản mới nhất 0.36 ở
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.14 kèm bản 0.36) ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
