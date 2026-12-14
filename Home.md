@@ -77,8 +77,8 @@ Kho Dữ liệu, chỉ đọc), **Lớp học** (khi Tổ chức bật Bản Gi�
 bộ Kho Tri thức làm trên máy tính hoặc máy tính bảng. Máy tính bảng, máy tính giữ giao diện đầy đủ; ai muốn dùng giao diện gọn
 trên máy tính bảng thì bật **Giao diện gọn** ở tab Hồ sơ của tôi. Chỉ thay cách hiển thị, quyền vẫn do AI Platform kiểm tra;
 không cần cập nhật AI Platform. Cài đè lên bản trước. Bản Web của các Tổ chức chưa cập nhật. Đã thử với AI Gateway giả lập
-(trình duyệt, trình giả lập iPhone, iPad); chưa thử trên điện thoại thật: rất mong được góp ý. TL1 bản 0.36 chưa mô tả giao
-diện gọn ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
+(trình duyệt, trình giả lập iPhone, iPad); chưa thử trên điện thoại thật: rất mong được góp ý. Hướng dẫn: TL1 bản 0.37, mục 3.4
+(Bản Giáo dục: TL3 bản 0.15, mục 1.4), ghi nhãn **ĐANG PHÁT TRIỂN** ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 Điểm mới của 6.12.11 (ngày 11/12/2026): **giao diện gọn hơn.** Họ tên, vai trò và nút **Đăng xuất** nằm ngay dưới Logo ở đầu thanh
 bên trái (trên điện thoại luôn thấy được); mục Định danh chỉ còn một mục: **Quản trị Định danh** (người có quyền) hoặc **Hồ sơ cá
@@ -114,9 +114,9 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.36 (Metadata của tệp, mục 5.8; gói tải về 6.12.14 kèm bản này; chưa mô tả giao diện gọn cho điện thoại)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.37 (giao diện gọn cho điện thoại, mục 3.4; Metadata của tệp, mục 5.8; gói tải về 6.12.14 kèm bản này)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.34 (Metadata cho Kho Dữ liệu, mục 7.8, chưa triển khai; giao diện AI Workspace 6.12.11 và cách đóng gói, mục 4.6; gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
-- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.14 (ứng dụng iThunder AI Workspace EDU đã phát hành, bản mới nhất 6.12.14; Trợ lý AI lập trình, chương 6, đang phát triển; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
+- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.15 (Lớp Học phần trên điện thoại, mục 1.4; ứng dụng iThunder AI Workspace EDU đã phát hành, bản mới nhất 6.12.14; Trợ lý AI lập trình, chương 6, đang phát triển; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
 ## Góp ý, báo lỗi, đặt hàng phát triển

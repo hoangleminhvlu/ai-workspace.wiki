@@ -173,7 +173,7 @@ Từ 6.12.14, điện thoại dùng **giao diện gọn**: thanh tab dưới cù
 **Lớp học** (Tổ chức bật Bản Giáo dục), **Tôi**. Kho Dữ liệu chỉ xem, tìm được; tải lên, xóa tệp, đồng bộ Kho Tri thức và các trang
 quản trị (Quản trị Định danh, Quản trị Phân vùng Kho Tri thức, Giám sát Hệ thống, Tích hợp MCP, Lưu trữ nhóm) làm trên máy tính
 hoặc máy tính bảng. Quyền của bạn không đổi. Máy tính bảng giữ giao diện đầy đủ; muốn dùng giao diện gọn thì bật ô **Giao diện
-gọn** ở tab Hồ sơ của tôi (ghi nhớ trên máy đó, tắt lại cùng chỗ).
+gọn** ở tab Hồ sơ của tôi (ghi nhớ trên máy đó, tắt lại cùng chỗ). Xem TL1 bản 0.37, mục 3.4; Lớp Học phần trên điện thoại: TL3 bản 0.15, mục 1.4.
 
 **Nút Đăng xuất ở đâu? Trên điện thoại không thấy?**
 Từ 6.12.14, trên điện thoại: chạm tab **Tôi** ở thanh dưới cùng, nút "Đăng xuất" nằm ở đầu trang. Từ 6.12.11, họ tên, vai trò và nút "Đăng xuất" nằm ngay dưới Logo ở đầu thanh bên trái, nên trên điện thoại chỉ cần chạm biểu
@@ -196,6 +196,6 @@ nào cập nhật. Cách xem, thêm, tìm metadata: TL1 bản 0.36, mục 5.8 (k
 Từ 6.12.11, người có quyền quản trị định danh chỉ thấy mục "Quản trị Định danh"; hồ sơ của bạn nằm ở tab "Hồ sơ của tôi" trong
 trang đó (TL1, mục 9.1).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.14 kèm bản 0.36) ở
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.14 kèm bản 0.37) ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
