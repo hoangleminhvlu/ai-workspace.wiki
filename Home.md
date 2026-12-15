@@ -9,9 +9,9 @@ Bản mới nhất: **6.12.15** (ngày 15/12/2026), tại [trang phát hành](ht
 
 | Thiết bị | Tệp tải về | Gồm |
 |---|---|---|
-| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.15-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.37, hướng dẫn cài đặt, mã kiểm tra |
-| Máy tính Linux 64-bit: Ubuntu 22.04, Debian 12 trở lên (bản thử nghiệm) | `iThunder-AI-Workspace-6.12.15-Linux.zip` | Gói `.deb` và `.AppImage`, TL1 bản 0.37, hướng dẫn cài đặt, mã kiểm tra |
-| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.15-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.37, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.15-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.38, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Linux 64-bit: Ubuntu 22.04, Debian 12 trở lên (bản thử nghiệm) | `iThunder-AI-Workspace-6.12.15-Linux.zip` | Gói `.deb` và `.AppImage`, TL1 bản 0.38, hướng dẫn cài đặt, mã kiểm tra |
+| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.15-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.38, hướng dẫn cài đặt, mã kiểm tra |
 | iPhone, iPad, máy Mac | Đang build thử, chưa phát hành | Dùng máy Windows 11, máy Linux hoặc Android; trình duyệt web chỉ dùng được khi Tổ chức chưa đóng bản Web |
 
 **Đã triển khai ngày 09/12/2026.** AI-TECH Center và các Tổ chức đã cập nhật AI Platform và bản Web 6.12.9; người dùng đăng
@@ -76,7 +76,7 @@ mỗi lần quét FaceID lại gia hạn. Khi đăng nhập bằng thiết bị 
 lịch sử nhóm, xóa tệp, kết thúc nhóm, hỏi On-Clouds với dữ liệu Kho nội bộ) phải nhập lại PassCode. Tab **Tôi** hiện "Thiết bị
 này", "Tin cậy đến", nút **Bỏ tin cậy** và **Thu hồi**. Máy tính và bản Web không đổi. **Cần cập nhật AI Platform** của Tổ chức
 (các Tổ chức chưa cập nhật); với AI Gateway cũ, ứng dụng vẫn đăng nhập bằng FaceID như trước. Cài đè lên bản trước. Đã thử với
-AI Gateway giả lập trên trình giả lập Android; chưa thử trên điện thoại thật. Tài liệu TL1 chưa mô tả, ghi nhãn **ĐANG PHÁT
+AI Gateway giả lập trên trình giả lập Android; chưa thử trên điện thoại thật. Hướng dẫn: TL1 bản 0.38, mục 2.5 và 9.1 (Bản Giáo dục: TL3 bản 0.16, mục 1.4), ghi nhãn **ĐANG PHÁT
 TRIỂN** ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 Điểm mới của 6.12.14 (ngày 14/12/2026): **giao diện gọn cho điện thoại.** Trên điện thoại (màn hình hẹp), AI Workspace dành
@@ -123,9 +123,9 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.37 (giao diện gọn cho điện thoại, mục 3.4; Metadata của tệp, mục 5.8; gói tải về 6.12.15 kèm bản này)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.38 (thiết bị tin cậy cho điện thoại, mục 2.5; giao diện gọn cho điện thoại, mục 3.4; Metadata của tệp, mục 5.8; gói tải về 6.12.15 kèm bản này)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.34 (Metadata cho Kho Dữ liệu, mục 7.8, chưa triển khai; giao diện AI Workspace 6.12.11 và cách đóng gói, mục 4.6; gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
-- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.15 (Lớp Học phần trên điện thoại, mục 1.4; ứng dụng iThunder AI Workspace EDU đã phát hành, bản mới nhất 6.12.15; Trợ lý AI lập trình, chương 6, đang phát triển; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
+- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.16 (Lớp Học phần và đăng nhập trên điện thoại, mục 1.4; ứng dụng iThunder AI Workspace EDU đã phát hành, bản mới nhất 6.12.15; Trợ lý AI lập trình, chương 6, đang phát triển; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
 ## Góp ý, báo lỗi, đặt hàng phát triển
