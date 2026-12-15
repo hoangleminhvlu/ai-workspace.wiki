@@ -95,9 +95,9 @@ Sau khi quét thành công, bạn được miễn quét trong thời hạn PassT
 Từ ứng dụng Android 6.12.15, khi AI Platform của Tổ chức đã cập nhật: sau một lần quét FaceID thành công, điện thoại được tin cậy
 30 ngày (Tổ chức đổi được số ngày, hoặc tắt), lần sau chỉ cần PassCode; mỗi lần quét FaceID lại gia hạn. Khi đó, thao tác quan trọng
 (quản trị, tải về hoặc xuất tệp, xóa tệp, kết thúc nhóm, hỏi On-Clouds với dữ liệu Kho nội bộ; Bản Giáo dục: nộp bài thi) hiện hộp
-nhập lại PassCode. Xem, bỏ tin cậy ở tab **Tôi**, mục "Thiết bị FaceID" (nhãn "Thiết bị này", "Tin cậy đến"); bỏ tin cậy điện thoại
+**Xác nhận PassCode**. Xem, bỏ tin cậy ở tab **Tôi**, mục "Thiết bị FaceID" (nhãn "Thiết bị này", "Tin cậy đến"); bỏ tin cậy điện thoại
 đang dùng thì phiên kết thúc, lần sau phải quét lại. Mất điện thoại: "Thu hồi" như câu ở trên. Máy tính và bản Web không có thiết bị
-tin cậy. Tính năng đang phát triển, các Tổ chức chưa cập nhật AI Platform. Xem TL1 bản 0.38, mục 2.5 và 9.1; Bản Giáo dục: TL3 bản 0.16,
+tin cậy. Tính năng đang phát triển, các Tổ chức chưa cập nhật AI Platform. Xem TL1 bản 0.39, mục 2.5 và 9.1; Bản Giáo dục: TL3 bản 0.16,
 mục 1.4.
 
 **Quên PassCode?**
@@ -205,6 +205,6 @@ nào cập nhật. Cách xem, thêm, tìm metadata: TL1 bản 0.36, mục 5.8 (k
 Từ 6.12.11, người có quyền quản trị định danh chỉ thấy mục "Quản trị Định danh"; hồ sơ của bạn nằm ở tab "Hồ sơ của tôi" trong
 trang đó (TL1, mục 9.1).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.15 kèm bản 0.38) ở
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.15 kèm bản 0.39) ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
