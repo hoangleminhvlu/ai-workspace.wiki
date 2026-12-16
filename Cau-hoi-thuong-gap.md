@@ -97,7 +97,7 @@ Từ ứng dụng Android 6.12.15, khi AI Platform của Tổ chức đã cập 
 (quản trị, tải về hoặc xuất tệp, xóa tệp, kết thúc nhóm, hỏi On-Clouds với dữ liệu Kho nội bộ; Bản Giáo dục: nộp bài thi) hiện hộp
 **Xác nhận PassCode**. Xem, bỏ tin cậy ở tab **Tôi**, mục "Thiết bị FaceID" (nhãn "Thiết bị này", "Tin cậy đến"); bỏ tin cậy điện thoại
 đang dùng thì phiên kết thúc, lần sau phải quét lại. Mất điện thoại: "Thu hồi" như câu ở trên. Máy tính và bản Web không có thiết bị
-tin cậy. Tính năng đang phát triển, các Tổ chức chưa cập nhật AI Platform. Xem TL1 bản 0.39, mục 2.5 và 9.1; Bản Giáo dục: TL3 bản 0.16,
+tin cậy. Tính năng đang phát triển, các Tổ chức chưa cập nhật AI Platform. Xem TL1 bản 0.40, mục 2.5 và 9.1; Bản Giáo dục: TL3 bản 0.17,
 mục 1.4.
 
 **Quên PassCode?**
@@ -136,7 +136,7 @@ Kho, tệp đính kèm luôn chạy On-Premise. Rê chuột lên nhãn "Tự đ�
 thì chọn mô hình đó như trước (TL1, mục 4.3, 4.6, 8.3; TL2, mục 8.10).
 
 **Ứng dụng có mục "Lớp Học phần" (Bản Giáo dục) không?**
-Có, từ ứng dụng 6.12.8. Từ 6.12.16, một ứng dụng dùng cho mọi AI Platform, có cả trang Trợ lý AI lập trình; ứng dụng riêng
+Có, từ ứng dụng 6.12.8. Từ 6.12.16, một ứng dụng dùng cho mọi AI Platform, có cả trang Trợ lý AI lập trình (TL1 bản 0.40, mục 2.8); ứng dụng riêng
 iThunder AI Workspace EDU (6.12.13 – 6.12.15) không còn phát triển, hãy cài ứng dụng 6.12.16 rồi gỡ bản EDU. Mục **Lớp Học phần** ở thanh bên trái chỉ hiện khi bạn đăng
 nhập vào AI Gateway của Tổ chức đã bật Bản Giáo dục (hiện là Khoa CNTT); Tổ chức khác không thấy mục này. Không thấy mục trong
 khi Tổ chức của bạn đã bật: kiểm tra ứng dụng đã là 6.12.8, đăng xuất rồi đăng nhập lại. Xem [Bản Giáo dục](Ban-Giao-duc).
@@ -211,6 +211,6 @@ nhập có nhãn **Bản Giáo dục** hoặc **Bản Doanh nghiệp** khi AI Pl
 Platform có chức năng này và Tổ chức đã bật. Tổ chức thêm chức năng mới trên AI Platform: ứng dụng cũ vẫn dùng được (chỉ không
 có mục mới), cài bản mới để dùng thêm khi Tổ chức cho phép.
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.16 kèm bản 0.39) ở
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.16 kèm bản 0.40) ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.

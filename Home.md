@@ -10,9 +10,9 @@ Một ứng dụng dùng cho mọi AI Platform: bản Doanh nghiệp, Bản Giá
 
 | Thiết bị | Tệp tải về | Gồm |
 |---|---|---|
-| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.16-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.39, hướng dẫn cài đặt, mã kiểm tra |
-| Máy tính Linux 64-bit: Ubuntu 22.04, Debian 12 trở lên (bản thử nghiệm) | `iThunder-AI-Workspace-6.12.16-Linux.zip` | Gói `.deb` và `.AppImage`, TL1 bản 0.39, hướng dẫn cài đặt, mã kiểm tra |
-| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.16-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.39, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.16-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.40, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Linux 64-bit: Ubuntu 22.04, Debian 12 trở lên (bản thử nghiệm) | `iThunder-AI-Workspace-6.12.16-Linux.zip` | Gói `.deb` và `.AppImage`, TL1 bản 0.40, hướng dẫn cài đặt, mã kiểm tra |
+| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.16-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.40, hướng dẫn cài đặt, mã kiểm tra |
 | iPhone, iPad, máy Mac | Đang build thử, chưa phát hành | Dùng máy Windows 11, máy Linux hoặc Android; trình duyệt web chỉ dùng được khi Tổ chức chưa đóng bản Web |
 
 **Đã triển khai ngày 09/12/2026.** AI-TECH Center và các Tổ chức đã cập nhật AI Platform và bản Web 6.12.9; người dùng đăng
@@ -79,7 +79,7 @@ Doanh nghiệp** (khi AI Platform cho biết); mục **Trợ lý AI lập trình
 năng này (Bản Giáo dục) và Tổ chức đã bật. AI Platform chưa cập nhật vẫn dùng được: mục nào AI Platform không có thì ẩn. Người
 đang dùng ứng dụng EDU: cài ứng dụng này rồi gỡ bản EDU (hai ứng dụng khác mã định danh nên không tự cài đè). Cài đè lên 6.12.15
 hoặc bản trước, không cần gỡ. Đã thử với AI Gateway giả lập (Bản Giáo dục và bản Doanh nghiệp) và trên GitHub Actions (Linux,
-iPhone, iPad, macOS); chưa thử trên máy Windows, Linux, điện thoại Android thật. Các chức năng của 6.12.15, 6.12.14 giữ nguyên.
+iPhone, iPad, macOS); chưa thử trên máy Windows, Linux, điện thoại Android thật. Các chức năng của 6.12.15, 6.12.14 giữ nguyên. Hướng dẫn: TL1 bản 0.40, mục 2.8, 3.1 và Phụ lục C (Bản Giáo dục: TL3 bản 0.17, mục 1.4, 5.1, 6.1); gói tải về được đóng gói lại ngày 16/12/2026 với TL1 0.40, tệp cài đặt không đổi.
 
 Điểm mới của 6.12.15 (ngày 15/12/2026): **thiết bị tin cậy cho điện thoại.** Sau một lần quét FaceID thành công trên ứng dụng
 Android, điện thoại được tin cậy 30 ngày (Tổ chức đổi được số ngày): những lần đăng nhập sau chỉ cần PassCode, không bật camera;
@@ -134,9 +134,9 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.39 (thiết bị tin cậy cho điện thoại, mục 2.5, có ảnh màn hình; giao diện gọn cho điện thoại, mục 3.4; Metadata của tệp, mục 5.8; gói tải về 6.12.16 kèm bản này)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.40 (một ứng dụng cho mọi AI Platform, mục 2.8, 3.1 và Phụ lục C; thiết bị tin cậy cho điện thoại, mục 2.5, có ảnh màn hình; giao diện gọn cho điện thoại, mục 3.4; Metadata của tệp, mục 5.8; gói tải về 6.12.16 kèm bản này)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.34 (Metadata cho Kho Dữ liệu, mục 7.8, chưa triển khai; giao diện AI Workspace 6.12.11 và cách đóng gói, mục 4.6; gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
-- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.16 (Lớp Học phần và đăng nhập trên điện thoại, mục 1.4; Trợ lý AI lập trình, chương 6, đang phát triển; bản 0.16 còn mô tả ứng dụng EDU riêng, nay thay bằng ứng dụng 6.12.16; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
+- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.17 (một ứng dụng cho mọi AI Platform, mục 1.4, 5.1; Lớp Học phần và đăng nhập trên điện thoại, mục 1.4; Trợ lý AI lập trình, chương 6, đang phát triển; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
 ## Góp ý, báo lỗi, đặt hàng phát triển

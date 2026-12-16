@@ -30,7 +30,7 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > [ai-workspace-edu-releases](https://github.com/hoangleminhvlu/ai-workspace-edu-releases), nay chỉ đọc) không còn phát triển:
 > hãy cài ứng dụng 6.12.16 rồi gỡ bản EDU (hai ứng dụng khác mã định danh nên không tự cài đè).
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.16 (DOCX, PDF; chương 6: Trợ lý AI lập trình; Lớp Học phần và đăng nhập bằng thiết bị tin cậy trên điện thoại ở mục 1.4; mục 1.1, 1.4, 5.1 còn mô tả ứng dụng EDU riêng, nay thay bằng ứng dụng 6.12.16), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.17 (DOCX, PDF; chương 6: Trợ lý AI lập trình; Lớp Học phần và đăng nhập bằng thiết bị tin cậy trên điện thoại ở mục 1.4; một ứng dụng cho mọi AI Platform ở mục 1.1, 1.4, 5.1), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
