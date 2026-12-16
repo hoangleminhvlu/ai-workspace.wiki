@@ -22,11 +22,15 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > bản Web đóng, ai chỉ có các thiết bị này hãy dùng máy Windows, máy Linux (ứng dụng Linux bản thử nghiệm) hoặc điện thoại Android (ví dụ máy phòng thực hành)
 > hoặc liên hệ Khoa.
 > DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
-> **Từ ngày 13/12/2026**, Bản Giáo dục được phát triển riêng (tách từ bản 6.12.11) và có ứng dụng riêng **iThunder AI Workspace
-> EDU**, phát hành tại [ai-workspace-edu-releases](https://github.com/hoangleminhvlu/ai-workspace-edu-releases) (bản đầu tiên **6.12.13**, 13/12/2026; bản mới nhất **6.12.15**, 15/12/2026, có giao diện gọn và thiết bị tin cậy cho điện thoại; Windows, Android, Linux) và cài song song được với ứng dụng hiện tại.
-> Ứng dụng 6.12.x vẫn dùng được (mục Lớp Học phần có đủ); trang Trợ lý AI lập trình chỉ có trong ứng dụng EDU.
+> **Từ ngày 16/12/2026, một ứng dụng cho mọi AI Platform.** AI Platform Bản Giáo dục vẫn phát triển riêng (tách từ bản 6.12.11
+> ngày 13/12/2026), nhưng không còn ứng dụng riêng: **iThunder AI Workspace 6.12.16** ([tải về](https://github.com/hoangleminhvlu/ai-workspace/releases/latest))
+> dùng chung cho Bản Giáo dục, bản Doanh nghiệp và các bản theo lĩnh vực sau này, có đủ Lớp Học phần và trang Trợ lý AI lập trình.
+> Ứng dụng tự nhận biết AI Platform của Tổ chức và chỉ hiện những mục dùng được; trang Đăng nhập có nhãn **Bản Giáo dục** khi
+> AI Platform cho biết. Ứng dụng **iThunder AI Workspace EDU** (6.12.13 – 6.12.15, kho
+> [ai-workspace-edu-releases](https://github.com/hoangleminhvlu/ai-workspace-edu-releases), nay chỉ đọc) không còn phát triển:
+> hãy cài ứng dụng 6.12.16 rồi gỡ bản EDU (hai ứng dụng khác mã định danh nên không tự cài đè).
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.16 (DOCX, PDF; chương 6: Trợ lý AI lập trình; ứng dụng EDU ở mục 1.1, 1.4, 5.1; Lớp Học phần và đăng nhập bằng thiết bị tin cậy trên điện thoại ở mục 1.4), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.16 (DOCX, PDF; chương 6: Trợ lý AI lập trình; Lớp Học phần và đăng nhập bằng thiết bị tin cậy trên điện thoại ở mục 1.4; mục 1.1, 1.4, 5.1 còn mô tả ứng dụng EDU riêng, nay thay bằng ứng dụng 6.12.16), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
@@ -43,8 +47,9 @@ liệu mẫu.
 ## Trợ lý AI lập trình (đang phát triển)
 Chức năng mới chỉ có ở Bản Giáo dục: **giảng viên** (và sinh viên, nếu Trường / Khoa cho phép) tạo **khóa Trợ lý AI** để các
 phần mềm lập trình như OpenCode, Qwen Code, Claude Code dùng mô hình AI On-Premise của Trường thay vì mua gói dịch vụ AI riêng;
-mã nguồn bài tập, đồ án không gửi ra Internet. Mở bằng lệnh **/agents** trong khung Chat của bản Web Bản Giáo dục hoặc ứng dụng
-iThunder AI Workspace EDU (ứng dụng 6.12.x không có trang này). Mỗi người có hạn mức AI Tokens mỗi ngày; khóa thu hồi được bất cứ
+mã nguồn bài tập, đồ án không gửi ra Internet. Mở bằng mục **Trợ lý AI lập trình** ở thanh bên trái hoặc lệnh **/agents** trong
+khung Chat, trên bản Web Bản Giáo dục hoặc ứng dụng máy tính từ 6.12.16 (mục chỉ hiện khi AI Platform có chức năng này và Tổ chức
+đã bật). Mỗi người có hạn mức AI Tokens mỗi ngày; khóa thu hồi được bất cứ
 lúc nào. **Chưa Tổ chức nào bật**, kể cả Khoa CNTT. Chi tiết: TL3, chương 6.
 
 ## Câu hỏi nhanh

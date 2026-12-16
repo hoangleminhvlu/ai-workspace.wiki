@@ -36,7 +36,7 @@ Tệp ZIP có thể đã được đóng gói lại cùng phiên bản (ví dụ
 bên trong không đổi, đối chiếu với `SHA256SUMS.txt`.
 
 **Có bản cho máy tính Linux không?**
-Có, bản thử nghiệm từ 6.12.9 (ngày 09/12/2026), bản mới nhất 6.12.15: tệp `iThunder-AI-Workspace-6.12.15-Linux.zip` trên
+Có, bản thử nghiệm từ 6.12.9 (ngày 09/12/2026), bản mới nhất 6.12.16: tệp `iThunder-AI-Workspace-6.12.16-Linux.zip` trên
 [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest), gồm gói `.deb` (Ubuntu 22.04, Debian 12 trở lên:
 `sudo apt install ./<tệp .deb>`) và `.AppImage` (bản Linux khác, cần `libfuse2`). Máy Linux cũ hơn Ubuntu 22.04 (glibc dưới 2.35)
 không chạy được. Gỡ: `sudo apt remove i-thunder-ai-workspace`. Camera cho FaceID, gọi thoại, video chưa thử trên máy Linux thật;
@@ -136,8 +136,8 @@ Kho, tệp đính kèm luôn chạy On-Premise. Rê chuột lên nhãn "Tự đ�
 thì chọn mô hình đó như trước (TL1, mục 4.3, 4.6, 8.3; TL2, mục 8.10).
 
 **Ứng dụng có mục "Lớp Học phần" (Bản Giáo dục) không?**
-Có, từ ứng dụng 6.12.8. Bản Giáo dục sẽ có thêm ứng dụng riêng iThunder AI Workspace EDU (có trang Trợ lý AI lập trình), phát
-hành tại [ai-workspace-edu-releases](https://github.com/hoangleminhvlu/ai-workspace-edu-releases): bản đầu tiên 6.12.13 (13/12/2026), bản mới nhất 6.12.15 (15/12/2026) cho Windows, Android, Linux; ứng dụng hiện tại vẫn dùng được. Mục **Lớp Học phần** ở thanh bên trái chỉ hiện khi bạn đăng
+Có, từ ứng dụng 6.12.8. Từ 6.12.16, một ứng dụng dùng cho mọi AI Platform, có cả trang Trợ lý AI lập trình; ứng dụng riêng
+iThunder AI Workspace EDU (6.12.13 – 6.12.15) không còn phát triển, hãy cài ứng dụng 6.12.16 rồi gỡ bản EDU. Mục **Lớp Học phần** ở thanh bên trái chỉ hiện khi bạn đăng
 nhập vào AI Gateway của Tổ chức đã bật Bản Giáo dục (hiện là Khoa CNTT); Tổ chức khác không thấy mục này. Không thấy mục trong
 khi Tổ chức của bạn đã bật: kiểm tra ứng dụng đã là 6.12.8, đăng xuất rồi đăng nhập lại. Xem [Bản Giáo dục](Ban-Giao-duc).
 
@@ -205,6 +205,12 @@ nào cập nhật. Cách xem, thêm, tìm metadata: TL1 bản 0.36, mục 5.8 (k
 Từ 6.12.11, người có quyền quản trị định danh chỉ thấy mục "Quản trị Định danh"; hồ sơ của bạn nằm ở tab "Hồ sơ của tôi" trong
 trang đó (TL1, mục 9.1).
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.15 kèm bản 0.39) ở
+**Ứng dụng có dùng được với AI Platform của mọi Tổ chức không?**
+Có, từ 6.12.16. Ứng dụng đọc bản và chức năng mà AI Platform của Tổ chức có bật, rồi chỉ hiện những mục dùng được; trang Đăng
+nhập có nhãn **Bản Giáo dục** hoặc **Bản Doanh nghiệp** khi AI Platform cho biết. Mục **Trợ lý AI lập trình** chỉ hiện khi AI
+Platform có chức năng này và Tổ chức đã bật. Tổ chức thêm chức năng mới trên AI Platform: ứng dụng cũ vẫn dùng được (chỉ không
+có mục mới), cài bản mới để dùng thêm khi Tổ chức cho phép.
+
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.16 kèm bản 0.39) ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.
