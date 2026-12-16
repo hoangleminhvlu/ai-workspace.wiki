@@ -117,15 +117,15 @@ khi còn trong thời hạn PassTime (kể cả trên thiết bị mới). Muố
 
 Điểm mới của 6.12.8: **một ứng dụng cho cả Doanh nghiệp và Giáo dục.** Không có ứng dụng riêng cho Bản Giáo dục: khi đăng nhập
 vào AI Gateway của Tổ chức đã bật [Bản Giáo dục](Ban-Giao-duc) (hiện là Khoa CNTT), thanh bên trái có thêm mục **Lớp Học phần**;
-Tổ chức khác thấy giao diện như trước (từ 13/12/2026, Bản Giáo dục có ứng dụng riêng iThunder AI Workspace EDU, bản mới nhất 6.12.15, xem
-[Bản Giáo dục](Ban-Giao-duc)). Ngoài ra: sửa lỗi trang trắng khi mở lại trang có đường dẫn nhiều cấp (một Lớp Học phần,
+Tổ chức khác thấy giao diện như trước (ứng dụng riêng iThunder AI Workspace EDU có từ 13/12/2026 đã dừng phát triển; từ 6.12.16
+lại chỉ còn một ứng dụng, xem [Bản Giáo dục](Ban-Giao-duc)). Ngoài ra: sửa lỗi trang trắng khi mở lại trang có đường dẫn nhiều cấp (một Lớp Học phần,
 Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu trả lời AI, DevOps Lab, trang tải ứng dụng) bằng trình duyệt mặc
 định, trước đây bấm không có tác dụng ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; nếu đã đăng nhập thành công, ứng dụng vẫn nhớ AI Gateway của Tổ chức. Hướng dẫn đầy đủ: tệp
 **Linux** (Ubuntu, Debian)
 1. Tải và giải nén tệp ZIP Linux; kiểm tra bằng `sha256sum -c SHA256SUMS.txt`.
-2. Cài: `sudo apt install ./iThunder-AI-Workspace-6.12.15-Linux-amd64.deb`, rồi mở "iThunder AI Workspace" trong danh sách ứng
+2. Cài: `sudo apt install ./iThunder-AI-Workspace-6.12.16-Linux-amd64.deb`, rồi mở "iThunder AI Workspace" trong danh sách ứng
    dụng. Bản Linux khác: cho phép chạy tệp `.AppImage` (`chmod +x`) rồi mở; nếu báo thiếu FUSE, cài `libfuse2`.
 
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.
@@ -134,9 +134,9 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.39 (thiết bị tin cậy cho điện thoại, mục 2.5, có ảnh màn hình; giao diện gọn cho điện thoại, mục 3.4; Metadata của tệp, mục 5.8; gói tải về 6.12.15 kèm bản này)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.39 (thiết bị tin cậy cho điện thoại, mục 2.5, có ảnh màn hình; giao diện gọn cho điện thoại, mục 3.4; Metadata của tệp, mục 5.8; gói tải về 6.12.16 kèm bản này)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.34 (Metadata cho Kho Dữ liệu, mục 7.8, chưa triển khai; giao diện AI Workspace 6.12.11 và cách đóng gói, mục 4.6; gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
-- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.16 (Lớp Học phần và đăng nhập trên điện thoại, mục 1.4; ứng dụng iThunder AI Workspace EDU đã phát hành, bản mới nhất 6.12.15; Trợ lý AI lập trình, chương 6, đang phát triển; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
+- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.16 (Lớp Học phần và đăng nhập trên điện thoại, mục 1.4; Trợ lý AI lập trình, chương 6, đang phát triển; bản 0.16 còn mô tả ứng dụng EDU riêng, nay thay bằng ứng dụng 6.12.16; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
 ## Góp ý, báo lỗi, đặt hàng phát triển
