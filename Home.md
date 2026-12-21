@@ -5,15 +5,15 @@ AI Workspace là giao diện người dùng của **iThunder AI OS**, nền tả
 và **Mobile App** (Android, để trải nghiệm). Từ ngày 09/12/2026 bản Web trên trình duyệt đã đóng (xem bên dưới).
 
 ## Tải về
-Bản mới nhất: **6.12.16** (ngày 16/12/2026), tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
+Bản mới nhất: **6.12.21** (ngày 21/12/2026), tại [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest).
 Một ứng dụng dùng cho mọi AI Platform: bản Doanh nghiệp, Bản Giáo dục và các bản theo lĩnh vực sau này.
 
 | Thiết bị | Tệp tải về | Gồm |
 |---|---|---|
-| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.16-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.40, hướng dẫn cài đặt, mã kiểm tra |
-| Máy tính Linux 64-bit: Ubuntu 22.04, Debian 12 trở lên (bản thử nghiệm) | `iThunder-AI-Workspace-6.12.16-Linux.zip` | Gói `.deb` và `.AppImage`, TL1 bản 0.40, hướng dẫn cài đặt, mã kiểm tra |
-| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.16-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.40, hướng dẫn cài đặt, mã kiểm tra |
-| iPhone, iPad, máy Mac | Đang build thử, chưa phát hành | Dùng máy Windows 11, máy Linux hoặc Android; trình duyệt web chỉ dùng được khi Tổ chức chưa đóng bản Web |
+| Máy tính Windows 11 (64-bit) | `iThunder-AI-Workspace-6.12.21-Windows.zip` | Bộ cài `.exe`, tài liệu Hướng dẫn sử dụng (TL1) bản 0.40, hướng dẫn cài đặt, mã kiểm tra |
+| Máy tính Linux 64-bit: Ubuntu 22.04, Debian 12 trở lên (bản thử nghiệm) | `iThunder-AI-Workspace-6.12.21-Linux.zip` | Gói `.deb` và `.AppImage`, TL1 bản 0.40, hướng dẫn cài đặt, mã kiểm tra |
+| Điện thoại, máy tính bảng Android 7.0 trở lên | `iThunder-AI-Workspace-6.12.21-Android.zip` | Tệp cài đặt `.apk`, TL1 bản 0.40, hướng dẫn cài đặt, mã kiểm tra |
+| iPhone, iPad, máy Mac | Chưa phát hành công khai | Đăng ký cài đặt bằng thẻ **iPhone, iPad, máy Mac** trên trang web của Tổ chức (khi Tổ chức đã cập nhật bản Web, xem điểm mới 6.12.21); trong lúc chờ, dùng máy Windows 11, máy Linux hoặc Android |
 
 **Đã triển khai ngày 09/12/2026.** AI-TECH Center và các Tổ chức đã cập nhật AI Platform và bản Web 6.12.9; người dùng đăng
 nhập bằng ứng dụng Windows, Android 6.12.9, không ghi nhận lỗi. TL1 bản 0.32 ghi nhãn **ĐÃ CÓ** cho bản Web đóng, ứng dụng
@@ -71,6 +71,23 @@ mô hình On-Premise; mô hình On-Clouds chỉ được dùng khi vai trò củ
 Tự động dùng được ngay trên bản Web và ứng dụng 6.12.6; ứng dụng 6.11.30 trở về trước chưa có mục này, hãy cài bản mới
 ([Câu hỏi thường gặp](Cau-hoi-thuong-gap); TL1 bản 0.27, mục 4.3, ghi nhãn **ĐÃ CÓ**; TL2 bản 0.28, mục 8.10).
 
+Điểm mới của 6.12.21 (ngày 21/12/2026):
+- **Tải tập tin lên Kho trên điện thoại.** Giao diện gọn của điện thoại có nút đính kèm ở màn hình **AI** và nút **Tải lên** ở
+  trang Kho Dữ liệu (tab **Tra cứu**), cho Kho Cá nhân và Kho Tổ chức mà bạn có quyền Quản trị. Xóa tệp, đồng bộ Kho Tri thức,
+  sửa Metadata vẫn làm trên máy tính.
+- **Tải ảnh chụp, PDF quét từ văn bản giấy để AI trả lời (OCR).** Khi AI Platform của Tổ chức có OCR (Bản Giáo dục, bản cập nhật
+  ngày 21/12/2026 và Quản trị viên đã cài bộ nhận dạng chữ trên máy chủ), Kho nhận thêm ảnh `.png .jpg .jpeg .tif .tiff .bmp .webp`;
+  ảnh và trang PDF quét được nhận dạng chữ ngay trên máy chủ của Tổ chức (On-Premise) rồi đưa vào Kho Tri thức. AI Platform chưa
+  có OCR thì ứng dụng giữ như cũ. Hiện chưa Tổ chức nào cập nhật.
+- **Đăng ký cài đặt trên iPhone, iPad, máy Mac.** Trang web của Tổ chức (trang giới thiệu, tải ứng dụng) có thẻ **iPhone, iPad,
+  máy Mac**: người đã đăng ký tài khoản iThunder AI OS điền biểu mẫu, ứng dụng thư trên máy soạn sẵn email gửi bộ phận hỗ trợ kỹ
+  thuật; bộ phận này kích hoạt và gửi hướng dẫn cài đặt qua email tài khoản. Email không chứa PassCode. Thẻ hiện khi Tổ chức đã
+  cập nhật bản Web (các Tổ chức chưa cập nhật).
+
+Cài đè lên 6.12.16 hoặc bản trước, không cần gỡ. Đã thử với AI Gateway giả lập, OCR tiếng Việt trên AI Platform giả lập, giao
+diện iPhone, iPad, macOS và bản Linux trên GitHub Actions; chưa thử trên máy Windows, Linux, điện thoại Android thật: rất mong
+được góp ý. TL1 bản 0.40 trong gói chưa mô tả các điểm mới này.
+
 Điểm mới của 6.12.16 (ngày 16/12/2026): **một ứng dụng cho mọi AI Platform.** Từ bản này chỉ còn một ứng dụng iThunder AI
 Workspace cho mọi Tổ chức và mọi bản AI Platform (bản Doanh nghiệp, Bản Giáo dục, các bản dành riêng cho từng lĩnh vực sau này);
 ứng dụng riêng iThunder AI Workspace EDU không còn phát triển, mọi chức năng của nó đã có ở đây. Sau khi nhập địa chỉ AI Gateway,
@@ -125,7 +142,7 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 Đã cài bản trước (từ 6.11.16): cài đè lên, không cần gỡ; nếu đã đăng nhập thành công, ứng dụng vẫn nhớ AI Gateway của Tổ chức. Hướng dẫn đầy đủ: tệp
 **Linux** (Ubuntu, Debian)
 1. Tải và giải nén tệp ZIP Linux; kiểm tra bằng `sha256sum -c SHA256SUMS.txt`.
-2. Cài: `sudo apt install ./iThunder-AI-Workspace-6.12.16-Linux-amd64.deb`, rồi mở "iThunder AI Workspace" trong danh sách ứng
+2. Cài: `sudo apt install ./iThunder-AI-Workspace-6.12.21-Linux-amd64.deb`, rồi mở "iThunder AI Workspace" trong danh sách ứng
    dụng. Bản Linux khác: cho phép chạy tệp `.AppImage` (`chmod +x`) rồi mở; nếu báo thiếu FUSE, cài `libfuse2`.
 
 `HUONG_DAN_CAI_DAT.txt` trong gói và tài liệu TL1, mục 2.8.

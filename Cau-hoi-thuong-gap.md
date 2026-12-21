@@ -36,14 +36,17 @@ Tệp ZIP có thể đã được đóng gói lại cùng phiên bản (ví dụ
 bên trong không đổi, đối chiếu với `SHA256SUMS.txt`.
 
 **Có bản cho máy tính Linux không?**
-Có, bản thử nghiệm từ 6.12.9 (ngày 09/12/2026), bản mới nhất 6.12.16: tệp `iThunder-AI-Workspace-6.12.16-Linux.zip` trên
+Có, bản thử nghiệm từ 6.12.9 (ngày 09/12/2026), bản mới nhất 6.12.21: tệp `iThunder-AI-Workspace-6.12.21-Linux.zip` trên
 [trang phát hành](https://github.com/hoangleminhvlu/ai-workspace/releases/latest), gồm gói `.deb` (Ubuntu 22.04, Debian 12 trở lên:
 `sudo apt install ./<tệp .deb>`) và `.AppImage` (bản Linux khác, cần `libfuse2`). Máy Linux cũ hơn Ubuntu 22.04 (glibc dưới 2.35)
 không chạy được. Gỡ: `sudo apt remove i-thunder-ai-workspace`. Camera cho FaceID, gọi thoại, video chưa thử trên máy Linux thật;
 gặp lỗi xin báo kèm bản Linux đang dùng (TL1, mục 2.8).
 
 **Có bản cho iPhone, iPad không?**
-Chưa có. Hãy dùng AI Workspace trên máy Windows 11, máy Linux hoặc điện thoại Android. Trình duyệt web (Safari) chỉ đăng nhập được khi Tổ chức
+Chưa phát hành công khai. Từ ngày 21/12/2026, người đã đăng ký tài khoản iThunder AI OS có thể đăng ký cài đặt: mở trang web
+AI Workspace của Tổ chức trên iPhone, iPad hoặc máy Mac, bấm thẻ **iPhone, iPad, máy Mac**, điền biểu mẫu rồi gửi email do ứng
+dụng thư soạn sẵn; bộ phận hỗ trợ kỹ thuật sẽ trả lời qua email tài khoản của bạn (thẻ hiện khi Tổ chức đã cập nhật bản Web).
+Trong lúc chờ, hãy dùng máy Windows 11, máy Linux hoặc điện thoại Android. Trình duyệt web (Safari) chỉ đăng nhập được khi Tổ chức
 chưa đóng bản Web. Bản iOS, iPadOS và macOS đang được build thử (chưa ký, chưa cài được), sẽ phát hành
 qua TestFlight khi có tài khoản Apple Developer (TL2, mục 4.6).
 
@@ -56,7 +59,7 @@ báo này chỉ có ở Tổ chức chưa đóng bản Web.
 **Mở AI Workspace bằng trình duyệt chỉ thấy trang giới thiệu, không có ô PassCode?**
 Tổ chức của bạn đã đóng bản Web: AI Workspace chỉ dùng qua Desktop App (Windows 11, khuyến nghị; Linux, bản thử nghiệm) hoặc Mobile App (Android, để trải
 nghiệm). Trên trang đó, bấm "Desktop App" hoặc "Mobile App" để tải, cài theo `HUONG_DAN_CAI_DAT.txt`, rồi nhập địa chỉ AI Gateway hiện
-trên trang (nút "Sao chép") vào màn hình đăng nhập của ứng dụng. Chưa có ứng dụng cho iPhone, iPad, máy Mac: liên hệ Quản trị viên.
+trên trang (nút "Sao chép") vào màn hình đăng nhập của ứng dụng. iPhone, iPad, máy Mac: bấm thẻ đăng ký cài đặt trên trang (nếu có) hoặc liên hệ Quản trị viên.
 Tài liệu TL1 (PDF) tải ngay trên trang này (TL1 bản 0.35, mục 2.4).
 
 **Bấm nút tải ứng dụng nhưng không mở được trang GitHub?**
@@ -179,7 +182,8 @@ kết thúc nhóm (TL1, mục 8.4 và Phụ lục C.6).
 
 **Trên điện thoại, giao diện khác và không thấy các mục quản trị?**
 Từ 6.12.14, điện thoại dùng **giao diện gọn**: thanh tab dưới cùng **AI**, **Trao đổi**, **Tra cứu** (Lịch sử làm việc, Kho Dữ liệu),
-**Lớp học** (Tổ chức bật Bản Giáo dục), **Tôi**. Kho Dữ liệu chỉ xem, tìm được; tải lên, xóa tệp, đồng bộ Kho Tri thức và các trang
+**Lớp học** (Tổ chức bật Bản Giáo dục), **Tôi**. Kho Dữ liệu xem, tìm được; từ 6.12.21 tải lên được (nút đính kèm ở tab **AI**,
+nút **Tải lên** ở Kho Dữ liệu, với Kho bạn có quyền Quản trị). Xóa tệp, đồng bộ Kho Tri thức và các trang
 quản trị (Quản trị Định danh, Quản trị Phân vùng Kho Tri thức, Giám sát Hệ thống, Tích hợp MCP, Lưu trữ nhóm) làm trên máy tính
 hoặc máy tính bảng. Quyền của bạn không đổi. Máy tính bảng giữ giao diện đầy đủ; muốn dùng giao diện gọn thì bật ô **Giao diện
 gọn** ở tab Hồ sơ của tôi (ghi nhớ trên máy đó, tắt lại cùng chỗ). Xem TL1 bản 0.37, mục 3.4; Lớp Học phần trên điện thoại: TL3 bản 0.15, mục 1.4.
@@ -211,6 +215,13 @@ nhập có nhãn **Bản Giáo dục** hoặc **Bản Doanh nghiệp** khi AI Pl
 Platform có chức năng này và Tổ chức đã bật. Tổ chức thêm chức năng mới trên AI Platform: ứng dụng cũ vẫn dùng được (chỉ không
 có mục mới), cài bản mới để dùng thêm khi Tổ chức cho phép.
 
-Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.16 kèm bản 0.40) ở
+**Tải ảnh chụp, bản scan văn bản giấy lên Kho để hỏi AI được không?**
+Được khi AI Platform của Tổ chức có OCR (nhận dạng chữ): Bản Giáo dục, bản cập nhật ngày 21/12/2026, và Quản trị viên đã cài bộ
+nhận dạng chữ trên máy chủ. Khi đó ứng dụng từ 6.12.21 cho chọn thêm ảnh `.png .jpg .jpeg .tif .tiff .bmp .webp`; PDF quét
+được nhận dạng từng trang. Việc nhận dạng chạy trên máy chủ của Tổ chức, dữ liệu không đưa lên On-Clouds; một PDF quét nhiều trang
+có thể mất vài phút. Chữ mờ, viết tay, con dấu, bảng biểu có thể nhận dạng sai: kiểm tra lại câu trả lời. Hiện chưa Tổ chức nào
+cập nhật.
+
+Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.21 kèm bản 0.40) ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
 mục 12 câu hỏi thường gặp và thông báo lỗi), hoặc gửi Email **ai-tech.center@vlu.edu.vn**.

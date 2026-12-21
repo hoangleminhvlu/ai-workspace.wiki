@@ -18,8 +18,8 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > chưa có mục này: cài bản mới (6.12.9, nhập địa chỉ AI Gateway của Khoa CNTT).
 > **Bản Web của Khoa CNTT vẫn mở** trong thời gian đăng ký học phần (tới 20/12/2026), dù các Tổ chức khác đã đóng bản Web từ
 > 09/12/2026; sau đó Khoa CNTT dùng Desktop App / Mobile App như các Tổ chức khác. Bản Web cập nhật ngày 09/12/2026 đã sửa lỗi
-> trang trắng khi tải lại (F5) trang một Lớp Học phần. Ứng dụng cho iPhone, iPad, máy Mac đang build thử, chưa phát hành: sau khi
-> bản Web đóng, ai chỉ có các thiết bị này hãy dùng máy Windows, máy Linux (ứng dụng Linux bản thử nghiệm) hoặc điện thoại Android (ví dụ máy phòng thực hành)
+> trang trắng khi tải lại (F5) trang một Lớp Học phần. Ứng dụng cho iPhone, iPad, máy Mac chưa phát hành công khai: đăng ký cài
+> đặt bằng thẻ **iPhone, iPad, máy Mac** trên trang web của Khoa (khi Khoa cập nhật bản Web); trong lúc chờ, ai chỉ có các thiết bị này hãy dùng máy Windows, máy Linux (ứng dụng Linux bản thử nghiệm) hoặc điện thoại Android (ví dụ máy phòng thực hành)
 > hoặc liên hệ Khoa.
 > DevOps Lab và việc chuyển bài làm cũ từ AI-LMS (Lưu trữ AI-LMS) chưa chạy trên máy chủ thật, có thể chưa có dữ liệu.
 > **Từ ngày 16/12/2026, một ứng dụng cho mọi AI Platform.** AI Platform Bản Giáo dục vẫn phát triển riêng (tách từ bản 6.12.11
@@ -28,7 +28,10 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > Ứng dụng tự nhận biết AI Platform của Tổ chức và chỉ hiện những mục dùng được; trang Đăng nhập có nhãn **Bản Giáo dục** khi
 > AI Platform cho biết. Ứng dụng **iThunder AI Workspace EDU** (6.12.13 – 6.12.15, kho
 > [ai-workspace-edu-releases](https://github.com/hoangleminhvlu/ai-workspace-edu-releases), nay chỉ đọc) không còn phát triển:
-> hãy cài ứng dụng 6.12.16 rồi gỡ bản EDU (hai ứng dụng khác mã định danh nên không tự cài đè).
+> hãy cài ứng dụng 6.12.16 trở lên (mới nhất 6.12.21) rồi gỡ bản EDU (hai ứng dụng khác mã định danh nên không tự cài đè).
+> **OCR cho Kho Tri thức (21/12/2026).** AI Platform Bản Giáo dục bản cập nhật ngày 21/12/2026 nhận dạng chữ trong ảnh chụp và PDF
+> quét từ văn bản giấy (giáo trình, đề cương, công văn scan) ngay trên máy chủ của Khoa, để AI trả lời được từ các tài liệu này;
+> ứng dụng 6.12.21 cho tải ảnh lên Kho khi AI Platform có OCR. Chưa triển khai ở Khoa CNTT ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.17 (DOCX, PDF; chương 6: Trợ lý AI lập trình; Lớp Học phần và đăng nhập bằng thiết bị tin cậy trên điện thoại ở mục 1.4; một ứng dụng cho mọi AI Platform ở mục 1.1, 1.4, 5.1), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
