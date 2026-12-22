@@ -86,7 +86,7 @@ Tự động dùng được ngay trên bản Web và ứng dụng 6.12.6; ứng 
 
 Cài đè lên 6.12.16 hoặc bản trước, không cần gỡ. Đã thử với AI Gateway giả lập, OCR tiếng Việt trên AI Platform giả lập, giao
 diện iPhone, iPad, macOS và bản Linux trên GitHub Actions; chưa thử trên máy Windows, Linux, điện thoại Android thật: rất mong
-được góp ý. Hướng dẫn: TL1 bản 0.41, mục 2.4 (đăng ký cài đặt trên thiết bị Apple), 3.4 (tải lên trên điện thoại), 5.2 và
+được góp ý. Hướng dẫn: TL1 bản 0.42, mục 2.4 (đăng ký cài đặt trên thiết bị Apple), 3.4 (tải lên trên điện thoại), 5.2 và
 Phụ lục C (OCR); gói tải về được đóng gói lại ngày 22/12/2026 với TL1 0.41, tệp cài đặt không đổi.
 
 Điểm mới của 6.12.16 (ngày 16/12/2026): **một ứng dụng cho mọi AI Platform.** Từ bản này chỉ còn một ứng dụng iThunder AI
@@ -152,7 +152,7 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.41 (đăng ký cài đặt trên iPhone, iPad, máy Mac, mục 2.4; tải lên trên điện thoại, mục 3.4; OCR ảnh và PDF quét, mục 5.2 và Phụ lục C; một ứng dụng cho mọi AI Platform, mục 2.8, 3.1 và Phụ lục C; thiết bị tin cậy cho điện thoại, mục 2.5, có ảnh màn hình; giao diện gọn cho điện thoại, mục 3.4; Metadata của tệp, mục 5.8; gói tải về 6.12.21 kèm bản này)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.42 (đăng ký cài đặt trên iPhone, iPad, máy Mac, mục 2.4; tải lên trên điện thoại, mục 3.4; OCR ảnh và PDF quét cho cả Bản Doanh nghiệp và Bản Giáo dục, mục 5.2 và Phụ lục C; một ứng dụng cho mọi AI Platform, mục 2.8, 3.1 và Phụ lục C; thiết bị tin cậy cho điện thoại, mục 2.5, có ảnh màn hình; giao diện gọn cho điện thoại, mục 3.4; Metadata của tệp, mục 5.8; gói tải về 6.12.21 kèm bản 0.41)
 - [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.34 (Metadata cho Kho Dữ liệu, mục 7.8, chưa triển khai; giao diện AI Workspace 6.12.11 và cách đóng gói, mục 4.6; gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
 - [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.17 (một ứng dụng cho mọi AI Platform, mục 1.4, 5.1; Lớp Học phần và đăng nhập trên điện thoại, mục 1.4; Trợ lý AI lập trình, chương 6, đang phát triển; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
