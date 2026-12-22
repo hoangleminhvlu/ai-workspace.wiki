@@ -78,11 +78,11 @@ Tự động dùng được ngay trên bản Web và ứng dụng 6.12.6; ứng 
 - **Tải ảnh chụp, PDF quét từ văn bản giấy để AI trả lời (OCR).** Khi AI Platform của Tổ chức có OCR (Bản Giáo dục cập nhật
   ngày 21/12/2026 trở đi, Bản Doanh nghiệp cập nhật ngày 22/12/2026 trở đi, và Quản trị viên đã cài bộ nhận dạng chữ trên máy chủ), Kho nhận thêm ảnh `.png .jpg .jpeg .tif .tiff .bmp .webp`;
   ảnh và trang PDF quét được nhận dạng chữ ngay trên máy chủ của Tổ chức (On-Premise) rồi đưa vào Kho Tri thức. AI Platform chưa
-  có OCR thì ứng dụng giữ như cũ. Khoa CNTT (VLU-CNTT) đã có từ 22/12/2026; các Tổ chức khác chưa cập nhật.
+  có OCR thì ứng dụng giữ như cũ. Khoa CNTT (VLU-CNTT) và AI-TECH Center đã có từ 22/12/2026; Tổ chức khác: hỏi Quản trị viên.
 - **Đăng ký cài đặt trên iPhone, iPad, máy Mac.** Trang web của Tổ chức (trang giới thiệu, tải ứng dụng) có thẻ **iPhone, iPad,
   máy Mac**: người đã đăng ký tài khoản iThunder AI OS điền biểu mẫu, ứng dụng thư trên máy soạn sẵn email gửi bộ phận hỗ trợ kỹ
   thuật; bộ phận này kích hoạt và gửi hướng dẫn cài đặt qua email tài khoản. Email không chứa PassCode. Thẻ hiện khi Tổ chức đã
-  cập nhật bản Web (Khoa CNTT đã cập nhật ngày 22/12/2026; các Tổ chức khác chưa).
+  cập nhật bản Web (Khoa CNTT, AI-TECH Center đã cập nhật ngày 22/12/2026; các Tổ chức khác chưa).
 
 Cài đè lên 6.12.16 hoặc bản trước, không cần gỡ. Đã thử với AI Gateway giả lập, OCR tiếng Việt trên AI Platform giả lập, giao
 diện iPhone, iPad, macOS và bản Linux trên GitHub Actions; chưa thử trên máy Windows, Linux, điện thoại Android thật: rất mong
@@ -104,9 +104,9 @@ Android, điện thoại được tin cậy 30 ngày (Tổ chức đổi đượ
 mỗi lần quét FaceID lại gia hạn. Khi đăng nhập bằng thiết bị tin cậy, thao tác quan trọng (quản trị, tải về hoặc xuất tệp Kho và
 lịch sử nhóm, xóa tệp, kết thúc nhóm, hỏi On-Clouds với dữ liệu Kho nội bộ) phải nhập lại PassCode. Tab **Tôi** hiện "Thiết bị
 này", "Tin cậy đến", nút **Bỏ tin cậy** và **Thu hồi**. Máy tính và bản Web không đổi. **Cần cập nhật AI Platform** của Tổ chức
-(Khoa CNTT đã có, các Tổ chức khác chưa cập nhật); với AI Gateway cũ, ứng dụng vẫn đăng nhập bằng FaceID như trước. Cài đè lên bản trước. Đã thử với
-AI Gateway giả lập trên trình giả lập Android; chưa thử trên điện thoại thật. Hướng dẫn: TL1 bản 0.39, mục 2.5 và 9.1 (Bản Giáo dục: TL3 bản 0.16, mục 1.4), ghi nhãn **ĐANG PHÁT
-TRIỂN** ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
+(Khoa CNTT, AI-TECH Center đã có; Tổ chức khác: hỏi Quản trị viên); với AI Gateway cũ, ứng dụng vẫn đăng nhập bằng FaceID như trước. Cài đè lên bản trước. Đã thử với
+AI Gateway giả lập trên trình giả lập Android; chưa thử trên điện thoại thật. Hướng dẫn: TL1 bản 0.39, mục 2.5 và 9.1 (Bản Giáo dục: TL3 bản 0.16, mục 1.4), ghi nhãn **ĐÃ CÓ**
+ ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 Điểm mới của 6.12.14 (ngày 14/12/2026): **giao diện gọn cho điện thoại.** Trên điện thoại (màn hình hẹp), AI Workspace dành
 cho tra cứu và làm việc với AI Cá nhân, Nhóm: thanh tab dưới cùng gồm **AI**, **Trao đổi**, **Tra cứu** (Lịch sử làm việc và
@@ -122,9 +122,9 @@ không cần cập nhật AI Platform. Cài đè lên bản trước. Bản Web 
 bên trái (trên điện thoại luôn thấy được); mục Định danh chỉ còn một mục: **Quản trị Định danh** (người có quyền) hoặc **Hồ sơ cá
 nhân**. Thư mục, tệp, tải lên, đồng bộ của Kho chuyển sang **trang Kho Dữ liệu** đầy đủ: bấm "Kho Dữ liệu" ở thanh bên trái, "Mở Kho
 Dữ liệu" trên thẻ thông tin Kho, hoặc gõ `/data`. Thanh bên phải tạm ẩn. Ứng dụng 6.12.11 cũng có **Metadata của Kho Dữ liệu**
-(từ 6.12.10), chỉ hiện khi AI Platform của Tổ chức đã có chức năng này (Khoa CNTT đã có, các Tổ chức khác chưa cập nhật; mô tả kỹ thuật ở
-TL2 bản 0.34, mục 7.8; cách dùng ở TL1 bản 0.36, mục 5.8; ghi nhãn **ĐANG PHÁT TRIỂN**). Bản Web của các Tổ chức chưa
-đổi giao diện. Cài đè lên bản trước, không cần cập nhật AI Platform. Đã thử với AI Gateway giả lập; chưa thử trên máy, điện thoại
+(từ 6.12.10), chỉ hiện khi AI Platform của Tổ chức đã có chức năng này (Khoa CNTT, AI-TECH Center đã có; Tổ chức khác: hỏi Quản trị viên; mô tả kỹ thuật ở
+TL2 bản 0.34, mục 7.8; cách dùng ở TL1 bản 0.36, mục 5.8; ghi nhãn **ĐÃ CÓ**). Bản Web của các Tổ chức
+nay đã có giao diện này. Cài đè lên bản trước, không cần cập nhật AI Platform. Đã thử với AI Gateway giả lập; chưa thử trên máy, điện thoại
 thật: rất mong được góp ý (TL1 bản 0.35, mục 3.3, ghi nhãn **ĐANG PHÁT TRIỂN**).
 
 Điểm mới của 6.12.9: **tự nhập địa chỉ AI Gateway của Tổ chức.** Ứng dụng không còn ô "Chọn Tổ chức" và không tự vào AI
@@ -152,9 +152,9 @@ Lưu trữ nhóm); ứng dụng Windows mở liên kết ngoài (trong câu tr�
 chức mình cung cấp ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
 ## Tài liệu
-- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.43 (chức năng đã chạy tại Khoa CNTT: thiết bị tin cậy, Metadata, OCR; đăng ký cài đặt trên iPhone, iPad, máy Mac, mục 2.4; tải lên trên điện thoại, mục 3.4; OCR ảnh và PDF quét cho cả Bản Doanh nghiệp và Bản Giáo dục, mục 5.2 và Phụ lục C; một ứng dụng cho mọi AI Platform, mục 2.8, 3.1 và Phụ lục C; thiết bị tin cậy cho điện thoại, mục 2.5, có ảnh màn hình; giao diện gọn cho điện thoại, mục 3.4; Metadata của tệp, mục 5.8; gói tải về 6.12.21 kèm bản 0.41)
-- [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.36 (cài và vận hành OCR ảnh, PDF quét, mục 7.9, đã chạy ở Bản Giáo dục; gói triển khai AI Platform ngày 22/12/2026, mục 9.4; thiết bị tin cậy, mục 6.4; Metadata cho Kho Dữ liệu, mục 7.8, đã chạy ở Bản Giáo dục; giao diện AI Workspace 6.12.11 và cách đóng gói, mục 4.6; gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
-- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.18 (cập nhật tại Khoa CNTT ngày 22/12/2026, mục 5.1; tài liệu scan, mục 1.4; một ứng dụng cho mọi AI Platform, mục 1.4, 5.1; Lớp Học phần và đăng nhập trên điện thoại, mục 1.4; Trợ lý AI lập trình, chương 6, Khoa CNTT đã bật; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
+- [Hướng dẫn sử dụng AI Workspace (TL1)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), bản mới nhất 0.44 (chức năng đã chạy tại Khoa CNTT, AI-TECH Center: thiết bị tin cậy, Metadata, OCR; đăng ký cài đặt trên iPhone, iPad, máy Mac, mục 2.4; tải lên trên điện thoại, mục 3.4; OCR ảnh và PDF quét cho cả Bản Doanh nghiệp và Bản Giáo dục, mục 5.2 và Phụ lục C; một ứng dụng cho mọi AI Platform, mục 2.8, 3.1 và Phụ lục C; thiết bị tin cậy cho điện thoại, mục 2.5, có ảnh màn hình; giao diện gọn cho điện thoại, mục 3.4; Metadata của tệp, mục 5.8; gói tải về 6.12.21 kèm bản 0.41)
+- [Cài đặt và Vận hành AI Platform (TL2)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho đội kỹ thuật, bản mới nhất 0.37 (cài và vận hành OCR ảnh, PDF quét, mục 7.9, đã chạy ở cả hai bản; gói triển khai AI Platform ngày 22/12/2026 và kết quả tại VLU-CNTT, AI-TECH Center, mục 9.4; thiết bị tin cậy, mục 6.4; Metadata cho Kho Dữ liệu, mục 7.8, đã chạy ở cả hai bản; giao diện AI Workspace 6.12.11 và cách đóng gói, mục 4.6; gói triển khai 6.12.9 dùng chung cho mọi Tổ chức, mục 9.4; mở lại bản Web bằng WEB_APP_ACCESS, mục 4.3; build thử iOS, iPadOS, macOS và ứng dụng Linux trên GitHub Actions, mục 4.6)
+- [Hướng dẫn Bản Giáo dục (TL3)](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs), dành cho trường, khoa quan tâm Bản Giáo dục, bản mới nhất 0.19 (cập nhật tại Khoa CNTT ngày 22/12/2026, mục 5.1; tài liệu scan, mục 1.4; một ứng dụng cho mọi AI Platform, mục 1.4, 5.1; Lớp Học phần và đăng nhập trên điện thoại, mục 1.4; Trợ lý AI lập trình, chương 6, Khoa CNTT đã bật; tải về từ kho); đang dùng thử tại Khoa CNTT, xem [Bản Giáo dục](Ban-Giao-duc)
 - [Câu hỏi thường gặp](Cau-hoi-thuong-gap)
 
 ## Góp ý, báo lỗi, đặt hàng phát triển
