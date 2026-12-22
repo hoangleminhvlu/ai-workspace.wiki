@@ -75,8 +75,8 @@ Tự động dùng được ngay trên bản Web và ứng dụng 6.12.6; ứng 
 - **Tải tập tin lên Kho trên điện thoại.** Giao diện gọn của điện thoại có nút đính kèm ở màn hình **AI** và nút **Tải lên** ở
   trang Kho Dữ liệu (tab **Tra cứu**), cho Kho Cá nhân và Kho Tổ chức mà bạn có quyền Quản trị. Xóa tệp, đồng bộ Kho Tri thức,
   sửa Metadata vẫn làm trên máy tính.
-- **Tải ảnh chụp, PDF quét từ văn bản giấy để AI trả lời (OCR).** Khi AI Platform của Tổ chức có OCR (Bản Giáo dục, bản cập nhật
-  ngày 21/12/2026 và Quản trị viên đã cài bộ nhận dạng chữ trên máy chủ), Kho nhận thêm ảnh `.png .jpg .jpeg .tif .tiff .bmp .webp`;
+- **Tải ảnh chụp, PDF quét từ văn bản giấy để AI trả lời (OCR).** Khi AI Platform của Tổ chức có OCR (Bản Giáo dục cập nhật
+  ngày 21/12/2026 trở đi, Bản Doanh nghiệp cập nhật ngày 22/12/2026 trở đi, và Quản trị viên đã cài bộ nhận dạng chữ trên máy chủ), Kho nhận thêm ảnh `.png .jpg .jpeg .tif .tiff .bmp .webp`;
   ảnh và trang PDF quét được nhận dạng chữ ngay trên máy chủ của Tổ chức (On-Premise) rồi đưa vào Kho Tri thức. AI Platform chưa
   có OCR thì ứng dụng giữ như cũ. Hiện chưa Tổ chức nào cập nhật.
 - **Đăng ký cài đặt trên iPhone, iPad, máy Mac.** Trang web của Tổ chức (trang giới thiệu, tải ứng dụng) có thẻ **iPhone, iPad,
