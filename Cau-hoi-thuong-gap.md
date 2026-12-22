@@ -100,8 +100,8 @@ Từ ứng dụng Android 6.12.15, khi AI Platform của Tổ chức đã cập 
 (quản trị, tải về hoặc xuất tệp, xóa tệp, kết thúc nhóm, hỏi On-Clouds với dữ liệu Kho nội bộ; Bản Giáo dục: nộp bài thi) hiện hộp
 **Xác nhận PassCode**. Xem, bỏ tin cậy ở tab **Tôi**, mục "Thiết bị FaceID" (nhãn "Thiết bị này", "Tin cậy đến"); bỏ tin cậy điện thoại
 đang dùng thì phiên kết thúc, lần sau phải quét lại. Mất điện thoại: "Thu hồi" như câu ở trên. Máy tính và bản Web không có thiết bị
-tin cậy. Khoa CNTT (VLU-CNTT) và AI-TECH Center đã có; Tổ chức khác: hỏi Quản trị viên. Xem TL1 bản 0.44, mục 2.5 và 9.1; Bản Giáo dục: TL3
-bản 0.19, mục 1.4.
+tin cậy. Cả 9 Tổ chức đã có từ 22/12/2026. Xem TL1 bản 0.45, mục 2.5 và 9.1; Bản Giáo dục: TL3
+bản 0.20, mục 1.4.
 
 **Quên PassCode?**
 Dùng "Tôi quên PassCode (GetCode)" trên màn hình đăng nhập; PassCode mới gửi về Email đã đăng ký.
@@ -141,7 +141,7 @@ thì chọn mô hình đó như trước (TL1, mục 4.3, 4.6, 8.3; TL2, mục 8
 **Ứng dụng có mục "Lớp Học phần" (Bản Giáo dục) không?**
 Có, từ ứng dụng 6.12.8. Từ 6.12.16, một ứng dụng dùng cho mọi AI Platform, có cả trang Trợ lý AI lập trình (TL1 bản 0.41, mục 2.8); ứng dụng riêng
 iThunder AI Workspace EDU (6.12.13 – 6.12.15) không còn phát triển, hãy cài ứng dụng 6.12.16 rồi gỡ bản EDU. Mục **Lớp Học phần** ở thanh bên trái chỉ hiện khi bạn đăng
-nhập vào AI Gateway của Tổ chức đã bật Bản Giáo dục (hiện là Khoa CNTT); Tổ chức khác không thấy mục này. Không thấy mục trong
+nhập vào AI Gateway của Tổ chức đã bật Bản Giáo dục (hiện là Khoa CNTT, VLSC); Tổ chức khác không thấy mục này. Không thấy mục trong
 khi Tổ chức của bạn đã bật: kiểm tra ứng dụng đã là 6.12.8, đăng xuất rồi đăng nhập lại. Xem [Bản Giáo dục](Ban-Giao-duc).
 
 **Bấm liên kết trong ứng dụng Windows không mở được trang?**
@@ -202,8 +202,8 @@ kho đang xem (TL1, mục 3.3).
 Metadata mô tả từng tệp trong Kho theo mẫu (tiêu đề, tác giả, ngày, số hiệu công văn, chứng từ, ảnh, âm thanh, video...), lưu ngay
 cạnh tệp và tìm được không phân biệt dấu; Kho Dữ liệu cũng lưu được ảnh, âm thanh, video, tệp Office (chỉ PDF, DOCX, TXT, MD được
 dùng để AI trả lời, thêm ảnh khi AI Platform có OCR). Ứng dụng từ 6.12.11 có giao diện, nhưng chỉ hiện khi AI Platform của Tổ chức đã
-cập nhật: Khoa CNTT (VLU-CNTT) và AI-TECH Center đã có; Tổ chức khác: hỏi Quản trị viên. Cách xem, thêm, tìm metadata: TL1 bản 0.44, mục 5.8 (kỹ
-thuật: TL2 bản 0.37, mục 7.8).
+cập nhật: cả 9 Tổ chức đã có từ 22/12/2026. Cách xem, thêm, tìm metadata: TL1 bản 0.45, mục 5.8 (kỹ
+thuật: TL2 bản 0.38, mục 7.8).
 
 **Không thấy mục Hồ sơ cá nhân?**
 Từ 6.12.11, người có quyền quản trị định danh chỉ thấy mục "Quản trị Định danh"; hồ sơ của bạn nằm ở tab "Hồ sơ của tôi" trong
@@ -219,9 +219,9 @@ có mục mới), cài bản mới để dùng thêm khi Tổ chức cho phép.
 Được khi AI Platform của Tổ chức có OCR (nhận dạng chữ): Bản Giáo dục cập nhật ngày 21/12/2026 trở đi hoặc Bản Doanh nghiệp
 cập nhật ngày 22/12/2026 trở đi, và Quản trị viên đã cài bộ nhận dạng chữ trên máy chủ. Khi đó ứng dụng từ 6.12.21 cho chọn thêm ảnh `.png .jpg .jpeg .tif .tiff .bmp .webp`; PDF quét
 được nhận dạng từng trang. Việc nhận dạng chạy trên máy chủ của Tổ chức, dữ liệu không đưa lên On-Clouds; một PDF quét nhiều trang
-có thể mất vài phút. Chữ mờ, viết tay, con dấu, bảng biểu có thể nhận dạng sai: kiểm tra lại câu trả lời. **Khoa CNTT
-(VLU-CNTT) và AI-TECH Center đã có từ 22/12/2026**; Tổ chức khác: hỏi Quản trị viên. Cách dùng: TL1 bản 0.44, mục 5.2; Quản trị viên cài bộ nhận dạng
-chữ theo TL2 bản 0.37, mục 7.9.
+có thể mất vài phút. Chữ mờ, viết tay, con dấu, bảng biểu có thể nhận dạng sai: kiểm tra lại câu trả lời. **Cả 9
+Tổ chức đã có từ 22/12/2026** (riêng một hệ thống của IS-TECH chưa bật). Cách dùng: TL1 bản 0.45, mục 5.2; Quản trị viên cài bộ nhận dạng
+chữ theo TL2 bản 0.38, mục 7.9.
 
 Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.21 kèm bản 0.41) ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,

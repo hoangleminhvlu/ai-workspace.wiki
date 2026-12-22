@@ -6,7 +6,8 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 
 > **Trạng thái:** từ ngày 07/12/2026, Bản Giáo dục **chạy dùng thử tại AI Gateway của Khoa Công nghệ Thông tin (VLU-CNTT)**,
 > https://ai-tech.vlu.edu.vn, để sinh viên, giảng viên và người quản lý đào tạo **đánh giá và góp ý**. Giao diện có thể thay
-> đổi theo góp ý trong thời gian đánh giá. Các Tổ chức khác vẫn chạy Bản Doanh nghiệp.
+> đổi theo góp ý trong thời gian đánh giá. **VLSC** cũng chạy AI Platform Bản Giáo dục từ ngày
+> 22/12/2026, chưa nhập danh mục đào tạo nên chưa có Lớp Học phần. Các Tổ chức còn lại chạy Bản Doanh nghiệp.
 > **Dữ liệu:** đã có danh mục đào tạo từ AI-LMS và các Lớp Học phần của **Học kỳ 252** (206 lớp, mỗi lớp có Kho Dữ liệu và
 > Nhóm trao đổi riêng); sinh viên, giảng viên được xếp lớp theo AI-LMS. Không thấy lớp của mình: báo qua [Góp ý và báo lỗi](Gop-y-va-bao-loi).
 > **Đăng ký học phần Học kỳ 252 đã kết thúc** lúc 23:59 Chủ nhật 20/12/2026. Cần đổi lớp, rút môn sau hạn: liên hệ người giám sát
@@ -33,7 +34,7 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > trình, đề cương, công văn scan) ngay trên máy chủ của Khoa, để AI trả lời được từ các tài liệu này; chọn ảnh khi tải lên cần ứng
 > dụng 6.12.21. Chữ mờ, viết tay, bảng biểu có thể đọc sai: đối chiếu với bản gốc ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.19 (DOCX, PDF; chương 6: Trợ lý AI lập trình; Lớp Học phần và đăng nhập bằng thiết bị tin cậy trên điện thoại ở mục 1.4; một ứng dụng cho mọi AI Platform ở mục 1.1, 1.4, 5.1), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.20 (DOCX, PDF; chương 6: Trợ lý AI lập trình; Lớp Học phần và đăng nhập bằng thiết bị tin cậy trên điện thoại ở mục 1.4; một ứng dụng cho mọi AI Platform ở mục 1.1, 1.4, 5.1), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
