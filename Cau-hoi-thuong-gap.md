@@ -220,7 +220,7 @@ có mục mới), cài bản mới để dùng thêm khi Tổ chức cho phép.
 cập nhật ngày 22/12/2026 trở đi, và Quản trị viên đã cài bộ nhận dạng chữ trên máy chủ. Khi đó ứng dụng từ 6.12.21 cho chọn thêm ảnh `.png .jpg .jpeg .tif .tiff .bmp .webp`; PDF quét
 được nhận dạng từng trang. Việc nhận dạng chạy trên máy chủ của Tổ chức, dữ liệu không đưa lên On-Clouds; một PDF quét nhiều trang
 có thể mất vài phút. Chữ mờ, viết tay, con dấu, bảng biểu có thể nhận dạng sai: kiểm tra lại câu trả lời. Hiện chưa Tổ chức nào
-cập nhật.
+cập nhật. Cách dùng: TL1 bản 0.42, mục 5.2; Quản trị viên cài bộ nhận dạng chữ theo TL2 bản 0.35, mục 7.9.
 
 Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.21 kèm bản 0.41) ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
