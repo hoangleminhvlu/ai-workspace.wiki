@@ -37,7 +37,7 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > trình, đề cương, công văn scan) ngay trên máy chủ của Khoa, để AI trả lời được từ các tài liệu này; chọn ảnh khi tải lên cần ứng
 > dụng 6.12.21. Chữ mờ, viết tay, bảng biểu có thể đọc sai: đối chiếu với bản gốc ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.21 (DOCX, PDF; nhập danh mục đào tạo từ tệp Excel ở mục 5.2; chương 6: Trợ lý AI lập trình; Lớp Học phần và đăng nhập bằng thiết bị tin cậy trên điện thoại ở mục 1.4; một ứng dụng cho mọi AI Platform ở mục 1.1, 1.4, 5.1), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.22 (DOCX, PDF; nhập danh mục đào tạo từ tệp Excel ở mục 5.2; chương 6: Trợ lý AI lập trình; Lớp Học phần và đăng nhập bằng thiết bị tin cậy trên điện thoại ở mục 1.4; một ứng dụng cho mọi AI Platform ở mục 1.1, 1.4, 5.1), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
