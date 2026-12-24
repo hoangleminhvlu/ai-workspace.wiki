@@ -15,6 +15,9 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > **Cập nhật ngày 22/12/2026.** Khoa CNTT chạy AI Platform Bản Giáo dục mới và bản Web 6.12.21. Có thêm: nhận dạng chữ (OCR) khi tải
 > ảnh chụp, PDF quét lên Kho; Metadata của tệp; đăng nhập bằng thiết bị tin cậy trên điện thoại Android; trang Trợ lý AI lập trình.
 > OCR mới thử trên máy chủ với một ảnh mẫu, chưa thử với giáo trình quét thật: rất mong nhận được [góp ý](Gop-y-va-bao-loi).
+> **Cập nhật ngày 24/12/2026.** Khoa CNTT và VLSC chạy AI Platform Bản Giáo dục mới hơn: báo rõ lý do khi không xóa, không tải tệp lên Kho
+> được; Quản trị đào tạo của trường không có AI-LMS nhập được danh mục đào tạo từ tệp Excel mẫu (đã thử với dữ liệu mẫu, chưa nhập dữ
+> liệu thật của trường nào).
 > Từ **ứng dụng Windows, Android 6.12.8** ([tải về](https://github.com/hoangleminhvlu/ai-workspace/releases/latest)), mục Lớp
 > Học phần có ngay trong ứng dụng khi đăng nhập AI Gateway của Khoa CNTT, không cần ứng dụng riêng. Bản 6.12.6 trở về trước
 > chưa có mục này: cài bản mới (6.12.21, nhập địa chỉ AI Gateway của Khoa CNTT).
@@ -34,7 +37,7 @@ chung đăng nhập PassCode + FaceID, Kho Dữ liệu, Kho Tri thức, Trao đ�
 > trình, đề cương, công văn scan) ngay trên máy chủ của Khoa, để AI trả lời được từ các tài liệu này; chọn ảnh khi tải lên cần ứng
 > dụng 6.12.21. Chữ mờ, viết tay, bảng biểu có thể đọc sai: đối chiếu với bản gốc ([Câu hỏi thường gặp](Cau-hoi-thuong-gap)).
 
-Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.20 (DOCX, PDF; chương 6: Trợ lý AI lập trình; Lớp Học phần và đăng nhập bằng thiết bị tin cậy trên điện thoại ở mục 1.4; một ứng dụng cho mọi AI Platform ở mục 1.1, 1.4, 5.1), ai quan tâm tự tải về từ kho
+Tài liệu đầy đủ: **TL3 "Hướng dẫn Bản Giáo dục"** bản 0.21 (DOCX, PDF; nhập danh mục đào tạo từ tệp Excel ở mục 5.2; chương 6: Trợ lý AI lập trình; Lớp Học phần và đăng nhập bằng thiết bị tin cậy trên điện thoại ở mục 1.4; một ứng dụng cho mọi AI Platform ở mục 1.1, 1.4, 5.1), ai quan tâm tự tải về từ kho
 [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs). Ảnh màn hình trong tài liệu dùng dữ
 liệu mẫu.
 
