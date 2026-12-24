@@ -101,7 +101,7 @@ Từ ứng dụng Android 6.12.15, khi AI Platform của Tổ chức đã cập 
 **Xác nhận PassCode**. Xem, bỏ tin cậy ở tab **Tôi**, mục "Thiết bị FaceID" (nhãn "Thiết bị này", "Tin cậy đến"); bỏ tin cậy điện thoại
 đang dùng thì phiên kết thúc, lần sau phải quét lại. Mất điện thoại: "Thu hồi" như câu ở trên. Máy tính và bản Web không có thiết bị
 tin cậy. Cả 9 Tổ chức đã có từ 22/12/2026. Xem TL1 bản 0.47, mục 2.5 và 9.1; Bản Giáo dục: TL3
-bản 0.22, mục 1.4.
+bản 0.23, mục 1.4.
 
 **Quên PassCode?**
 Dùng "Tôi quên PassCode (GetCode)" trên màn hình đăng nhập; PassCode mới gửi về Email đã đăng ký.
@@ -203,13 +203,13 @@ Metadata mô tả từng tệp trong Kho theo mẫu (tiêu đề, tác giả, ng
 cạnh tệp và tìm được không phân biệt dấu; Kho Dữ liệu cũng lưu được ảnh, âm thanh, video, tệp Office (chỉ PDF, DOCX, TXT, MD được
 dùng để AI trả lời, thêm ảnh khi AI Platform có OCR). Ứng dụng từ 6.12.11 có giao diện, nhưng chỉ hiện khi AI Platform của Tổ chức đã
 cập nhật: cả 9 Tổ chức đã có từ 22/12/2026. Cách xem, thêm, tìm metadata: TL1 bản 0.47, mục 5.8 (kỹ
-thuật: TL2 bản 0.41, mục 7.8).
+thuật: TL2 bản 0.42, mục 7.8).
 
 **Xóa hoặc tải tệp lên Kho báo "máy chủ dữ liệu không cho phép ghi"?**
 Bạn có quyền với Kho trên AI Workspace, nhưng thư mục đó trên máy chủ dữ liệu không cho ghi. Thử lại nhiều lần không có tác dụng: gửi
 Quản trị viên tên thư mục nêu trong thông báo để kiểm tra quyền. Tệp của bạn vẫn còn nguyên. Các thông báo khác: **đã hết dung
 lượng** (xóa bớt tệp không cần hoặc báo Quản trị viên), **kết nối đang gián đoạn** (thử lại sau ít phút). Cả 9 Tổ chức đã có từ
-25/12/2026, không cần cài lại ứng dụng. Xem TL1 bản 0.47, mục 5.4; Quản trị viên: TL2 bản 0.41, mục 7.5 và 11.3.
+25/12/2026, không cần cài lại ứng dụng. Xem TL1 bản 0.47, mục 5.4; Quản trị viên: TL2 bản 0.42, mục 7.5 và 11.3.
 
 **Không thấy mục Hồ sơ cá nhân?**
 Từ 6.12.11, người có quyền quản trị định danh chỉ thấy mục "Quản trị Định danh"; hồ sơ của bạn nằm ở tab "Hồ sơ của tôi" trong
@@ -227,7 +227,7 @@ cập nhật ngày 22/12/2026 trở đi, và Quản trị viên đã cài bộ n
 được nhận dạng từng trang. Việc nhận dạng chạy trên máy chủ của Tổ chức, dữ liệu không đưa lên On-Clouds; một PDF quét nhiều trang
 có thể mất vài phút. Chữ mờ, viết tay, con dấu, bảng biểu có thể nhận dạng sai: kiểm tra lại câu trả lời. **Cả 9
 Tổ chức đã có từ 22/12/2026**. Cách dùng: TL1 bản 0.47, mục 5.2; Quản trị viên cài bộ nhận dạng
-chữ theo TL2 bản 0.41, mục 7.9.
+chữ theo TL2 bản 0.42, mục 7.9.
 
 Câu hỏi khác: xem tài liệu Hướng dẫn sử dụng (TL1) có trong gói tải về (gói 6.12.21 kèm bản 0.41) ở
 [kho tài liệu](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs) (mục 2.8 cài đặt, mục 8 Trao đổi trực tuyến,
